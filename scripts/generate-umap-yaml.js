@@ -35,6 +35,8 @@ const translations = {
     gratuit: 'Gratuit',
     editeur: 'Éditeur',
     magicPass: 'Magic Pass',
+    tarifsInfo: 'Les tarifs peuvent varier selon la saison.',
+    tarifsOfficiels: 'Voir les tarifs officiels',
   },
 
   en: {
@@ -59,6 +61,8 @@ const translations = {
     gratuit: 'free',
     editeur: 'Editor',
     magicPass: 'Magic Pass',
+    tarifsInfo: 'Prices may vary depending on the season.',
+    tarifsOfficiels: 'View official prices',
   },
 
   de: {
@@ -83,6 +87,8 @@ const translations = {
     gratuit: 'gratis',
     editeur: 'Editor',
     magicPass: 'Magic Pass',
+    tarifsInfo: 'Die Preise können je nach Saison variieren.',
+    tarifsOfficiels: 'Offizielle Preise ansehen',
   },
 }
 
@@ -211,6 +217,7 @@ function buildDescriptions(lang) {
     const LIBELLE_SENIOR = tarif?.LIBELLE_SENIOR
     const LIBELLE_JEUNE = tarif?.LIBELLE_JEUNE
     const LIBELLE_ENFANT = tarif?.LIBELLE_ENFANT
+    const TARIF_URL = tarif?.URL || ''
     const MAGICPASS = tarif?.MAGICPASS
     const SITE_URL = station?.SITE_URL || ''
     const WEBCAM_URL = station?.WEBCAM_URL || ''
@@ -225,7 +232,7 @@ function buildDescriptions(lang) {
     const generationDate = new Date().toLocaleDateString(lang === 'en' ? 'en-CH' : `${lang}-CH`)
     const hasMagicPass = isMagicPassEnabled(MAGICPASS)
     const magicPassLine = hasMagicPass
-      ? '\n{{https://www.seco.admin.ch/seco/fr/home/Standortfoerderung/Tourismuspolitik/Innotour/Gefoerderte_Projekte/2016-bis-2019/magic-pass/_jcr_content/par/image/image.imagespooler.jpg/1554467547295/Magic%20Pass%20Bild.jpg|128}}\n'
+      ? `[[https://www.magicpass.ch/|{{${resolveUrl('magic-pass.png', 'logo')}|128}}]]`
       : ''
 
     const logo = buildLogoMarkup(LOGO_SVG, LOGO_URL, LOGO_BACKGROUND)
@@ -262,6 +269,11 @@ function buildDescriptions(lang) {
     const isAnyTarif =
       hasValue(TARIF_ADULTE) || hasValue(TARIF_SENIOR) || hasValue(TARIF_JEUNE) || hasValue(TARIF_ENFANT)
     const tarifTitle = isAnyTarif ? `**💳 ${t.tarifs.toUpperCase()}**` : ''
+    const tarifsInfoLine = isAnyTarif ? `**ℹ️ ${t.tarifsInfo}**\n` : ''
+    const tarifsOfficielsLine = isAnyTarif && hasValue(TARIF_URL)
+      ? `**🔗 [[${TARIF_URL}|${t.tarifsOfficiels}]]**\n`
+      : ''
+    const tarifsFooter = isAnyTarif ? `\n${tarifsInfoLine}${tarifsOfficielsLine}` : ''
     const sitUrl = SITE_URL ? `**🌐 [[${SITE_URL}|${t.site}]]**\n` : ''
     const webcamUrl = WEBCAM_URL ? `**🎥 [[${WEBCAM_URL}|${t.webcams}]]**\n` : ''
     const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${PLAN_I_URL}|${t.plan_interactif}]]**\n` : ''
@@ -277,7 +289,7 @@ function buildDescriptions(lang) {
     const content = `
 ${logo}${infoUrl}${altitudes}${pistes}${remontees}${nbPistes}${kmPistes}
 ${tarifTitle}
-${tarifAdulte}${tarifSenior}${tarifJeune}${tarifEnfant}${magicPassLine}
+${tarifAdulte}${tarifSenior}${tarifJeune}${tarifEnfant}${tarifsFooter}${magicPassLine}
 ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
 **📅 ${t.verified} ${generationDate}**
 `.trim()

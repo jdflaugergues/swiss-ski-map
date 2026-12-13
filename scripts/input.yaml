@@ -28,6 +28,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "AdelBoden":
     LOGO_URL: "https://www.adelboden-lenk.ch/static/img/logo.svg"
     LOGO_BACKGROUND: null
@@ -57,6 +58,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Aeschiallmend":
     LOGO_URL: "https://skilift-aeschiried.ch/wp-content/uploads/2020/09/Skilift_Aeschiried.svg"
     LOGO_BACKGROUND: null
@@ -86,6 +88,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Aletsch Arena":
     LOGO_URL: "https://shop.aletscharena.ch/themes/aletsch/assets/logo.svg"
     LOGO_BACKGROUND: null
@@ -115,6 +118,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Alpsteinblick - Gonten":
     LOGO_URL: "https://www.skilifte-alpsteinblick.ch/typo3conf/ext/alpsteinblick_template/Resources/Public/Images/logo_skilift_header.png"
     LOGO_BACKGROUND: null
@@ -144,6 +148,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Amden":
     LOGO_URL: "https://www.amden-weesen.ch/_Resources/Persistent/75734fedf0ccbf6aba97f08e62c35a5396d19f94/AWT_Logo_rgb.png"
     LOGO_BACKGROUND: null
@@ -173,6 +178,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Andermatt":
     LOGO_URL: "https://www.andermatt-sedrun-disentis.ch/themes/andermatt/assets/footer.svg"
     LOGO_BACKGROUND: null
@@ -202,6 +208,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Andermatt Sedrun Disentis":
     LOGO_URL: "https://www.andermatt-sedrun-disentis.ch/themes/andermatt/assets/footer.svg"
     LOGO_BACKGROUND: null
@@ -231,6 +238,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Anzère":
     LOGO_URL: "https://www.anzere.ch/_nuxt/2d0631346506aa55c0b6922cbf95eee6.svg"
     LOGO_BACKGROUND: null
@@ -260,6 +268,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Appenzell-Sollegg":
     LOGO_URL: "https://www.skilift-sollegg.ch/images/pictures/w7e2b1215282b002e9f3d783712c8077/Logo%20Skilift%20Sollegg%20AG.png?w=160&h=142"
     LOGO_BACKGROUND: null
@@ -289,6 +298,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Arolla":
     LOGO_URL: "https://www.valdherens.ch/UserFiles/thumbs/300x/images-mb-val-herens/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -318,6 +328,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Arosa Lenzerheide":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -347,6 +358,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Avers":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -376,6 +388,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Balmberg":
     LOGO_URL: "https://static.wixstatic.com/media/f323df_b56ebc01ce5a474ab7bd869ff38004bc~mv2.jpg/v1/fill/w_314,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo.jpg"
     LOGO_BACKGROUND: null
@@ -405,6 +418,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Beckenried - Klewenalp":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -434,6 +448,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bellwald":
     LOGO_URL: "https://www.bellwald.ch/dist/svg/ui/logo-bellwald-tourismus.svg"
     LOGO_BACKGROUND: null
@@ -463,6 +478,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bergün - Filisur":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -492,6 +508,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bivio":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -521,6 +538,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Blatten":
     LOGO_URL: "https://skilifte-speicher.ch/wp-content/uploads/2018/11/logos_fuer_Navibar.png"
     LOGO_BACKGROUND: null
@@ -550,6 +568,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Blatten - Belalp":
     LOGO_URL: "https://www.belalp.ch/dist/svg/ui/logo-belalp.svg"
     LOGO_BACKGROUND: null
@@ -579,6 +598,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bosco Gurin":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -608,6 +628,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Braunwald":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -637,6 +658,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Brienz - Axalp":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -666,6 +688,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Brigels - Breil":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -695,6 +718,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Brot-Plamboz":
     LOGO_URL: "https://lh3.googleusercontent.com/sitesv/APaQ0SQAkqHTk4NAKx4c1FfgzgENFRnbaf2tx1Sb-P2dJkj3RJPeOxs8QPmfR--T4sdqDX7QmuUkvHyw_FE9DjcP2ofne3K2LBhPoJIuon_-pJFK_ONARzn6JAn7a5Du-8hUDdk3Q7ek1hSTns5dsyQbtj14KXCAINVXszQ-4LI_YrdcmTdvyJ6S=w16383"
     LOGO_BACKGROUND: null
@@ -724,6 +748,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Brülisau":
     LOGO_URL: "https://skiliftbruelisau.ch/wp-content/uploads/2020/12/cropped-logo-sbl.png"
     LOGO_BACKGROUND: null
@@ -753,6 +778,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Brunni - Alpthal":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -782,6 +808,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bruson":
     LOGO_URL: "https://img.myswitzerland.com/ext/https://static.stnet.ch/wispo/images/181/picture-3299/3299-o.jpg?q=80&c=fill&g=center"
     LOGO_BACKGROUND: null
@@ -811,6 +838,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bugnenets-Savagnières":
     LOGO_URL: "https://www.chasseral-snow.ch/uploads/images/design_2019/logo_inv.png"
     LOGO_BACKGROUND: null
@@ -840,6 +868,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Bumbach Schangnau":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -869,6 +898,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Cari":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -898,6 +928,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Champéry":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -927,6 +958,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Champex - Lac":
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
@@ -956,6 +988,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Champoussin":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -985,6 +1018,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Charmey - Vounetse":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1014,6 +1048,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Chäserrugg":
     LOGO_URL: "https://pub-5f649708c5c749dc9168b4dd1510af5f.r2.dev/assets/kunden/chaeserrugg/_kundencase/logo/logo-chaeserrugg-green.svg"
     LOGO_BACKGROUND: null
@@ -1043,6 +1078,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Chur - Brambrüesch":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1072,6 +1108,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Corvatsch - Sils - Silvaplana":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1101,6 +1138,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Crans-Montana":
     LOGO_URL: "https://img.oastatic.com/img2/24910535/max/variant.jpg"
     LOGO_BACKGROUND: null
@@ -1130,6 +1168,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Dallenwil - Wirzweli":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1159,6 +1198,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Davos Klosters":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1188,6 +1228,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Dent de Vaulion – Le Morez":
     LOGO_URL: "https://static.myvalleedejoux.ch/Logo-OTVallee24.png?1773069626"
     LOGO_BACKGROUND: null
@@ -1217,6 +1258,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Diavolezza - Pontresina":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1246,6 +1288,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Diemtigtal - Grimmialp":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1275,6 +1318,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Diemtigtal - Wiriehorn":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1304,6 +1348,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Disentis 3000":
     LOGO_URL: "https://www.andermatt-sedrun-disentis.ch/themes/andermatt/assets/footer.svg"
     LOGO_BACKGROUND: null
@@ -1333,6 +1378,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Dôle - Tuffes":
     LOGO_URL: "https://www.jurasurleman.com/content/themes/jurasurleman/assets/images/svg/logo/JSL_COUL.png"
     LOGO_BACKGROUND: null
@@ -1362,6 +1408,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Ebenalp":
     LOGO_URL: "https://www.ebenalp.ch/files/themes/ebenalp/ui/logo_web_winter.svg"
     LOGO_BACKGROUND: null
@@ -1391,6 +1438,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Eggiwil":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1420,6 +1468,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Eischoll":
     LOGO_URL: "https://www.eischoll.ch/wp-content/uploads/2024/03/logo_eischoll_g-400x108.png"
     LOGO_BACKGROUND: null
@@ -1449,6 +1498,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Elm - Ampachli":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1478,6 +1528,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Elsigen - Metsch":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1507,6 +1558,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Engadin St. Moritz":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1536,6 +1588,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Engelberg - Titlis":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1565,6 +1618,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Eriz":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1594,6 +1648,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Espace Dent Blanche":
     LOGO_URL: "https://www.valdherens.ch/UserFiles/thumbs/300x/images-mb-val-herens/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -1623,6 +1678,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Evolène":
     LOGO_URL: "https://www.valdherens.ch/UserFiles/thumbs/300x/images-mb-val-herens/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -1652,6 +1708,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Faltschen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1681,6 +1738,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Fideris":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1710,6 +1768,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Flumserberg - Heidiland":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1739,6 +1798,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Gantrisch Gurnigel":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1768,6 +1828,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Giswil - Mörlialp":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1797,6 +1858,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Glacier 3000":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1826,6 +1888,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Gluringen":
     LOGO_URL: "https://static.wixstatic.com/media/f54695_a1623552aee14a26afd6b74c5d17f2d2~mv2.jpg/v1/crop/x_555,y_3901,w_9249,h_2514/fill/w_422,h_129,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f54695_a1623552aee14a26afd6b74c5d17f2d2~mv2.jpg"
     LOGO_BACKGROUND: null
@@ -1855,6 +1918,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grächen":
     LOGO_URL: "https://graechen.ch/cache-buster-198199964/static/build/img/logo.svg"
     LOGO_BACKGROUND: null
@@ -1884,6 +1948,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grenchenberg":
     LOGO_URL: "https://www.grenchen.ch/dist/grenchen/2023/images/logo.86ee814b2f98a686434a.svg"
     LOGO_BACKGROUND: null
@@ -1913,6 +1978,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grimentz-Zinal":
     LOGO_URL: "https://static.valdanniviers.ch/anniviers-dark-fr.svg?1773224467"
     LOGO_BACKGROUND: null
@@ -1942,6 +2008,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grindelwald - Wengen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1971,6 +2038,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Goms":
     LOGO_URL: "https://img.myswitzerland.com/ext/https://static.stnet.ch/wispo/images/272/picture-3087/3087-o.jpg?q=80&c=fill&g=center"
     LOGO_BACKGROUND: null
@@ -2000,6 +2068,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grub-Kaien":
     LOGO_URL: "https://skiliftgrub-kaien.ch/wp-content/uploads/2017/05/Unbenannt.png"
     LOGO_BACKGROUND: null
@@ -2029,6 +2098,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Grüsch-Danusa":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2058,6 +2128,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Gspon":
     LOGO_URL: "https://www.staldenried-gspon.ch/wp-content/uploads/2017/06/Unbenannt-2.fw_.png"
     LOGO_BACKGROUND: null
@@ -2087,6 +2158,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Gstaad":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2116,6 +2188,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Gurnigelbad":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2145,6 +2218,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Habkern":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2174,6 +2248,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Heiden":
     LOGO_URL: "https://www.skiliftheiden.ch/index_htm_files/94875.png"
     LOGO_BACKGROUND: null
@@ -2203,6 +2278,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Heimenschwand - Buchholterberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2232,6 +2308,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Heiti - Gsteig b. Gstaad":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2261,6 +2338,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Hoch-Ybrig":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2290,6 +2368,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Hochwacht":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2319,6 +2398,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Hohe Winde – Beinwil":
     LOGO_URL: "https://www.hohe-winde.ch/images/logotop.png"
     LOGO_BACKGROUND: null
@@ -2348,6 +2428,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Hubelweid":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2377,6 +2458,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Jaun":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2406,6 +2488,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Jaunpass":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2435,6 +2518,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Jeizinen":
     LOGO_URL: "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,fit=crop,q=95/A3QlKxDlXXHrxv22/sesseli-logo-sportbahnen-mk34n6PZJ4S7w55x.png"
     LOGO_BACKGROUND: null
@@ -2464,6 +2548,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Jura sur Léman":
     LOGO_URL: "https://www.jurasurleman.com/content/themes/jurasurleman/assets/images/svg/logo/JSL_COUL.png"
     LOGO_BACKGROUND: null
@@ -2493,6 +2578,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Kandersteg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2522,6 +2608,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Kiental":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2551,6 +2638,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Berra - La Roche":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2580,6 +2668,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Brévine":
     LOGO_URL: "https://torpille.ch/wp-content/uploads/2022/12/teleski-brevine-logo.png"
     LOGO_BACKGROUND: null
@@ -2609,6 +2698,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Corbatière – La Roche-aux-Crocs":
     LOGO_URL: "https://www.teleskilacorbatiere.ch/assets/images/logo/logo-black.png"
     LOGO_BACKGROUND: null
@@ -2638,6 +2728,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Côte-aux-Fées":
     LOGO_URL: "https://lh3.googleusercontent.com/sitesv/APaQ0SSu66OaDhRdSNABZnXAM7HeLimZ_14Bl4zxI-hsvpt4iloHkpaK8v19joMfr_gNBSwZ2qKva5QxbfqAsTeGwXxNUDpNC_0NWxpsy2qMwjowzql0iq3ECUreOHjA-jpQ8SjTpmZaz_2ceZgfFs_xW_FT5wMISyheJkM=w16383"
     LOGO_BACKGROUND: null
@@ -2667,6 +2758,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Forclaz":
     LOGO_URL: "https://www.valdherens.ch/UserFiles/thumbs/300x/images-mb-val-herens/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -2696,6 +2788,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Fouly - Val Ferret":
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
@@ -2725,6 +2818,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Lécherette":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2754,6 +2848,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Lorette":
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
@@ -2783,6 +2878,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Robella – Buttes":
     LOGO_URL: "https://www.robella.ch/wp-content/uploads/2025/08/robella-logo.svg"
     LOGO_BACKGROUND: null
@@ -2812,6 +2908,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Sagne":
     LOGO_URL: "https://lh3.googleusercontent.com/sitesv/APaQ0SRmlJh7ffILV8qgXoDUiaqw-d1UHd_UuP_X3fo2RPXyTAaqaEEtU90hyzdeFh4PpjHOnV2XC-Z4xismkLN20s1yULxPctq-hJuzJ8NP4_SPPkluzoF5Ew4dubP1JVUOXowXtexDkpjlkgLWVDaGnmcJBInjkF7ZOZ5RqMBnmPTboR57AJ3rAZjLugc=w16383"
     LOGO_BACKGROUND: null
@@ -2841,6 +2938,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Serra":
     LOGO_URL: "https://www.jurasurleman.com/content/themes/jurasurleman/assets/images/svg/logo/JSL_COUL.png"
     LOGO_BACKGROUND: null
@@ -2870,6 +2968,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "La Tzoumaz":
     LOGO_URL: "https://4vallees.ch/assets/img/logo_tzoumaz.png"
     LOGO_BACKGROUND: null
@@ -2899,6 +2998,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Laax":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -2928,6 +3028,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "L'Abbaye":
     LOGO_URL: "https://static.myvalleedejoux.ch/Logo-OTVallee24.png?1773069626"
     LOGO_BACKGROUND: null
@@ -2957,6 +3058,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Langenbruck":
     LOGO_URL: "https://deinkick.ch/wp-content/uploads/DeinKick_Logo_Redesign.svg"
     LOGO_BACKGROUND: null
@@ -2986,6 +3088,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Lauenen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3015,6 +3118,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Le Brassus":
     LOGO_URL: "https://static.myvalleedejoux.ch/Logo-OTVallee24.png?1773069626"
     LOGO_BACKGROUND: null
@@ -3044,6 +3148,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Le Pâquier – Crêt-du-Puy":
     LOGO_URL: "https://www.cretdupuy.com/media/yootheme/cache/79/logo_cretdupuy-790354a8.webp"
     LOGO_BACKGROUND: null
@@ -3073,6 +3178,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Lenk":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3102,6 +3208,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Breuleux":
     LOGO_URL: "https://telebreuleux.ch/wp-content/uploads/2019/01/cropped-banner-1.jpg"
     LOGO_BACKGROUND: null
@@ -3131,6 +3238,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Crosets":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -3160,6 +3268,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Diablerets":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3189,6 +3298,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Genevez":
     LOGO_URL: "https://www.telegenevez.ch/wp-content/uploads/2017/10/Logo-teleski_square.jpg"
     LOGO_BACKGROUND: null
@@ -3218,6 +3328,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Loges - La Vue-des-Alpes":
     LOGO_URL: "https://scontent-zrh1-1.xx.fbcdn.net/v/t39.30808-1/302166757_498987622233034_7012594634100709946_n.png?stp=dst-png_s200x200&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=VAJWyOjpCJYQ7kNvwEcRmI9&_nc_oc=Adk0J2Qabalp3dR2IWJ59jGmXIOKWJqd69pNz2ojqQBozm0tMBx20GIhdRpxeLg2SOA&_nc_zt=24&_nc_ht=scontent-zrh1-1.xx&_nc_gid=KfM3Fl3nfJJM6-dblZcnEg&_nc_ss=8&oh=00_Afz0Bo8RGbI1DGi9FE-Y52NsIrn8V6Vqntz6H3ptJBN8vQ&oe=69B6812D"
     LOGO_BACKGROUND: null
@@ -3247,6 +3358,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Marécottes - Salvan":
     LOGO_URL: "https://www.verticalp-lesmarecottes.ch/UserFiles/thumbs/300x/images-mb-telemarecottes/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -3276,6 +3388,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Mosses":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3305,6 +3418,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Paccots":
     LOGO_URL: "https://www.station-les-paccots.ch/wp-content/uploads/2015/10/les-paccots_logo.png"
     LOGO_BACKGROUND: null
@@ -3334,6 +3448,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: "0-16"
+      URL: null
   "Les Pléiades":
     LOGO_URL: "https://www.lespleiades.ch/images/header_logo.png"
     LOGO_BACKGROUND: null
@@ -3363,6 +3478,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Prés d'Orvin":
     LOGO_URL: "https://presdorvin-ski.ch/wp-content/uploads/2020/12/loho_H150.png"
     LOGO_BACKGROUND: null
@@ -3392,6 +3508,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Rasses – Sainte-Croix":
     LOGO_URL: "https://www.ski-vaud.ch/web/templates/skiweb/images/logo.png"
     LOGO_BACKGROUND: null
@@ -3421,6 +3538,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Les Verrières":
     LOGO_URL: "https://www.televerrieres.ch/style/top.png"
     LOGO_BACKGROUND: null
@@ -3450,6 +3568,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Leukerbad":
     LOGO_URL: "https://leukerbad.ch/assets/images/logos/primary/logo-with-claim-fr-CH.svg"
     LOGO_BACKGROUND: null
@@ -3479,6 +3598,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Leysin":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3508,6 +3628,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Leysin-Les Mosses-La Lécherette":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3537,6 +3658,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Linden":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3566,6 +3688,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "L'Orient":
     LOGO_URL: "https://static.myvalleedejoux.ch/Logo-OTVallee24.png?1773069626"
     LOGO_BACKGROUND: null
@@ -3595,6 +3718,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Lötschental - Lauchernalp":
     LOGO_URL: "https://bruhnpartner.com/wp-content/uploads/2024/10/logo-loetschental.png"
     LOGO_BACKGROUND: null
@@ -3624,6 +3748,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Marbacheg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3653,6 +3778,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Mayens de Conthey":
     LOGO_URL: "https://www.teleconthey.ch/custom-storage/logo.svg"
     LOGO_BACKGROUND: null
@@ -3682,6 +3808,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Meiringen - Hasliberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3711,6 +3838,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Melchsee - Frutt":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3740,6 +3868,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Moléson - Gruyères":
     LOGO_URL: "https://www.moleson.ch/wp-content/themes/ergopix/images/logo-w.svg"
     LOGO_BACKGROUND: "black"
@@ -3769,6 +3898,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: 16-24
       LIBELLE_ENFANT: 6-15
+      URL: "https://www.moleson.ch/tarifs/"
   "Moosalp":
     LOGO_URL: "https://www.moosalpregion.ch/wp-content/uploads/2019/06/logo-mossalp.svg"
     LOGO_BACKGROUND: null
@@ -3798,6 +3928,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Morgins":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -3827,6 +3958,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Mürren - Schilthorn":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3856,6 +3988,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Münster-Geschinen":
     LOGO_URL: "https://www.skilift-muenster-geschinen.ch/templates/skilift-muenster/img/logo.png"
     LOGO_BACKGROUND: null
@@ -3885,6 +4018,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Mythenregion":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3914,6 +4048,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Nara":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -3943,6 +4078,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Nax - Mont-Noble":
     LOGO_URL: "https://naxmontnoble.ch/fileadmin/user_upload/documents/Nax_Region/Logos/logo-nax-region-white.png"
     LOGO_BACKGROUND: "#1c1c1c"
@@ -3972,6 +4108,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Nendaz":
     LOGO_URL: "https://static.nendaz.ch/210/logo-nendaz-ZTERUTWR.svg#black"
     LOGO_BACKGROUND: null
@@ -4001,6 +4138,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Niederhorn Beatenberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4030,6 +4168,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Oberegg":
     LOGO_URL: "oberegg.jpg"
     LOGO_BACKGROUND: null
@@ -4059,6 +4198,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Obergoms":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4088,6 +4228,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Obersaxen - Val Lumnezia":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4117,6 +4258,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Oberwald":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4146,6 +4288,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Oltingen":
     LOGO_URL: "https://www.skiriege-oltingen.ch/wp-content/uploads/2024/01/pic10-2.jpg"
     LOGO_BACKGROUND: null
@@ -4175,6 +4318,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Ottenleue":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4204,6 +4348,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Ovronnaz":
     LOGO_URL: "https://www.ovronnaz.ch/wp-content/uploads/2023/07/logo_big.png"
     LOGO_BACKGROUND: null
@@ -4233,6 +4378,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Pays du St-Bernard":
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
@@ -4262,6 +4408,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Pizol - Heidiland":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4291,6 +4438,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Portes du Soleil":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -4320,6 +4468,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "R!uschegg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4349,6 +4498,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rathvel":
     LOGO_URL: "https://www.rathvel.ch/hiver/img/Logo/Logo-rathvel.svg"
     LOGO_BACKGROUND: null
@@ -4378,6 +4528,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Riffenmatt":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4407,6 +4558,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rigi":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4436,6 +4588,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rochers de Naye - Caux":
     LOGO_URL: "montreux.png"
     LOGO_BACKGROUND: null
@@ -4465,6 +4618,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rossberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4494,6 +4648,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rosswald":
     LOGO_URL: "https://www.rosswald-bahnen.ch/wp-content/uploads/2022/05/rosswaldbahnen-logo.png"
     LOGO_BACKGROUND: null
@@ -4523,6 +4678,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Rothwald":
     LOGO_URL: "https://www.rothwald.ch/home/logobild.png"
     LOGO_BACKGROUND: null
@@ -4552,6 +4708,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saanenmöser":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4581,6 +4738,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saas-Almagell":
     LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
     LOGO_BACKGROUND: null
@@ -4610,6 +4768,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saas-Balen":
     LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
     LOGO_BACKGROUND: null
@@ -4639,6 +4798,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saas-Fee":
     LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
     LOGO_BACKGROUND: null
@@ -4668,6 +4828,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saas-Grund":
     LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
     LOGO_BACKGROUND: null
@@ -4697,6 +4858,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Saint-George":
     LOGO_URL: "https://www.stgeorge.ch/gimg/79-83-off/Editor/ecusson/ecusson.gif"
     LOGO_BACKGROUND: null
@@ -4726,6 +4888,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Samedan":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4755,6 +4918,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Samnaun":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4784,6 +4948,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Sarn - Heinzenberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4813,6 +4978,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Sattel - Hochstuckli":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4842,6 +5008,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Savognin":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4871,6 +5038,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schönengrund":
     LOGO_URL: "https://www.schneerde.ch/_assets/9d9b5d6e4b7ae5628719b159f248fe77/Images/logo_schneerde.png"
     LOGO_BACKGROUND: null
@@ -4900,6 +5068,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schwanden - Sigriswil - Justistal":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4929,6 +5098,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schwarzsee":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4958,6 +5128,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schwellbrunn":
     LOGO_URL: "https://www.skilift-schwellbrunn.ch/.cm4all/mediadb/Skilift/Logo%20Skilift%20ohne%20Hintergrund%202.png"
     LOGO_BACKGROUND: null
@@ -4987,6 +5158,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schwengimatt":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5016,6 +5188,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Schwyz - Ibergeregg (Mythen)":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5045,6 +5218,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Scuol":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5074,6 +5248,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Sedrun":
     LOGO_URL: "https://www.andermatt-sedrun-disentis.ch/themes/andermatt/assets/footer.svg"
     LOGO_BACKGROUND: null
@@ -5103,6 +5278,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Selital":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5132,6 +5308,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Snowpark Goms":
     LOGO_URL: "https://www.snowpark-goms.ch/-_-/res/0c0fe66c-29f7-4094-840e-c2668b4969a5/images/files/0c0fe66c-29f7-4094-840e-c2668b4969a5/83288d52-3d35-42cd-a31c-6a9ce8ae394c/160-21/b32001d61f93e90aacfd35d766bcd979c48d285a"
     LOGO_BACKGROUND: null
@@ -5161,6 +5338,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Sommartel – Le Locle":
     LOGO_URL: "https://teleski-sommartel.ch/wp-content/uploads/2017/07/logo.png"
     LOGO_BACKGROUND: null
@@ -5190,6 +5368,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Sörenberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5219,6 +5398,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Spittelmatte":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5248,6 +5428,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Splügen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5277,6 +5458,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Springeboden":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5306,6 +5488,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "St. Antönien":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5335,6 +5518,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "St. Cergue":
     LOGO_URL: "https://www.st-cergue.ch/dist/saint-cergue/2025/images/logo.c1d159b54db9565d854a.png"
     LOGO_BACKGROUND: null
@@ -5364,6 +5548,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "St. Moritz - Corviglia":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5393,6 +5578,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "St-Luc Chandolin":
     LOGO_URL: "https://static.valdanniviers.ch/anniviers-dark-fr.svg?1772534428"
     LOGO_BACKGROUND: null
@@ -5422,6 +5608,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Stich Opfertshofen":
     LOGO_URL: "https://data.shn.ch/styles/np8_full/s3/media/2017/01/14/skilift_opfertshofen.jpg?itok=gIVC_bNz"
     LOGO_BACKGROUND: null
@@ -5451,6 +5638,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Stoos":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5480,6 +5668,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Téléski de Nods":
     LOGO_URL: "https://www.teleskinods.ch/wp-content/uploads/2018/02/cropped-HG1.jpg"
     LOGO_BACKGROUND: null
@@ -5509,6 +5698,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Téléski du Dzora":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5538,6 +5728,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Téléski Sous le Mont":
     LOGO_URL: "https://tavannes.ch/wp-content/uploads/2024/02/tavannes-complet.svg"
     LOGO_BACKGROUND: null
@@ -5567,6 +5758,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Thyon 4 Vallées":
     LOGO_URL: "https://4vallees.ch/assets/img/logo_thyon.png"
     LOGO_BACKGROUND: null
@@ -5596,6 +5788,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Tramelan":
     LOGO_URL: "https://vcdn.bergfex.at/images/resized/5b/50ccb0936c2aa85b_dea6960414f90f6d.png"
     LOGO_BACKGROUND: null
@@ -5625,6 +5818,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Tschappina Heinzenberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5654,6 +5848,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Tschiertschen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5683,6 +5878,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Unter dem Birg-Engstligenalp":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5712,6 +5908,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Unterbäch":
     LOGO_URL: "https://unterbaech.ch/wp-content/uploads/2020/07/logo-unterbaech-sportbahnen.svg"
     LOGO_BACKGROUND: null
@@ -5741,6 +5938,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Unterbäch - Eischoll":
     LOGO_URL: "https://unterbaech.ch/wp-content/uploads/2020/07/logo-unterbaech-sportbahnen.svg"
     LOGO_BACKGROUND: null
@@ -5770,6 +5968,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Urnäsch":
     LOGO_URL: "https://skilift-urnaesch.ch/wp-content/uploads/2017/08/cropped-cropped-cropped-Plakat-1-1-1.jpg"
     LOGO_BACKGROUND: null
@@ -5799,6 +5998,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Val D'anniviers":
     LOGO_URL: "https://static.valdanniviers.ch/anniviers-dark-fr.svg?1773224467"
     LOGO_BACKGROUND: null
@@ -5828,6 +6028,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Val Mustair - Minschuns":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5857,6 +6058,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Vallée de joux":
     LOGO_URL: "https://static.myvalleedejoux.ch/Logo-OTVallee24.png?1773069626"
     LOGO_BACKGROUND: null
@@ -5886,6 +6088,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Verbier":
     LOGO_URL: "https://4vallees.ch/assets/img/logo_verbier.png"
     LOGO_BACKGROUND: null
@@ -5915,6 +6118,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Vercorin":
     LOGO_URL: "https://infosnow.ch/~apgmontagne/?id=169&lang=fr&tab=map-wi&zoom=1500,0,1,500"
     LOGO_BACKGROUND: null
@@ -5944,6 +6148,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Verrières - Côte-aux-Fées":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -5973,6 +6178,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Veysonnaz":
     LOGO_URL: "https://static.veysonnaz.ch/214/logo-veysonnaz-QO3NUJIL.svg#black"
     LOGO_BACKGROUND: null
@@ -6002,6 +6208,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Vichères - Liddes":
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
@@ -6031,6 +6238,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Villars-Gryon":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6060,6 +6268,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Villars-Gryon-Diablerets":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6089,6 +6298,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Visperterminen":
     LOGO_URL: "https://static-ski.ticketcorner.ch/venue/visperterminen-logo-partnershop.png"
     LOGO_BACKGROUND: null
@@ -6118,6 +6328,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Vögelinsegg":
     LOGO_URL: "https://skilifte-speicher.ch/wp-content/uploads/2018/11/logos_fuer_Navibar.png"
     LOGO_BACKGROUND: null
@@ -6147,6 +6358,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Waldegg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6176,6 +6388,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Wegenstetten":
     LOGO_URL: "https://www.wegenstetten.ch/dist/wegenstetten/2020/images/logo.7d96ba678987be2659a0.svg"
     LOGO_BACKGROUND: null
@@ -6205,6 +6418,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Wildhaus - Toggenburg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6234,6 +6448,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Winteregg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6263,6 +6478,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Zermatt":
     LOGO_URL: "https://zermatt.swiss/_ipx/f_webp&s_156x117/images/logo.png"
     LOGO_BACKGROUND: null
@@ -6292,6 +6508,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Zinal":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6321,6 +6538,7 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
   "Zuoz":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6350,3 +6568,4 @@ stations:
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
+      URL: null
