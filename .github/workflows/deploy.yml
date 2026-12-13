@@ -25,6 +25,23 @@ jobs:
       - run: npm install
       - run: npm run generate
 
+      - name: Create root redirect
+        run: |
+          cat > .output/public/index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="fr">
+            <head>
+              <meta charset="utf-8">
+              <meta http-equiv="refresh" content="0;url=/fr/">
+              <link rel="canonical" href="https://swissskimap.com/fr/">
+              <title>Swiss Ski Map</title>
+            </head>
+            <body>
+              <p>Redirection vers <a href="/fr/">Swiss Ski Map</a>...</p>
+            </body>
+          </html>
+          EOF
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .output/public
