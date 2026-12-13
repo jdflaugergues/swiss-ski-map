@@ -15,6 +15,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { httpEquiv: 'X-UA-Compatible', content: 'IE=edge' },
         { name: 'theme-color', content: '#1e40af' },
+        { name: 'google-adsense-account', content:'ca-pub-5024842241374839'}
       ]
     }
   },
