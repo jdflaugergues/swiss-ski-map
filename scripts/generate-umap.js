@@ -2,7 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 
-const BASE_SWISS_SKI_MAP_URL = 'https://jdflaugergues.github.io/swiss-ski-map'
+const BASE_SWISS_SKI_MAP_URL = 'https://swissskimap.com'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const umapPath = path.join(
@@ -269,7 +269,7 @@ ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
   const newUmap = JSON.parse(JSON.stringify(umap))
 
   newUmap.properties.name = translations[lang].name
-  newUmap.properties.permanentCredit = `<span data-ref="short">${translations[lang].editeur}: <a target="_blank" href="https://www.instagram.com/jondfl/"><strong>Jonathan de Flaugergues </strong></a> - <a target="_blank" href="https://jdflaugergues.github.io/swiss-ski-map/"> <strong>Swiss Ski Map</strong></a><strong> - ${new Date().getFullYear()}</strong></span>`
+  newUmap.properties.permanentCredit = `<span data-ref="short">${translations[lang].editeur}: <a target="_blank" href="https://www.instagram.com/jondfl/"><strong>Jonathan de Flaugergues </strong></a> - <a target="_blank" href="https://swissskimap.com/"> <strong>Swiss Ski Map</strong></a><strong> - ${new Date().getFullYear()}</strong></span>`
   newUmap.properties.fields = [
     { key: 'magicPass', type: 'Boolean' },
     { key: 'kmPistes', type: 'Number' },

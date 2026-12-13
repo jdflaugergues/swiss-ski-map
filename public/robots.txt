@@ -2,7 +2,7 @@ User-Agent: *
 Allow: /swiss-ski-map/
 
 # Sitemaps
-Sitemap: https://jdflaugergues.github.io/swiss-ski-map/sitemap.xml
+Sitemap: https://swissskimap.com/sitemap.xml
 
 # Specific rules for major bots
 User-Agent: Googlebot

@@ -3,32 +3,32 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- French version -->
   <url>
-    <loc>https://jdflaugergues.github.io/swiss-ski-map/fr/</loc>
+    <loc>https://swissskimap.com/fr/</loc>
     <lastmod>2026-03-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jdflaugergues.github.io/swiss-ski-map/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jdflaugergues.github.io/swiss-ski-map/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swissskimap.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swissskimap.com/en/"/>
   </url>
 
   <!-- German version -->
   <url>
-    <loc>https://jdflaugergues.github.io/swiss-ski-map/de/</loc>
+    <loc>https://swissskimap.com/de/</loc>
     <lastmod>2026-03-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jdflaugergues.github.io/swiss-ski-map/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jdflaugergues.github.io/swiss-ski-map/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swissskimap.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://swissskimap.com/en/"/>
   </url>
 
   <!-- English version -->
   <url>
-    <loc>https://jdflaugergues.github.io/swiss-ski-map/en/</loc>
+    <loc>https://swissskimap.com/en/</loc>
     <lastmod>2026-03-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://jdflaugergues.github.io/swiss-ski-map/fr/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://jdflaugergues.github.io/swiss-ski-map/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://swissskimap.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://swissskimap.com/de/"/>
   </url>
 </urlset>
 

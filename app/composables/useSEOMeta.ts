@@ -16,7 +16,7 @@ export function useSEOMeta() {
   const { locale, t } = useI18n()
 
   const getSEOConfig = (): SEOConfig => {
-    const baseUrl = 'https://jdflaugergues.github.io/swiss-ski-map'
+    const baseUrl = 'https://swissskimap.com'
     const currentUrl = `${baseUrl}/${locale.value}/`
 
     const configs: Record<string, Omit<SEOConfig, 'locale'>> = {
@@ -48,7 +48,7 @@ export function useSEOMeta() {
   }
 
   const getAlternateLinks = () => {
-    const baseUrl = 'https://jdflaugergues.github.io/swiss-ski-map'
+    const baseUrl = 'https://swissskimap.com'
     return [
       { rel: 'alternate', hreflang: 'fr', href: `${baseUrl}/fr/` },
       { rel: 'alternate', hreflang: 'de', href: `${baseUrl}/de/` },
@@ -74,7 +74,7 @@ export function useSEOMeta() {
       'author': {
         '@type': 'Organization',
         'name': 'Swiss Ski Map',
-        'url': 'https://jdflaugergues.github.io/swiss-ski-map/'
+        'url': 'https://swissskimap.com/'
       },
       'inLanguage': config.locale,
       'operatingSystem': 'All',

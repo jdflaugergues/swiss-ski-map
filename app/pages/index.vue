@@ -1,10 +1,10 @@
 <template>
   <!-- Alternate language links for SEO -->
   <Head>
-    <Link rel="alternate" hreflang="fr" href="https://jdflaugergues.github.io/swiss-ski-map/fr/" />
-    <Link rel="alternate" hreflang="de" href="https://jdflaugergues.github.io/swiss-ski-map/de/" />
-    <Link rel="alternate" hreflang="en" href="https://jdflaugergues.github.io/swiss-ski-map/en/" />
-    <Link rel="alternate" hreflang="x-default" href="https://jdflaugergues.github.io/swiss-ski-map/fr/" />
+    <Link rel="alternate" hreflang="fr" href="https://swissskimap.com/fr/" />
+    <Link rel="alternate" hreflang="de" href="https://swissskimap.com/de/" />
+    <Link rel="alternate" hreflang="en" href="https://swissskimap.com/en/" />
+    <Link rel="alternate" hreflang="x-default" href="https://swissskimap.com/fr/" />
   </Head>
 
   <main class="flex-1 bg-gradient-to-b from-blue-50 to-white text-blue-900 relative">
