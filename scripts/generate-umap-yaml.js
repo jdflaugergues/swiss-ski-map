@@ -14,6 +14,15 @@ const yamlPath = path.join(__dirname, 'input.yaml')
 
 const translations = {
   fr: {
+    mountains: {
+      "Alpes Lépontines": "Alpes Lépontines",
+      "Alpes Uranaises": "Alpes Uranaises",
+      "Jura": "Jura",
+      "Préalpes Appenzelloises": "Préalpes Appenzelloises",
+      "Alpes Valaisannes": "Alpes Valaisannes",
+      "Alpes Glaronaises": "Alpes Glaronaises",
+      "Alpes Bernoises": "Alpes Bernoises",
+    },
     name: 'La carte interactive des stations de ski en Suisse',
     infos: 'INFOS',
     altitudes: 'Altitudes',
@@ -40,6 +49,15 @@ const translations = {
   },
 
   en: {
+    mountains: {
+      "Alpes Lépontines": "Lepontine Alps",
+      "Alpes Uranaises": "Uri Alps",
+      "Jura": "Jura",
+      "Préalpes Appenzelloises": "Appenzell Prealps",
+      "Alpes Valaisannes": "Valais Alps",
+      "Alpes Glaronaises": "Glarus Alps",
+      "Alpes Bernoises": "Bernese Alps"
+    },
     name: 'Interactive map of ski resorts in Switzerland',
     infos: 'INFO',
     altitudes: 'Altitudes',
@@ -66,6 +84,15 @@ const translations = {
   },
 
   de: {
+    mountains: {
+      "Alpes Lépontines": "Lepontinische Alpen",
+      "Alpes Uranaises": "Urner Alpen",
+      "Jura": "Jura",
+      "Préalpes Appenzelloises": "Appenzeller Voralpen",
+      "Alpes Valaisannes": "Walliser Alpen",
+      "Alpes Glaronaises": "Glarner Alpen",
+      "Alpes Bernoises": "Berner Alpen"
+    },
     name: 'Interaktive Karte der Skigebiete in der Schweiz',
     infos: 'INFOS',
     altitudes: 'Höhenlagen',
@@ -287,7 +314,7 @@ function buildDescriptions(lang) {
       : ''
 
     const content = `
-${logo}${infoUrl}${altitudes}${pistes}${remontees}${nbPistes}${kmPistes}
+${logo}${altitudes}${pistes}${remontees}${nbPistes}${kmPistes}
 ${tarifTitle}
 ${tarifAdulte}${tarifSenior}${tarifJeune}${tarifEnfant}${tarifsFooter}${magicPassLine}
 ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
@@ -323,6 +350,13 @@ ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
   ]
 
   newUmap.layers.forEach((layer) => {
+    const layerName = normalize(layer.properties?.name)
+    const translatedMountain = translations[lang].mountains?.[layerName]
+
+    if (translatedMountain) {
+      layer.properties.name = translatedMountain
+    }
+
     layer.features.forEach((feature) => {
       const name = normalize(feature.properties?.name)
       if (name && mapDesc[name]?.description) {
