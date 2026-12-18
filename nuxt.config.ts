@@ -16,6 +16,19 @@ export default defineNuxtConfig({
         { httpEquiv: 'X-UA-Compatible', content: 'IE=edge' },
         { name: 'theme-color', content: '#1e40af' },
         { name: 'google-adsense-account', content:'ca-pub-5024842241374839'}
+      ],
+      script: [
+        {
+          src: 'https://www.googletagmanager.com/gtm.js?id=GTM-M4VD2F5W',
+          async: true
+        },
+        {
+          innerHTML: `
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `
+        }
       ]
     }
   },

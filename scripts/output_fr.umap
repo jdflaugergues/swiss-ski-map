@@ -100,6 +100,414 @@
         {
           "type": "Feature",
           "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.738581,
+              46.728683
+            ]
+          },
+          "properties": {
+            "name": "Schwanden - Sigriswil - Justistal",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://www.ski-schwanden-sigriswil.ch/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-22-at-22.32.02-1-e1792913985108.jpg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1070m - 1460m**\n**Pistes: 🔵55% | 🔴30% | ⚫15%**\n**Remontées mécaniques: 3**\n**Pistes: 10**\n**Domaine skiable: 20 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 37.- CHF**\n**Enfant : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.ski-schwanden-sigriswil.ch/|Site internet]]**\n**🎥 [[https://sternwarte-planetarium.ch/webcam/current.jpg|Webcams]]**\n**🗺️ [[https://www.ski-schwanden-sigriswil.ch/wp-content/uploads/2019/11/Pisten_Schwanden_Wilerallmi.pdf|Télécharger plan pdf]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/schwanden.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/schwanden.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 20,
+            "price": 37
+          },
+          "id": "8Gauq"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.685559,
+              46.751285
+            ]
+          },
+          "properties": {
+            "name": "Heiligenschwendi",
+            "description": "**Altitudes: 1102m - 1152m**\n**Pistes: 🔵100% | 🔴0% | ⚫0%**\n**Remontées mécaniques: 1**\n**Pistes: 1**\n**Domaine skiable: 0.3 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 20.- CHF**\n**Enfant : 15.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n\n**🌐 [[https://asigrist20.wixsite.com/website|Site internet]]**\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": 0.3,
+            "price": 20
+          },
+          "id": "tct88"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.678907,
+              46.769513
+            ]
+          },
+          "properties": {
+            "name": "Homberg",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://skilift-homberg.ch/wp-content/uploads/2023/01/logo-png.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 940m - 1093m**\n**Pistes: 🔵0.8% | 🔴1.4% | ⚫0.8%**\n**Remontées mécaniques: 1**\n**Pistes: 3**\n**Domaine skiable: 3 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 25.- CHF**\n**Enfant : 20.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://skilift-homberg.ch/preise/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://skilift-homberg.ch/|Site internet]]**\n**🎥 [[https://webcam.synology.me/cam/pics/CurrentPicture.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://skilift-homberg.ch/wp-content/uploads/2023/02/Pistenplan-1024x755.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://skilift-homberg.ch/wp-content/uploads/2023/02/Pistenplan-1024x755.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 3,
+            "price": 25
+          },
+          "id": "wl0e1"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.862048,
+              46.731905
+            ]
+          },
+          "properties": {
+            "name": "Habkern",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://image.jimcdn.com/app/cms/image/transf/dimension=149x1024:format=jpg/path/se1e1ccbf049558c2/image/i13dc21abb4c979ac/version/1787156137/image.jpg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1100m - 1328m**\n**Pistes: 🔵20% | 🔴40% | ⚫40%**\n**Remontées mécaniques: 2**\n**Pistes: 5**\n**Domaine skiable: 8 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (16+) : 37.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.skilifthabkern.ch/tarife/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.skilifthabkern.ch/|Site internet]]**\n**🎥 [[https://www.webcam-4insiders.com/de/Webcam-Habkern/14766-Habkern-Webcam.php|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://image.jimcdn.com/app/cms/image/transf/dimension=681x10000:format=png/path/se1e1ccbf049558c2/image/i2130b5cfd25f5227/version/1794120909/image.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://image.jimcdn.com/app/cms/image/transf/dimension=681x10000:format=png/path/se1e1ccbf049558c2/image/i2130b5cfd25f5227/version/1794120909/image.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 8,
+            "price": 37
+          },
+          "id": "g0xYT"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.8263,
+              46.782577
+            ]
+          },
+          "properties": {
+            "name": "Eriz",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/eriz_skilift-scaled.gif\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1005m - 1400m**\n**Pistes: 🔵50% | 🔴25% | ⚫25%**\n**Remontées mécaniques: 4**\n**Pistes: 5**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20+) : 35.- CHF**\n**Jeune (16-19) : 30.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://snowparkeriz.ch/tarife/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://snowparkeriz.ch/|Site internet]]**\n**🎥 [[https://eriz.n-tree.ch/livebild.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/Pistenplan.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/Pistenplan.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 6,
+            "price": 35
+          },
+          "id": "A5Hwk"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.815914,
+              46.704248
+            ]
+          },
+          "properties": {
+            "name": "Waldegg",
+            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": "",
+            "price": ""
+          },
+          "id": "afOY2"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.765446,
+              46.690929
+            ]
+          },
+          "properties": {
+            "name": "Niederhorn Beatenberg",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/niederhorn.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1130m - 1950m**\n**Pistes: 🔵40% | 🔴60% | ⚫0%**\n**Remontées mécaniques: 2**\n**Pistes: 4**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 49.- CHF**\n**Enfant : 24.50 CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.niederhorn.ch/fr/activites/skifahren-snowboarden|Site internet]]**\n**🎥 [[https://niederhornbahn.roundshot.com/#/init-lang/fr|Webcams]]**\n**🗺️ [[https://www.niederhorn.ch/fr/installations|Plan interactif des pistes]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.sanity.io/files/66ts6nrx/production/05a50bc650fb0455d0363d8df6a5478a8e8f681b.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.sanity.io/files/66ts6nrx/production/05a50bc650fb0455d0363d8df6a5478a8e8f681b.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 6,
+            "price": 49
+          },
+          "id": "bGKKj"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.895694,
+              46.850037
+            ]
+          },
+          "properties": {
+            "name": "Marbach - Marbachegg",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://www.marbachegg.ch/images/logo-marbachegg-rgb.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 872m - 1500m**\n**Pistes: 🔵67% | 🔴33% | ⚫0%**\n**Remontées mécaniques: 3**\n**Pistes: 6**\n**Domaine skiable: 10 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (16+) : 45.- CHF**\n**Senior : 35.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://shop.e-guma.ch/marbachegg-bahnen/de/tickets/c/winter-3782022|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.marbachegg.ch/de/winter/skifahren-snowbarden|Site internet]]**\n**🎥 [[https://www.marbachegg.ch/de/informationen/webcam|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.bfldr.com/WIENNW6Q/as/x64pprm7wxn4twgmtqhhs/Marbach?auto=webp&width=2048\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.bfldr.com/WIENNW6Q/as/x64pprm7wxn4twgmtqhhs/Marbach?auto=webp&width=2048\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 10,
+            "price": 45
+          },
+          "id": "MhbIx"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.033452,
+              46.821471
+            ]
+          },
+          "properties": {
+            "name": "Sörenberg",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://www.soerenberg.ch/fileadmin/_processed_/b/2/csm_Logo-Soerenberg_533a0ed9c2.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1166m - 2350m**\n**Pistes: 🔵57% | 🔴24% | ⚫19%**\n**Remontées mécaniques: 14**\n**Pistes: 31**\n**Domaine skiable: 42 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20-64) : 64.- CHF**\n**Senior (65+) : 51.- CHF**\n**Jeune (8-19) : 32.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://shop.soerenberg.ch/fr/winter|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.soerenberg.ch/fr/voir-decouvrir/hiver/ski-a-soerenberg|Site internet]]**\n**🎥 [[https://www.soerenberg.ch/fr/fr/webcams|Webcams]]**\n**🗺️ [[https://www.siscontrol.ch/s088/sismap/soerenberg/2?showSlopeLabels=true|Plan interactif des pistes]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.bfldr.com/WIENNW6Q/as/9fx7qjqj6fg92n6rgrtxw3h7/Srenberg?auto=webp&width=2048\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.bfldr.com/WIENNW6Q/as/9fx7qjqj6fg92n6rgrtxw3h7/Srenberg?auto=webp&width=2048\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 42,
+            "price": 64
+          },
+          "id": "I3Kkr"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.271031,
+              46.77423
+            ]
+          },
+          "properties": {
+            "name": "Melchsee - Frutt",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://frutt.ch/uploads/_layout/Frutt-Footer.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1080m - 2255m**\n**Pistes: 🔵55% | 🔴18% | ⚫27%**\n**Remontées mécaniques: 15**\n**Domaine skiable: 36 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20-63) : 69.- CHF**\n**Senior (64+) : 52.- CHF**\n**Jeune (16-19) : 49.- CHF**\n**Enfant (6-16) : 28.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://frutt.ticketcorner.ch/fr/melchsee-frutt/domaine-skiable-51/forfait|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://frutt.ch/winter|Site internet]]**\n**🎥 [[https://frutt.ch/wetter|Webcams]]**\n**🗺️ [[https://infosnow.ch/~apgmontagne/?id=117&tab=map-wi&lang=de|Plan interactif des pistes]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://vcdn.bergfex.at/images/resized/74/54713556a58e1f74_d9196d1203e304c1.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://vcdn.bergfex.at/images/resized/74/54713556a58e1f74_d9196d1203e304c1.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 36,
+            "price": 69
+          },
+          "id": "rzBtB"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.199663,
+              46.739331
+            ]
+          },
+          "properties": {
+            "name": "Meiringen - Hasliberg",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://fr.meiringen-hasliberg.ch/daten/logo/bmh_logo.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1050m - 2433m**\n**Pistes: 🔵28% | 🔴51% | ⚫13%**\n**Remontées mécaniques: 13**\n**Pistes: 23**\n**Domaine skiable: 60 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20+) : 65.- CHF**\n**Jeune (16-20) : 49.- CHF**\n**Enfant (6-16) : 33.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://fr.meiringen-hasliberg.ch/Infos/tarife|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://fr.meiringen-hasliberg.ch/winter/skifahren|Site internet]]**\n**🎥 [[https://fr.meiringen-hasliberg.ch/Infos/webcam|Webcams]]**\n**🗺️ [[https://www.siscontrol.ch/m007/sismap/meiringen/2?x=3&y=575&layerSelector=close|Plan interactif des pistes]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.bfldr.com/WIENNW6Q/as/r528gv57n3g35gqs43qpf2x/Meiringen-Hasliberg_trailmap_2025?auto=webp&width=2048\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.bfldr.com/WIENNW6Q/as/r528gv57n3g35gqs43qpf2x/Meiringen-Hasliberg_trailmap_2025?auto=webp&width=2048\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 60,
+            "price": 65
+          },
+          "id": "OZDmu"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.101044,
+              46.82479
+            ]
+          },
+          "properties": {
+            "name": "Giswil - Mörlialp",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Ctrim=0;0;0;0%2Cwidth=480%2Cheight=266/image/554734786/fee0a0eb-2aba-4bae-9037-8b55fb6af569.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1350m - 1842m**\n**Pistes: 🔵21% | 🔴50% | ⚫21%**\n**Remontées mécaniques: 6**\n**Pistes: 9**\n**Domaine skiable: 14 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20+) : 45.- CHF**\n**Jeune (16-19) : 35.- CHF**\n**Enfant (6-15) : 13.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.moerlialp.ch/preise/skifahren/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.moerlialp.ch/|Site internet]]**\n**🎥 [[https://moerlialp-webcam.com/|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://static.stnet.ch/wispo/images/23/picture-3967/3967-o.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://static.stnet.ch/wispo/images/23/picture-3967/3967-o.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 14,
+            "price": 45
+          },
+          "id": "RHQrp"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.411665,
+              46.821471
+            ]
+          },
+          "properties": {
+            "name": "Engelberg - Titlis",
+            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": "",
+            "price": ""
+          },
+          "id": "biagG"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.361754,
+              46.912047
+            ]
+          },
+          "properties": {
+            "name": "Dallenwil - Wirzweli",
+            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": "",
+            "price": ""
+          },
+          "id": "9d73Q"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.892475,
+              46.814188
+            ]
+          },
+          "properties": {
+            "name": "Bumbach Schangnau",
+            "description": "<div style=\"text-align:center; background-color:#AD9360; padding:0.5rem; border-radius:0.25rem;\"><img src=\"https://bumbach.ch/wp-content/uploads/2023/09/skilifte-bumbach_logo_weiss-1024x634.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 920m - 1355m**\n**Pistes: 🔵50% | 🔴50% | ⚫0%**\n**Remontées mécaniques: 4**\n**Pistes: 6**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (>20) : 39.- CHF**\n**Senior (>64) : 36.- CHF**\n**Jeune (16-20) : 36.- CHF**\n**Enfant (6-15) : 28.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://bumbach.ch/skibetrieb/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://bumbach.ch/|Site internet]]**\n**🎥 [[https://www.rosegg.ch/webcam/aktuell.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://bumbach.ch/wp-content/uploads/2025/09/Panoramakarte_2025_2026.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://bumbach.ch/wp-content/uploads/2025/09/Panoramakarte_2025_2026.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 6,
+            "price": 39
+          },
+          "id": "yY9Xx"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              8.473892,
+              46.965142
+            ]
+          },
+          "properties": {
+            "name": "Beckenried - Klewenalp",
+            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": "",
+            "price": ""
+          },
+          "id": "q3gk1"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.67704,
+              46.844519
+            ]
+          },
+          "properties": {
+            "name": "Linden",
+            "description": "<div style=\"text-align:center; background-color:#21324e; padding:0.5rem; border-radius:0.25rem;\"><img src=\"https://www.skilift-linden.ch/themes/stageone_1.1/img/skilift-linden-schindelberg-logo-invertiert.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 920m - 1088m**\n**Pistes: 🔵100% | 🔴0% | ⚫0%**\n**Remontées mécaniques: 3**\n**Pistes: 3**\n**Domaine skiable: 2.2 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 35.- CHF**\n**Enfant : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.skilift-linden.ch/|Site internet]]**\n**🎥 [[https://www.skilift-linden.ch/images/Livecam/cam1/current.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://www.skilift-linden.ch/images/content/bilder/inhalt/skigebiet/skigebiet-linden-lageplan-anlagen.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://www.skilift-linden.ch/images/content/bilder/inhalt/skigebiet/skigebiet-linden-lageplan-anlagen.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": true,
+            "kmPistes": 2.2,
+            "price": 35
+          },
+          "id": "kqj3g"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              7.776775,
+              46.895158
+            ]
+          },
+          "properties": {
+            "name": "Eggiwil",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/cropped-cropped-header_neu.gif\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 720m - 1020m**\n**Pistes: 🔵83% | 🔴17% | ⚫0%**\n**Remontées mécaniques: 1**\n**Pistes: 3**\n**Domaine skiable: 3 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 27.- CHF**\n**Enfant : 18.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.skilift-eggiwil.ch/tarife/|Voir les tarifs officiels]]**\n\n**🌐 [[https://www.skilift-eggiwil.ch/|Site internet]]**\n**🎥 [[https://www.berghaus-eggiwil.ch/webcam/image.jpg|Webcams]]**\n**🗺️ [[https://www.skilift-eggiwil.ch/wp-content/uploads/2013/01/Foto-Pistenplan.pdf|Télécharger plan pdf]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/pistenplan-768x664.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/pistenplan-768x664.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
+            "magicPass": false,
+            "kmPistes": 3,
+            "price": 27
+          },
+          "id": "4Ndjs"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "coordinates": [
+              8.503332,
+              46.900539
+            ],
+            "type": "Point"
+          },
+          "properties": {
+            "name": "Gitschenen Isenthal"
+          },
+          "id": "wDaAj"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "coordinates": [
+              8.604612,
+              46.843811
+            ],
+            "type": "Point"
+          },
+          "properties": {
+            "name": "Brüsti-Attinghausen"
+          },
+          "id": "2TxKe"
+        },
+        {
+          "type": "Feature",
+          "geometry": {
+            "coordinates": [
+              8.352262,
+              46.738019
+            ],
+            "type": "Point"
+          },
+          "properties": {
+            "name": "Gadmen"
+          },
+          "id": "1Ba6M"
+        }
+      ],
+      "properties": {
+        "name": "Alpes Uranaises",
+        "type": "Cluster",
+        "color": "Crimson",
+        "fields": [
+          {
+            "key": "name",
+            "type": "String"
+          },
+          {
+            "key": "description",
+            "type": "Text"
+          },
+          {
+            "key": "magicPass",
+            "type": "Boolean"
+          },
+          {
+            "key": "kmPistes",
+            "type": "String"
+          },
+          {
+            "key": "price",
+            "type": "String"
+          }
+        ],
+        "cluster": {
+          "radius": 20
+        },
+        "iconUrl": "http://umap.openstreetmap.fr/uploads/pictogram/skiing.svg",
+        "browsable": true,
+        "iconClass": "Drop",
+        "inCaption": true,
+        "remoteData": {},
+        "displayOnLoad": true
+      },
+      "rank": 0
+    },
+    {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "geometry": {
             "type": "Polygon",
             "coordinates": [
               [
@@ -145,7 +553,7 @@
             "price": 73,
             "magicPass": false
           },
-          "id": "FUdlL"
+          "id": "3BWJi"
         },
         {
           "type": "Feature",
@@ -163,7 +571,7 @@
             "price": 55,
             "magicPass": false
           },
-          "id": "BDiKq"
+          "id": "SR1eK"
         },
         {
           "type": "Feature",
@@ -181,7 +589,7 @@
             "kmPistes": 60,
             "price": 68
           },
-          "id": "hJt5L"
+          "id": "iYrP0"
         },
         {
           "type": "Feature",
@@ -199,7 +607,7 @@
             "kmPistes": 111,
             "price": 70
           },
-          "id": "XKQnq"
+          "id": "6D6AY"
         },
         {
           "type": "Feature",
@@ -217,7 +625,7 @@
             "kmPistes": 20,
             "price": 46
           },
-          "id": "EZDeg"
+          "id": "pIGgS"
         },
         {
           "type": "Feature",
@@ -235,7 +643,7 @@
             "kmPistes": 1,
             "price": 35
           },
-          "id": "OGRXr"
+          "id": "OSBjg"
         },
         {
           "type": "Feature",
@@ -253,7 +661,7 @@
             "kmPistes": 3.5,
             "price": 48
           },
-          "id": "44vfk"
+          "id": "cdYKO"
         },
         {
           "type": "Feature",
@@ -271,7 +679,7 @@
             "kmPistes": 17,
             "price": 53
           },
-          "id": "NgBty"
+          "id": "TFLPm"
         },
         {
           "type": "Feature",
@@ -289,7 +697,7 @@
             "kmPistes": 13,
             "price": 40
           },
-          "id": "JjQ1a"
+          "id": "xBPNK"
         },
         {
           "type": "Feature",
@@ -351,7 +759,7 @@
             "kmPistes": 84,
             "price": 75
           },
-          "id": "FJsOZ"
+          "id": "xRPVe"
         },
         {
           "type": "Feature",
@@ -373,7 +781,7 @@
             "magicPass": true,
             "price": 75
           },
-          "id": "xMHLV"
+          "id": "8Yq95"
         },
         {
           "type": "Feature",
@@ -391,7 +799,7 @@
             "kmPistes": 6,
             "price": 28
           },
-          "id": "q7w2h"
+          "id": "CHTyy"
         },
         {
           "type": "Feature",
@@ -409,7 +817,7 @@
             "kmPistes": 10,
             "price": 40
           },
-          "id": "qFpsf"
+          "id": "yLvCV"
         },
         {
           "type": "Feature",
@@ -427,7 +835,7 @@
             "kmPistes": 20,
             "price": 49
           },
-          "id": "QXuC0"
+          "id": "609iR"
         },
         {
           "type": "Feature",
@@ -445,7 +853,7 @@
             "kmPistes": 105,
             "price": 94
           },
-          "id": "RuE6W"
+          "id": "MM051"
         },
         {
           "type": "Feature",
@@ -463,7 +871,7 @@
             "kmPistes": 7,
             "price": 39
           },
-          "id": "q8MEi"
+          "id": "SzbZ8"
         },
         {
           "type": "Feature",
@@ -481,7 +889,7 @@
             "kmPistes": 8,
             "price": 37
           },
-          "id": "dYB8J"
+          "id": "lTyoB"
         },
         {
           "type": "Feature",
@@ -499,7 +907,7 @@
             "kmPistes": 1,
             "price": 10
           },
-          "id": "OMJEs"
+          "id": "Qe5IA"
         },
         {
           "type": "Feature",
@@ -517,7 +925,7 @@
             "kmPistes": 8,
             "price": 35
           },
-          "id": "dUGwU"
+          "id": "z8Zok"
         },
         {
           "type": "Feature",
@@ -535,7 +943,7 @@
             "kmPistes": 13,
             "price": 36
           },
-          "id": "tMpm2"
+          "id": "Be7SD"
         },
         {
           "type": "Feature",
@@ -553,7 +961,7 @@
             "kmPistes": 30,
             "price": 61
           },
-          "id": "QDu5a"
+          "id": "J2eJb"
         },
         {
           "type": "Feature",
@@ -571,7 +979,7 @@
             "kmPistes": 5,
             "price": 26
           },
-          "id": "Kxnua"
+          "id": "ZPE9l"
         },
         {
           "type": "Feature",
@@ -589,7 +997,7 @@
             "kmPistes": 3,
             "price": 27
           },
-          "id": "ngu2M"
+          "id": "7LOg0"
         },
         {
           "type": "Feature",
@@ -607,7 +1015,7 @@
             "kmPistes": 54,
             "price": 83
           },
-          "id": "sPbfH"
+          "id": "ymmd8"
         },
         {
           "type": "Feature",
@@ -625,7 +1033,7 @@
             "magicPass": true,
             "price": 46
           },
-          "id": "vLnfP"
+          "id": "yNBF5"
         },
         {
           "type": "Feature",
@@ -643,7 +1051,7 @@
             "kmPistes": 1,
             "price": 20
           },
-          "id": "HSPcE"
+          "id": "fO9zB"
         },
         {
           "type": "Feature",
@@ -661,7 +1069,7 @@
             "kmPistes": 40,
             "price": 69
           },
-          "id": "SmrZ7"
+          "id": "oUfy7"
         },
         {
           "type": "Feature",
@@ -711,7 +1119,7 @@
             "kmPistes": 100,
             "price": 73
           },
-          "id": "IOgUX"
+          "id": "IKhif"
         },
         {
           "type": "Feature",
@@ -733,7 +1141,7 @@
             "magicPass": true,
             "price": 73
           },
-          "id": "aB4Eh"
+          "id": "eA3hh"
         },
         {
           "type": "Feature",
@@ -751,7 +1159,7 @@
             "kmPistes": 55,
             "price": 65
           },
-          "id": "FcJq1"
+          "id": "7c466"
         },
         {
           "type": "Feature",
@@ -769,7 +1177,7 @@
             "kmPistes": 15,
             "price": 26
           },
-          "id": "zB4Qa"
+          "id": "4Hvoc"
         },
         {
           "type": "Feature",
@@ -787,7 +1195,7 @@
             "kmPistes": 20,
             "price": 45
           },
-          "id": "uuLss"
+          "id": "9HV40"
         },
         {
           "type": "Feature",
@@ -805,7 +1213,7 @@
             "kmPistes": 40,
             "price": 55
           },
-          "id": "m3VRp"
+          "id": "U7bET"
         },
         {
           "type": "Feature",
@@ -823,7 +1231,7 @@
             "kmPistes": 105,
             "price": 75
           },
-          "id": "BgrVl"
+          "id": "skZZs"
         },
         {
           "type": "Feature",
@@ -841,7 +1249,7 @@
             "kmPistes": 42,
             "price": 65
           },
-          "id": "meHFW"
+          "id": "Ut7jJ"
         },
         {
           "type": "Feature",
@@ -859,7 +1267,7 @@
             "kmPistes": 40,
             "price": 55
           },
-          "id": "XjFmw"
+          "id": "FRD6U"
         },
         {
           "type": "Feature",
@@ -877,7 +1285,7 @@
             "kmPistes": 20,
             "price": 49
           },
-          "id": "zuLlC"
+          "id": "fWLQk"
         },
         {
           "type": "Feature",
@@ -895,7 +1303,7 @@
             "kmPistes": 4.7,
             "price": 35
           },
-          "id": "OLVxX"
+          "id": "1GmOW"
         },
         {
           "type": "Feature",
@@ -913,7 +1321,7 @@
             "kmPistes": 10,
             "price": 43
           },
-          "id": "ZCV0j"
+          "id": "WyeKW"
         },
         {
           "type": "Feature",
@@ -931,7 +1339,7 @@
             "kmPistes": 6,
             "price": 37
           },
-          "id": "ANf4T"
+          "id": "cMfMl"
         },
         {
           "type": "Feature",
@@ -949,7 +1357,7 @@
             "kmPistes": 25,
             "price": 49
           },
-          "id": "2tzWB"
+          "id": "k4hGI"
         },
         {
           "type": "Feature",
@@ -967,7 +1375,7 @@
             "kmPistes": 6,
             "price": 28
           },
-          "id": "s83bF"
+          "id": "1SJpM"
         },
         {
           "type": "Feature",
@@ -985,7 +1393,7 @@
             "kmPistes": 200,
             "price": 69
           },
-          "id": "SRTz5"
+          "id": "eKNPM"
         },
         {
           "type": "Feature",
@@ -1003,7 +1411,7 @@
             "kmPistes": 103,
             "price": 83
           },
-          "id": "brnHw"
+          "id": "Tj3f8"
         },
         {
           "type": "Feature",
@@ -1021,7 +1429,7 @@
             "kmPistes": 28,
             "price": 75
           },
-          "id": "tBuST"
+          "id": "3Z8d7"
         },
         {
           "type": "Feature",
@@ -1039,7 +1447,7 @@
             "kmPistes": 6,
             "price": 44
           },
-          "id": "8mqoZ"
+          "id": "Qud00"
         },
         {
           "type": "Feature",
@@ -1057,7 +1465,7 @@
             "kmPistes": 4.7,
             "price": 32
           },
-          "id": "WNJml"
+          "id": "eQLNK"
         },
         {
           "type": "Feature",
@@ -1075,7 +1483,7 @@
             "kmPistes": 30,
             "price": 56
           },
-          "id": "evJsV"
+          "id": "b6YQ3"
         },
         {
           "type": "Feature",
@@ -1093,7 +1501,7 @@
             "kmPistes": 18,
             "price": 55
           },
-          "id": "8I52U"
+          "id": "iRhO8"
         },
         {
           "type": "Feature",
@@ -1111,7 +1519,7 @@
             "kmPistes": 10,
             "price": 42
           },
-          "id": "zWXke"
+          "id": "nQXP7"
         },
         {
           "type": "Feature",
@@ -1129,7 +1537,7 @@
             "kmPistes": 140,
             "price": 89
           },
-          "id": "3vAsK"
+          "id": "TyWdZ"
         },
         {
           "type": "Feature",
@@ -1147,7 +1555,7 @@
             "kmPistes": 30,
             "price": 50
           },
-          "id": "QRqQX"
+          "id": "Q8XXI"
         },
         {
           "type": "Feature",
@@ -1165,7 +1573,7 @@
             "kmPistes": 15,
             "price": 55
           },
-          "id": "8S4PH"
+          "id": "nvunA"
         },
         {
           "type": "Feature",
@@ -1183,7 +1591,7 @@
             "kmPistes": 58,
             "price": 68
           },
-          "id": "nQevc"
+          "id": "uuCo0"
         },
         {
           "type": "Feature",
@@ -1201,7 +1609,7 @@
             "kmPistes": 12,
             "price": 33
           },
-          "id": "bkMfX"
+          "id": "i8wrS"
         },
         {
           "type": "Feature",
@@ -1219,7 +1627,7 @@
             "kmPistes": "",
             "price": 6
           },
-          "id": "LLiky"
+          "id": "EJsZv"
         },
         {
           "type": "Feature",
@@ -1237,7 +1645,7 @@
             "kmPistes": 0.2,
             "price": 7
           },
-          "id": "DYnrV"
+          "id": "0O3Mi"
         },
         {
           "type": "Feature",
@@ -1255,7 +1663,7 @@
             "kmPistes": 1.2,
             "price": 30
           },
-          "id": "vG7UD"
+          "id": "2SRWk"
         },
         {
           "type": "Feature",
@@ -1293,7 +1701,7 @@
             "kmPistes": 4,
             "price": ""
           },
-          "id": "AKroC"
+          "id": "qpQyJ"
         },
         {
           "type": "Feature",
@@ -1311,7 +1719,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "8T0FJ"
+          "id": "1najw"
         },
         {
           "type": "Feature",
@@ -1329,7 +1737,7 @@
             "price": 83,
             "magicPass": false
           },
-          "id": "fq81e"
+          "id": "rPvzl"
         },
         {
           "type": "Feature",
@@ -1415,7 +1823,7 @@
             "price": 83,
             "magicPass": false
           },
-          "id": "uL5ru"
+          "id": "Cj7us"
         }
       ],
       "properties": {
@@ -1455,7 +1863,7 @@
         "remoteData": {},
         "displayOnLoad": true
       },
-      "rank": 7
+      "rank": 8
     },
     {
       "type": "FeatureCollection",
@@ -1472,7 +1880,7 @@
           "properties": {
             "name": "Eggberge"
           },
-          "id": "ZQ6g6"
+          "id": "AUFkr"
         },
         {
           "type": "Feature",
@@ -1486,7 +1894,7 @@
           "properties": {
             "name": "Realp"
           },
-          "id": "4OKir"
+          "id": "1TEWp"
         },
         {
           "type": "Feature",
@@ -1500,7 +1908,7 @@
           "properties": {
             "name": "Loh"
           },
-          "id": "w2AHR"
+          "id": "GrUsC"
         },
         {
           "type": "Feature",
@@ -1514,7 +1922,7 @@
           "properties": {
             "name": "Runal Péra"
           },
-          "id": "hYDxp"
+          "id": "cyEq1"
         },
         {
           "type": "Feature",
@@ -1528,7 +1936,7 @@
           "properties": {
             "name": "Kellerberg"
           },
-          "id": "cEgJ9"
+          "id": "4QYdb"
         },
         {
           "type": "Feature",
@@ -1542,7 +1950,7 @@
           "properties": {
             "name": "Biel-Kinzig"
           },
-          "id": "Q73M6"
+          "id": "bXydT"
         },
         {
           "type": "Feature",
@@ -1556,7 +1964,7 @@
           "properties": {
             "name": "Ratzi-Spiringen"
           },
-          "id": "sknmg"
+          "id": "meSP8"
         },
         {
           "type": "Feature",
@@ -1570,7 +1978,7 @@
           "properties": {
             "name": "Oberiberg"
           },
-          "id": "a5mmO"
+          "id": "9VFMo"
         },
         {
           "type": "Feature",
@@ -1584,7 +1992,7 @@
           "properties": {
             "name": "Kühlmattli"
           },
-          "id": "IgxmH"
+          "id": "Irf2e"
         },
         {
           "type": "Feature",
@@ -1598,7 +2006,7 @@
           "properties": {
             "name": "Bennau"
           },
-          "id": "viGUc"
+          "id": "MAsdg"
         },
         {
           "type": "Feature",
@@ -1612,7 +2020,7 @@
           "properties": {
             "name": "Rothenthurm"
           },
-          "id": "ox2My"
+          "id": "pLR9Q"
         },
         {
           "type": "Feature",
@@ -1630,7 +2038,7 @@
             "kmPistes": 120,
             "price": 89
           },
-          "id": "B4u0U"
+          "id": "k9oKx"
         },
         {
           "type": "Feature",
@@ -1648,7 +2056,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "C1n6S"
+          "id": "NIjRv"
         },
         {
           "type": "Feature",
@@ -1666,7 +2074,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "xO88o"
+          "id": "dA19M"
         },
         {
           "type": "Feature",
@@ -1684,7 +2092,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "En43N"
+          "id": "zS1cb"
         },
         {
           "type": "Feature",
@@ -1702,7 +2110,7 @@
             "kmPistes": 120,
             "price": 89
           },
-          "id": "3lUQ6"
+          "id": "t6CRq"
         },
         {
           "type": "Feature",
@@ -1720,7 +2128,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "2PT2N"
+          "id": "gABNh"
         },
         {
           "type": "Feature",
@@ -1738,7 +2146,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "euDJv"
+          "id": "Seana"
         },
         {
           "type": "Feature",
@@ -1756,7 +2164,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "bM22B"
+          "id": "Cd8YV"
         },
         {
           "type": "Feature",
@@ -1774,7 +2182,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "au0EN"
+          "id": "NZZyL"
         },
         {
           "type": "Feature",
@@ -1792,7 +2200,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "qh5ec"
+          "id": "363Sl"
         },
         {
           "type": "Feature",
@@ -1810,7 +2218,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "Nmc3K"
+          "id": "9ZlZz"
         },
         {
           "type": "Feature",
@@ -1828,7 +2236,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "cO9VB"
+          "id": "a2F0z"
         },
         {
           "type": "Feature",
@@ -1846,7 +2254,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "93YUf"
+          "id": "fiKyn"
         },
         {
           "type": "Feature",
@@ -1864,7 +2272,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "QydU4"
+          "id": "6KW7u"
         },
         {
           "type": "Feature",
@@ -1882,7 +2290,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "Ogk0n"
+          "id": "cGU6X"
         },
         {
           "type": "Feature",
@@ -1900,7 +2308,7 @@
             "kmPistes": 120,
             "price": 89
           },
-          "id": "TJJRx"
+          "id": "0Bre1"
         },
         {
           "type": "Feature",
@@ -1942,7 +2350,7 @@
             "kmPistes": 120,
             "price": 89
           },
-          "id": "XBqWB"
+          "id": "pOTiy"
         }
       ],
       "properties": {
@@ -1981,7 +2389,7 @@
         "remoteData": {},
         "displayOnLoad": true
       },
-      "rank": 8
+      "rank": 9
     },
     {
       "type": "FeatureCollection",
@@ -2042,7 +2450,7 @@
             "kmPistes": 220,
             "price": ""
           },
-          "id": "Y7xjJ"
+          "id": "8gBAr"
         },
         {
           "type": "Feature",
@@ -2060,7 +2468,7 @@
             "kmPistes": 25,
             "price": 53
           },
-          "id": "hT12j"
+          "id": "bDKep"
         },
         {
           "type": "Feature",
@@ -2078,7 +2486,7 @@
             "kmPistes": 5,
             "price": 41
           },
-          "id": "PguOT"
+          "id": "9URM6"
         },
         {
           "type": "Feature",
@@ -2096,7 +2504,7 @@
             "kmPistes": 20.5,
             "price": 53
           },
-          "id": "Ctk4h"
+          "id": "nwoaJ"
         },
         {
           "type": "Feature",
@@ -2114,7 +2522,7 @@
             "kmPistes": 15,
             "price": 49
           },
-          "id": "ioNt7"
+          "id": "cQy17"
         },
         {
           "type": "Feature",
@@ -2132,7 +2540,7 @@
             "kmPistes": 360,
             "price": 88
           },
-          "id": "nkJi7"
+          "id": "MLG8D"
         },
         {
           "type": "Feature",
@@ -2150,7 +2558,7 @@
             "kmPistes": 15,
             "price": 46
           },
-          "id": "CX8Ts"
+          "id": "d016o"
         },
         {
           "type": "Feature",
@@ -2168,7 +2576,7 @@
             "kmPistes": 220,
             "price": 79
           },
-          "id": "P2oSM"
+          "id": "uHSDL"
         },
         {
           "type": "Feature",
@@ -2186,7 +2594,7 @@
             "kmPistes": 35,
             "price": 61
           },
-          "id": "AdidU"
+          "id": "JvBsB"
         },
         {
           "type": "Feature",
@@ -2204,7 +2612,7 @@
             "kmPistes": 20,
             "price": 49
           },
-          "id": "EdFVi"
+          "id": "sexQ8"
         },
         {
           "type": "Feature",
@@ -2222,7 +2630,7 @@
             "kmPistes": 220,
             "price": 79
           },
-          "id": "sPHeo"
+          "id": "e4u4W"
         },
         {
           "type": "Feature",
@@ -2240,7 +2648,7 @@
             "kmPistes": 60,
             "price": 66
           },
-          "id": "MAIAA"
+          "id": "CvQT3"
         },
         {
           "type": "Feature",
@@ -2258,7 +2666,7 @@
             "kmPistes": 25,
             "price": 62
           },
-          "id": "g7TBw"
+          "id": "LsEX5"
         },
         {
           "type": "Feature",
@@ -2316,7 +2724,7 @@
             "kmPistes": 115,
             "price": 83
           },
-          "id": "RLu45"
+          "id": "Sq075"
         },
         {
           "type": "Feature",
@@ -2334,7 +2742,7 @@
             "kmPistes": 0.5,
             "price": 16
           },
-          "id": "Cv5b4"
+          "id": "jR87I"
         },
         {
           "type": "Feature",
@@ -2352,7 +2760,7 @@
             "kmPistes": 12,
             "price": 56
           },
-          "id": "n7R0Z"
+          "id": "NhT9P"
         },
         {
           "type": "Feature",
@@ -2370,7 +2778,7 @@
             "kmPistes": 9,
             "price": 49
           },
-          "id": "A24A2"
+          "id": "yt7fD"
         },
         {
           "type": "Feature",
@@ -2436,7 +2844,7 @@
             "kmPistes": 86,
             "price": 67
           },
-          "id": "bv8zo"
+          "id": "ZgwT9"
         },
         {
           "type": "Feature",
@@ -2494,7 +2902,7 @@
             "kmPistes": 45,
             "price": 46
           },
-          "id": "8STwS"
+          "id": "M8rsJ"
         },
         {
           "type": "Feature",
@@ -2512,7 +2920,7 @@
             "kmPistes": 220,
             "price": 79
           },
-          "id": "AvdYQ"
+          "id": "NtlvU"
         },
         {
           "type": "Feature",
@@ -2530,7 +2938,7 @@
             "kmPistes": 35,
             "price": 57
           },
-          "id": "nohO6"
+          "id": "ZKyJQ"
         },
         {
           "type": "Feature",
@@ -2548,7 +2956,7 @@
             "kmPistes": 86,
             "price": 67
           },
-          "id": "QcAJJ"
+          "id": "APwIO"
         },
         {
           "type": "Feature",
@@ -2566,7 +2974,7 @@
             "kmPistes": 28,
             "price": 54
           },
-          "id": "1vuru"
+          "id": "uUvvB"
         },
         {
           "type": "Feature",
@@ -2584,7 +2992,7 @@
             "kmPistes": 86,
             "price": 67
           },
-          "id": "CISfq"
+          "id": "ovRY8"
         },
         {
           "type": "Feature",
@@ -2602,7 +3010,7 @@
             "kmPistes": 120,
             "price": 77
           },
-          "id": "AO6nG"
+          "id": "UN8Xk"
         },
         {
           "type": "Feature",
@@ -2620,7 +3028,7 @@
             "kmPistes": "",
             "price": 15
           },
-          "id": "356pn"
+          "id": "clqk5"
         },
         {
           "type": "Feature",
@@ -2638,7 +3046,7 @@
             "kmPistes": 20,
             "price": 46
           },
-          "id": "TkLgt"
+          "id": "rmIgG"
         },
         {
           "type": "Feature",
@@ -2656,7 +3064,7 @@
             "kmPistes": 5,
             "price": 31
           },
-          "id": "sAJJ8"
+          "id": "3JXnm"
         },
         {
           "type": "Feature",
@@ -2674,7 +3082,7 @@
             "kmPistes": 115,
             "price": 73
           },
-          "id": "9XDXl"
+          "id": "EM3Ed"
         },
         {
           "type": "Feature",
@@ -2692,7 +3100,7 @@
             "kmPistes": 44,
             "price": 67
           },
-          "id": "xse5f"
+          "id": "jBwZw"
         },
         {
           "type": "Feature",
@@ -2734,7 +3142,7 @@
             "kmPistes": "",
             "price": 50
           },
-          "id": "zC9Ez"
+          "id": "Scetx"
         },
         {
           "type": "Feature",
@@ -2752,7 +3160,7 @@
             "kmPistes": 42,
             "price": 50
           },
-          "id": "NjaCu"
+          "id": "dGu91"
         },
         {
           "type": "Feature",
@@ -2770,7 +3178,7 @@
             "kmPistes": 86,
             "price": 67
           },
-          "id": "5UkkY"
+          "id": "tEFm3"
         },
         {
           "type": "Feature",
@@ -2788,7 +3196,7 @@
             "kmPistes": 15,
             "price": 46
           },
-          "id": "9aOTH"
+          "id": "V47Jh"
         },
         {
           "type": "Feature",
@@ -2806,7 +3214,7 @@
             "kmPistes": 86,
             "price": 67
           },
-          "id": "6i5ZT"
+          "id": "Zgu6f"
         },
         {
           "type": "Feature",
@@ -2824,7 +3232,7 @@
             "kmPistes": 25,
             "price": 60
           },
-          "id": "wu3JB"
+          "id": "ud0Dq"
         },
         {
           "type": "Feature",
@@ -2842,7 +3250,7 @@
             "kmPistes": 35,
             "price": 50
           },
-          "id": "IlFJE"
+          "id": "YPLoM"
         },
         {
           "type": "Feature",
@@ -2908,7 +3316,7 @@
             "kmPistes": 410,
             "price": 89
           },
-          "id": "1dLxG"
+          "id": "lDWY9"
         },
         {
           "type": "Feature",
@@ -2926,7 +3334,7 @@
             "kmPistes": 200,
             "price": 87
           },
-          "id": "AeBMA"
+          "id": "3tkJC"
         },
         {
           "type": "Feature",
@@ -2944,7 +3352,7 @@
             "kmPistes": 25,
             "price": 44
           },
-          "id": "7f6eu"
+          "id": "tIF2n"
         },
         {
           "type": "Feature",
@@ -2998,7 +3406,7 @@
             "kmPistes": 35,
             "price": 49
           },
-          "id": "1sj5w"
+          "id": "LY4ix"
         },
         {
           "type": "Feature",
@@ -3016,7 +3424,7 @@
             "magicPass": false,
             "price": 0
           },
-          "id": "EfFim"
+          "id": "oOS2Q"
         }
       ],
       "properties": {
@@ -3065,7 +3473,7 @@
         "description": "",
         "displayOnLoad": true
       },
-      "rank": 9
+      "rank": 10
     },
     {
       "type": "FeatureCollection",
@@ -3086,7 +3494,7 @@
             "kmPistes": 2.5,
             "price": 18
           },
-          "id": "fPrTc"
+          "id": "h9cjt"
         },
         {
           "type": "Feature",
@@ -3104,7 +3512,7 @@
             "kmPistes": 7,
             "price": 27
           },
-          "id": "Y4TDJ"
+          "id": "TDH48"
         },
         {
           "type": "Feature",
@@ -3122,7 +3530,7 @@
             "kmPistes": 4,
             "price": 27
           },
-          "id": "zrd3K"
+          "id": "n2P7H"
         },
         {
           "type": "Feature",
@@ -3140,7 +3548,7 @@
             "kmPistes": 10,
             "price": 40
           },
-          "id": "wAdJE"
+          "id": "7ndfw"
         },
         {
           "type": "Feature",
@@ -3158,7 +3566,7 @@
             "kmPistes": 50,
             "price": 61.5
           },
-          "id": "ycSIA"
+          "id": "RjVe0"
         },
         {
           "type": "Feature",
@@ -3176,7 +3584,7 @@
             "kmPistes": 20,
             "price": 38
           },
-          "id": "N87Hn"
+          "id": "VU7xb"
         },
         {
           "type": "Feature",
@@ -3194,7 +3602,7 @@
             "kmPistes": 5,
             "price": 24
           },
-          "id": "OBRSG"
+          "id": "yMb4k"
         },
         {
           "type": "Feature",
@@ -3212,7 +3620,7 @@
             "kmPistes": 3.5,
             "price": 28
           },
-          "id": "Lep27"
+          "id": "kVunn"
         },
         {
           "type": "Feature",
@@ -3230,7 +3638,7 @@
             "kmPistes": 6,
             "price": 30
           },
-          "id": "nABOY"
+          "id": "hCmD7"
         },
         {
           "type": "Feature",
@@ -3248,7 +3656,7 @@
             "kmPistes": 1,
             "price": 30
           },
-          "id": "f4Lrc"
+          "id": "YMkl1"
         },
         {
           "type": "Feature",
@@ -3266,7 +3674,7 @@
             "kmPistes": 0.3,
             "price": 14
           },
-          "id": "fwJMl"
+          "id": "5FlzN"
         },
         {
           "type": "Feature",
@@ -3284,7 +3692,7 @@
             "kmPistes": 1,
             "price": 28
           },
-          "id": "X3tG4"
+          "id": "4qhPy"
         },
         {
           "type": "Feature",
@@ -3302,7 +3710,7 @@
             "kmPistes": 0.4,
             "price": 25
           },
-          "id": "heXzx"
+          "id": "yWe3q"
         },
         {
           "type": "Feature",
@@ -3320,7 +3728,7 @@
             "kmPistes": 2,
             "price": 29
           },
-          "id": "AvN25"
+          "id": "rAZRD"
         },
         {
           "type": "Feature",
@@ -3338,7 +3746,7 @@
             "magicPass": false,
             "price": 18
           },
-          "id": "Ndgz7"
+          "id": "CIU4J"
         },
         {
           "type": "Feature",
@@ -3352,7 +3760,7 @@
           "properties": {
             "name": "Oberhelfenschwil"
           },
-          "id": "9Jkii"
+          "id": "lIuvA"
         },
         {
           "type": "Feature",
@@ -3366,7 +3774,7 @@
           "properties": {
             "name": "Krinau"
           },
-          "id": "HYcga"
+          "id": "YpWco"
         },
         {
           "type": "Feature",
@@ -3380,7 +3788,7 @@
           "properties": {
             "name": "Atzmännig"
           },
-          "id": "iMvOR"
+          "id": "Sp9YL"
         },
         {
           "type": "Feature",
@@ -3394,7 +3802,7 @@
           "properties": {
             "name": "Oberholz-Farner"
           },
-          "id": "FTU1K"
+          "id": "4tFDM"
         },
         {
           "type": "Feature",
@@ -3408,7 +3816,7 @@
           "properties": {
             "name": "Steg"
           },
-          "id": "hy1Ki"
+          "id": "zaJ0U"
         },
         {
           "type": "Feature",
@@ -3422,7 +3830,7 @@
           "properties": {
             "name": "Egg"
           },
-          "id": "eJJq5"
+          "id": "Da3bj"
         },
         {
           "type": "Feature",
@@ -3436,7 +3844,7 @@
           "properties": {
             "name": "Ghöch"
           },
-          "id": "872S0"
+          "id": "OwZ52"
         },
         {
           "type": "Feature",
@@ -3450,7 +3858,7 @@
           "properties": {
             "name": "Bäretswil"
           },
-          "id": "YdrJ8"
+          "id": "ZhT3q"
         },
         {
           "type": "Feature",
@@ -3464,7 +3872,7 @@
           "properties": {
             "name": "Sternenberg"
           },
-          "id": "nzLG2"
+          "id": "wlXOE"
         },
         {
           "type": "Feature",
@@ -3478,7 +3886,7 @@
           "properties": {
             "name": "Gähwil"
           },
-          "id": "dV3NP"
+          "id": "hfB8J"
         },
         {
           "type": "Feature",
@@ -3492,7 +3900,7 @@
           "properties": {
             "name": "Oberwangen"
           },
-          "id": "eB9Mo"
+          "id": "8SpiW"
         },
         {
           "type": "Feature",
@@ -3506,7 +3914,7 @@
           "properties": {
             "name": "Degersheim"
           },
-          "id": "qaAad"
+          "id": "OvYiL"
         },
         {
           "type": "Feature",
@@ -3520,7 +3928,7 @@
           "properties": {
             "name": "Mittelwengi"
           },
-          "id": "iesWy"
+          "id": "uTNOp"
         },
         {
           "type": "Feature",
@@ -3538,7 +3946,7 @@
             "magicPass": false,
             "price": 38
           },
-          "id": "QhgQK"
+          "id": "jRhqO"
         },
         {
           "type": "Feature",
@@ -3552,7 +3960,7 @@
           "properties": {
             "name": "Hemberg"
           },
-          "id": "vj98y"
+          "id": "A4b0S"
         },
         {
           "type": "Feature",
@@ -3566,7 +3974,7 @@
           "properties": {
             "name": "Malbun"
           },
-          "id": "W6dY7"
+          "id": "nF7X4"
         }
       ],
       "properties": {
@@ -3606,7 +4014,7 @@
         "remoteData": {},
         "displayOnLoad": true
       },
-      "rank": 10
+      "rank": 11
     },
     {
       "type": "FeatureCollection",
@@ -3627,7 +4035,7 @@
             "kmPistes": 0.4,
             "price": 18
           },
-          "id": "bB1bd"
+          "id": "mkMpo"
         },
         {
           "type": "Feature",
@@ -3645,7 +4053,7 @@
             "kmPistes": 0.8,
             "price": 24
           },
-          "id": "Ea09b"
+          "id": "wuOyE"
         },
         {
           "type": "Feature",
@@ -3663,7 +4071,7 @@
             "kmPistes": 0.3,
             "price": ""
           },
-          "id": "j41yi"
+          "id": "GiLHK"
         },
         {
           "type": "Feature",
@@ -3681,7 +4089,7 @@
             "kmPistes": 3,
             "price": 32
           },
-          "id": "m2coa"
+          "id": "XGx5g"
         },
         {
           "type": "Feature",
@@ -3699,7 +4107,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "6zX0t"
+          "id": "94q3Y"
         },
         {
           "type": "Feature",
@@ -3717,7 +4125,7 @@
             "kmPistes": 4,
             "price": 28
           },
-          "id": "q2wuw"
+          "id": "khW9Y"
         },
         {
           "type": "Feature",
@@ -3735,7 +4143,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "ApWXw"
+          "id": "th5mv"
         },
         {
           "type": "Feature",
@@ -3753,7 +4161,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "PQS6s"
+          "id": "fnf3E"
         },
         {
           "type": "Feature",
@@ -3771,7 +4179,7 @@
             "kmPistes": 4.5,
             "price": 25
           },
-          "id": "XCVbh"
+          "id": "tDLmF"
         },
         {
           "type": "Feature",
@@ -3789,7 +4197,7 @@
             "kmPistes": 2,
             "price": 10
           },
-          "id": "7BD3J"
+          "id": "PoxQC"
         },
         {
           "type": "Feature",
@@ -3810,7 +4218,7 @@
             "kmPistes": 28.6,
             "price": 40.5
           },
-          "id": "2MJZq"
+          "id": "nIlIh"
         },
         {
           "type": "Feature",
@@ -3828,7 +4236,7 @@
             "kmPistes": 20,
             "price": 29
           },
-          "id": "g23lF"
+          "id": "kOu1h"
         },
         {
           "type": "Feature",
@@ -3846,7 +4254,7 @@
             "kmPistes": 1,
             "price": 20
           },
-          "id": "2G2mY"
+          "id": "S4RCD"
         },
         {
           "type": "Feature",
@@ -3864,7 +4272,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "FvBuF"
+          "id": "AbhMs"
         },
         {
           "type": "Feature",
@@ -3882,7 +4290,7 @@
             "kmPistes": 1,
             "price": 32
           },
-          "id": "YTSNH"
+          "id": "9Z65M"
         },
         {
           "type": "Feature",
@@ -3900,7 +4308,7 @@
             "kmPistes": 10,
             "price": 24
           },
-          "id": "FFjhr"
+          "id": "xwu3v"
         },
         {
           "type": "Feature",
@@ -3918,7 +4326,7 @@
             "kmPistes": 4,
             "price": 20
           },
-          "id": "OlbT9"
+          "id": "BzOl5"
         },
         {
           "type": "Feature",
@@ -3936,7 +4344,7 @@
             "kmPistes": 5,
             "price": 30
           },
-          "id": "I7n9F"
+          "id": "lIknI"
         },
         {
           "type": "Feature",
@@ -3954,7 +4362,7 @@
             "kmPistes": 20,
             "price": 35
           },
-          "id": "UoF9I"
+          "id": "XbWkm"
         },
         {
           "type": "Feature",
@@ -3972,7 +4380,7 @@
             "kmPistes": "",
             "price": 22
           },
-          "id": "5fA0Q"
+          "id": "DZ1Kh"
         },
         {
           "type": "Feature",
@@ -3990,7 +4398,7 @@
             "kmPistes": 1,
             "price": 12
           },
-          "id": "Nv9s1"
+          "id": "nSTEI"
         },
         {
           "type": "Feature",
@@ -4008,7 +4416,7 @@
             "kmPistes": 1.7,
             "price": 17
           },
-          "id": "KBE1m"
+          "id": "WLGCe"
         },
         {
           "type": "Feature",
@@ -4026,7 +4434,7 @@
             "kmPistes": 3,
             "price": 20
           },
-          "id": "9hTrc"
+          "id": "pqbly"
         },
         {
           "type": "Feature",
@@ -4044,7 +4452,7 @@
             "kmPistes": "",
             "price": 24
           },
-          "id": "idJUB"
+          "id": "rQEx4"
         },
         {
           "type": "Feature",
@@ -4062,7 +4470,7 @@
             "kmPistes": 12,
             "price": 32
           },
-          "id": "Mna3d"
+          "id": "s3qMR"
         },
         {
           "type": "Feature",
@@ -4116,7 +4524,7 @@
             "kmPistes": "",
             "price": 30
           },
-          "id": "712A0"
+          "id": "7eCLX"
         },
         {
           "type": "Feature",
@@ -4134,7 +4542,7 @@
             "kmPistes": "",
             "price": 10
           },
-          "id": "j1Btj"
+          "id": "KceGH"
         },
         {
           "type": "Feature",
@@ -4152,7 +4560,7 @@
             "kmPistes": 0.8,
             "price": 3
           },
-          "id": "9HPQk"
+          "id": "6EbvT"
         },
         {
           "type": "Feature",
@@ -4170,7 +4578,7 @@
             "kmPistes": 0.3,
             "price": 5
           },
-          "id": "qcbA6"
+          "id": "2231T"
         },
         {
           "type": "Feature",
@@ -4188,7 +4596,7 @@
             "kmPistes": 0.5,
             "price": ""
           },
-          "id": "36I1U"
+          "id": "Z3Sss"
         },
         {
           "type": "Feature",
@@ -4206,7 +4614,7 @@
             "kmPistes": 1,
             "price": 15
           },
-          "id": "ggltU"
+          "id": "8PkBC"
         },
         {
           "type": "Feature",
@@ -4248,7 +4656,7 @@
             "kmPistes": "",
             "price": 10
           },
-          "id": "J6VUv"
+          "id": "PXFTl"
         },
         {
           "type": "Feature",
@@ -4266,7 +4674,7 @@
             "kmPistes": 12.6,
             "price": 34.5
           },
-          "id": "GCzhP"
+          "id": "p3Vvq"
         },
         {
           "type": "Feature",
@@ -4308,7 +4716,7 @@
             "kmPistes": 34.4,
             "price": 40.5
           },
-          "id": "xy2to"
+          "id": "GITgh"
         },
         {
           "type": "Feature",
@@ -4326,7 +4734,7 @@
             "magicPass": false,
             "price": 10
           },
-          "id": "2Izlc"
+          "id": "zc2Mf"
         }
       ],
       "properties": {
@@ -4345,414 +4753,6 @@
           {
             "key": "magicPass",
             "type": "String"
-          },
-          {
-            "key": "kmPistes",
-            "type": "String"
-          },
-          {
-            "key": "price",
-            "type": "String"
-          }
-        ],
-        "cluster": {
-          "radius": 20
-        },
-        "iconUrl": "http://umap.openstreetmap.fr/uploads/pictogram/skiing.svg",
-        "browsable": true,
-        "iconClass": "Drop",
-        "inCaption": true,
-        "remoteData": {},
-        "displayOnLoad": true
-      },
-      "rank": 11
-    },
-    {
-      "type": "FeatureCollection",
-      "features": [
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.738581,
-              46.728683
-            ]
-          },
-          "properties": {
-            "name": "Schwanden - Sigriswil - Justistal",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://www.ski-schwanden-sigriswil.ch/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-22-at-22.32.02-1-e1792913985108.jpg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1070m - 1460m**\n**Pistes: 🔵55% | 🔴30% | ⚫15%**\n**Remontées mécaniques: 3**\n**Pistes: 10**\n**Domaine skiable: 20 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 37.- CHF**\n**Enfant : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.ski-schwanden-sigriswil.ch/|Site internet]]**\n**🎥 [[https://sternwarte-planetarium.ch/webcam/current.jpg|Webcams]]**\n**🗺️ [[https://www.ski-schwanden-sigriswil.ch/wp-content/uploads/2019/11/Pisten_Schwanden_Wilerallmi.pdf|Télécharger plan pdf]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/schwanden.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/schwanden.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 20,
-            "price": 37
-          },
-          "id": "y7cXt"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.685559,
-              46.751285
-            ]
-          },
-          "properties": {
-            "name": "Hubelweid",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "In7US"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.678907,
-              46.769513
-            ]
-          },
-          "properties": {
-            "name": "Winteregg",
-            "description": "[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.skiliftkarussell.de/ski/|Site internet]]**\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "ncpqU"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.862048,
-              46.731905
-            ]
-          },
-          "properties": {
-            "name": "Habkern",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://image.jimcdn.com/app/cms/image/transf/dimension=149x1024:format=jpg/path/se1e1ccbf049558c2/image/i13dc21abb4c979ac/version/1787156137/image.jpg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1100m - 1328m**\n**Pistes: 🔵20% | 🔴40% | ⚫40%**\n**Remontées mécaniques: 2**\n**Pistes: 5**\n**Domaine skiable: 8 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (16+) : 37.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.skilifthabkern.ch/tarife/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.skilifthabkern.ch/|Site internet]]**\n**🎥 [[https://www.webcam-4insiders.com/de/Webcam-Habkern/14766-Habkern-Webcam.php|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://image.jimcdn.com/app/cms/image/transf/dimension=681x10000:format=png/path/se1e1ccbf049558c2/image/i2130b5cfd25f5227/version/1794120909/image.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://image.jimcdn.com/app/cms/image/transf/dimension=681x10000:format=png/path/se1e1ccbf049558c2/image/i2130b5cfd25f5227/version/1794120909/image.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 8,
-            "price": 37
-          },
-          "id": "BOA6F"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.8263,
-              46.782577
-            ]
-          },
-          "properties": {
-            "name": "Eriz",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/eriz_skilift-scaled.gif\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1005m - 1400m**\n**Pistes: 🔵50% | 🔴25% | ⚫25%**\n**Remontées mécaniques: 4**\n**Pistes: 5**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (20+) : 35.- CHF**\n**Jeune (16-19) : 30.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://snowparkeriz.ch/tarife/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://snowparkeriz.ch/|Site internet]]**\n**🎥 [[https://eriz.n-tree.ch/livebild.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/Pistenplan.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://snowparkeriz.ch/wp-content/uploads/2025/03/Pistenplan.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 6,
-            "price": 35
-          },
-          "id": "77c0g"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.815914,
-              46.704248
-            ]
-          },
-          "properties": {
-            "name": "Waldegg",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "ocucW"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.765446,
-              46.690929
-            ]
-          },
-          "properties": {
-            "name": "Niederhorn Beatenberg",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/niederhorn.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1130m - 1950m**\n**Pistes: 🔵40% | 🔴60% | ⚫0%**\n**Remontées mécaniques: 2**\n**Pistes: 4**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 49.- CHF**\n**Enfant : 24.50 CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.niederhorn.ch/fr/activites/skifahren-snowboarden|Site internet]]**\n**🎥 [[https://niederhornbahn.roundshot.com/#/init-lang/fr|Webcams]]**\n**🗺️ [[https://www.niederhorn.ch/fr/installations|Plan interactif des pistes]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.sanity.io/files/66ts6nrx/production/05a50bc650fb0455d0363d8df6a5478a8e8f681b.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.sanity.io/files/66ts6nrx/production/05a50bc650fb0455d0363d8df6a5478a8e8f681b.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 6,
-            "price": 49
-          },
-          "id": "azJNs"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.895694,
-              46.850037
-            ]
-          },
-          "properties": {
-            "name": "Marbach - Marbachegg",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://www.marbachegg.ch/images/logo-marbachegg-rgb.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 872m - 1500m**\n**Pistes: 🔵67% | 🔴33% | ⚫0%**\n**Remontées mécaniques: 3**\n**Pistes: 6**\n**Domaine skiable: 10 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (16+) : 45.- CHF**\n**Senior : 35.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://shop.e-guma.ch/marbachegg-bahnen/de/tickets/c/winter-3782022|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.marbachegg.ch/de/winter/skifahren-snowbarden|Site internet]]**\n**🎥 [[https://www.marbachegg.ch/de/informationen/webcam|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://cdn.bfldr.com/WIENNW6Q/as/x64pprm7wxn4twgmtqhhs/Marbach?auto=webp&width=2048\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://cdn.bfldr.com/WIENNW6Q/as/x64pprm7wxn4twgmtqhhs/Marbach?auto=webp&width=2048\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 10,
-            "price": 45
-          },
-          "id": "kWkI4"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.033452,
-              46.821471
-            ]
-          },
-          "properties": {
-            "name": "Sörenberg",
-            "description": "[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "wM4Hd"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.271031,
-              46.77423
-            ]
-          },
-          "properties": {
-            "name": "Melchsee - Frutt",
-            "description": "[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "zCvc9"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.199663,
-              46.739331
-            ]
-          },
-          "properties": {
-            "name": "Meiringen - Hasliberg",
-            "description": "[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "vXtcD"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.101044,
-              46.82479
-            ]
-          },
-          "properties": {
-            "name": "Giswil - Mörlialp",
-            "description": "[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "xOkvb"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.411665,
-              46.821471
-            ]
-          },
-          "properties": {
-            "name": "Engelberg - Titlis",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "MZdnQ"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.361754,
-              46.912047
-            ]
-          },
-          "properties": {
-            "name": "Dallenwil - Wirzweli",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "i1XeK"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.892475,
-              46.814188
-            ]
-          },
-          "properties": {
-            "name": "Bumbach Schangnau",
-            "description": "<div style=\"text-align:center; background-color:#AD9360; padding:0.5rem; border-radius:0.25rem;\"><img src=\"https://bumbach.ch/wp-content/uploads/2023/09/skilifte-bumbach_logo_weiss-1024x634.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 920m - 1355m**\n**Pistes: 🔵50% | 🔴50% | ⚫0%**\n**Remontées mécaniques: 4**\n**Pistes: 6**\n**Domaine skiable: 6 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (>20) : 39.- CHF**\n**Senior (>64) : 36.- CHF**\n**Jeune (16-20) : 36.- CHF**\n**Enfant (6-15) : 28.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://bumbach.ch/skibetrieb/|Voir les tarifs officiels]]**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://bumbach.ch/|Site internet]]**\n**🎥 [[https://www.rosegg.ch/webcam/aktuell.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://bumbach.ch/wp-content/uploads/2025/09/Panoramakarte_2025_2026.png\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://bumbach.ch/wp-content/uploads/2025/09/Panoramakarte_2025_2026.png\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 6,
-            "price": 39
-          },
-          "id": "tDlX7"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              8.473892,
-              46.965142
-            ]
-          },
-          "properties": {
-            "name": "Beckenried - Klewenalp",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": "",
-            "price": ""
-          },
-          "id": "eVEQA"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.67704,
-              46.844519
-            ]
-          },
-          "properties": {
-            "name": "Linden",
-            "description": "<div style=\"text-align:center; background-color:#21324e; padding:0.5rem; border-radius:0.25rem;\"><img src=\"https://www.skilift-linden.ch/themes/stageone_1.1/img/skilift-linden-schindelberg-logo-invertiert.svg\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 920m - 1088m**\n**Pistes: 🔵100% | 🔴0% | ⚫0%**\n**Remontées mécaniques: 3**\n**Pistes: 3**\n**Domaine skiable: 2.2 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 35.- CHF**\n**Enfant : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n[[https://www.magicpass.ch/|{{https://swissskimap.com/logo/magic-pass.png|128}}]]\n**🌐 [[https://www.skilift-linden.ch/|Site internet]]**\n**🎥 [[https://www.skilift-linden.ch/images/Livecam/cam1/current.jpg|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://www.skilift-linden.ch/images/content/bilder/inhalt/skigebiet/skigebiet-linden-lageplan-anlagen.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://www.skilift-linden.ch/images/content/bilder/inhalt/skigebiet/skigebiet-linden-lageplan-anlagen.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": true,
-            "kmPistes": 2.2,
-            "price": 35
-          },
-          "id": "G692i"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "type": "Point",
-            "coordinates": [
-              7.776775,
-              46.895158
-            ]
-          },
-          "properties": {
-            "name": "Eggiwil",
-            "description": "<div style=\"text-align:center;\"><img src=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/cropped-cropped-header_neu.gif\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 720m - 1020m**\n**Pistes: 🔵83% | 🔴17% | ⚫0%**\n**Remontées mécaniques: 1**\n**Pistes: 3**\n**Domaine skiable: 3 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte : 27.- CHF**\n**Enfant : 18.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.skilift-eggiwil.ch/tarife/|Voir les tarifs officiels]]**\n\n**🌐 [[https://www.skilift-eggiwil.ch/|Site internet]]**\n**🎥 [[https://www.berghaus-eggiwil.ch/webcam/image.jpg|Webcams]]**\n**🗺️ [[https://www.skilift-eggiwil.ch/wp-content/uploads/2013/01/Foto-Pistenplan.pdf|Télécharger plan pdf]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/pistenplan-768x664.jpg\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/pistenplan-768x664.jpg\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 18.12.2026**",
-            "magicPass": false,
-            "kmPistes": 3,
-            "price": 27
-          },
-          "id": "IIXQJ"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "coordinates": [
-              8.503332,
-              46.900539
-            ],
-            "type": "Point"
-          },
-          "properties": {
-            "name": "Gitschenen Isenthal"
-          },
-          "id": "lvn7T"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "coordinates": [
-              8.604612,
-              46.843811
-            ],
-            "type": "Point"
-          },
-          "properties": {
-            "name": "Brüsti-Attinghausen"
-          },
-          "id": "0yrWH"
-        },
-        {
-          "type": "Feature",
-          "geometry": {
-            "coordinates": [
-              8.352262,
-              46.738019
-            ],
-            "type": "Point"
-          },
-          "properties": {
-            "name": "Gadmen"
-          },
-          "id": "rv6QQ"
-        }
-      ],
-      "properties": {
-        "name": "Alpes Uranaises",
-        "type": "Cluster",
-        "color": "Crimson",
-        "fields": [
-          {
-            "key": "name",
-            "type": "String"
-          },
-          {
-            "key": "description",
-            "type": "Text"
-          },
-          {
-            "key": "magicPass",
-            "type": "Boolean"
           },
           {
             "key": "kmPistes",
@@ -4794,7 +4794,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "vVxTR"
+          "id": "QokFL"
         },
         {
           "type": "Feature",
@@ -4812,7 +4812,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "nnBGl"
+          "id": "CfhfU"
         },
         {
           "type": "Feature",
@@ -4830,7 +4830,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "1B30z"
+          "id": "ggRXa"
         },
         {
           "type": "Feature",
@@ -4848,7 +4848,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "6wGHH"
+          "id": "AIDtY"
         },
         {
           "type": "Feature",
@@ -4866,7 +4866,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "tDD8V"
+          "id": "oLVis"
         },
         {
           "type": "Feature",
@@ -4884,7 +4884,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "mlo8n"
+          "id": "bQ3uO"
         },
         {
           "type": "Feature",
@@ -4902,7 +4902,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "8NVEV"
+          "id": "1GMYH"
         },
         {
           "type": "Feature",
@@ -4920,7 +4920,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "vEFbO"
+          "id": "se63o"
         },
         {
           "type": "Feature",
@@ -4938,7 +4938,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "GBbnQ"
+          "id": "O79rZ"
         },
         {
           "type": "Feature",
@@ -4956,7 +4956,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "MCwg3"
+          "id": "c60SM"
         },
         {
           "type": "Feature",
@@ -4974,7 +4974,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "KKLT2"
+          "id": "aihYs"
         },
         {
           "type": "Feature",
@@ -4992,7 +4992,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "ixEzz"
+          "id": "OHEIl"
         },
         {
           "type": "Feature",
@@ -5010,7 +5010,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "ePI1u"
+          "id": "FoC1a"
         },
         {
           "type": "Feature",
@@ -5028,7 +5028,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "1qM5j"
+          "id": "Xnbov"
         },
         {
           "type": "Feature",
@@ -5046,7 +5046,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "6baC0"
+          "id": "DES7c"
         },
         {
           "type": "Feature",
@@ -5064,7 +5064,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "3UICZ"
+          "id": "k3wzn"
         },
         {
           "type": "Feature",
@@ -5082,7 +5082,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "dwDNo"
+          "id": "hTNnE"
         },
         {
           "type": "Feature",
@@ -5100,7 +5100,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "Om4o9"
+          "id": "RMPSL"
         },
         {
           "type": "Feature",
@@ -5117,7 +5117,7 @@
             "magicPass": true,
             "kmPistes": ""
           },
-          "id": "a55As"
+          "id": "v9OhM"
         },
         {
           "type": "Feature",
@@ -5135,7 +5135,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "aljqD"
+          "id": "tlTk2"
         },
         {
           "type": "Feature",
@@ -5153,7 +5153,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "uOFxW"
+          "id": "rAOQd"
         },
         {
           "type": "Feature",
@@ -5171,7 +5171,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "VxSXG"
+          "id": "WpPVu"
         },
         {
           "type": "Feature",
@@ -5189,7 +5189,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "nb7IU"
+          "id": "2trME"
         },
         {
           "type": "Feature",
@@ -5207,7 +5207,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "rSDRq"
+          "id": "guDMr"
         },
         {
           "type": "Feature",
@@ -5225,7 +5225,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "Ako7t"
+          "id": "19QCO"
         },
         {
           "type": "Feature",
@@ -5243,7 +5243,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "qZes2"
+          "id": "0aqrs"
         },
         {
           "type": "Feature",
@@ -5261,7 +5261,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "EDBRT"
+          "id": "j0aCG"
         },
         {
           "type": "Feature",
@@ -5279,7 +5279,7 @@
             "kmPistes": "",
             "price": ""
           },
-          "id": "uIUNR"
+          "id": "9WhPZ"
         },
         {
           "type": "Feature",
@@ -5293,7 +5293,7 @@
           "properties": {
             "name": "Feldis"
           },
-          "id": "Jw1JS"
+          "id": "V1zsp"
         },
         {
           "type": "Feature",
@@ -5307,7 +5307,7 @@
           "properties": {
             "name": "Mogno"
           },
-          "id": "Slsmx"
+          "id": "LhEdl"
         },
         {
           "type": "Feature",
@@ -5321,7 +5321,7 @@
           "properties": {
             "name": "Prato Leventina"
           },
-          "id": "Pln17"
+          "id": "smsB1"
         },
         {
           "type": "Feature",
@@ -5335,7 +5335,7 @@
           "properties": {
             "name": "Campo Blenio Ghirone"
           },
-          "id": "7CxHX"
+          "id": "1xBJs"
         },
         {
           "type": "Feature",
@@ -5349,7 +5349,7 @@
           "properties": {
             "name": "Gadastatt"
           },
-          "id": "h7ycP"
+          "id": "cZdDC"
         },
         {
           "type": "Feature",
@@ -5363,7 +5363,7 @@
           "properties": {
             "name": "Airolo"
           },
-          "id": "K0wgQ"
+          "id": "IRTxf"
         },
         {
           "type": "Feature",
@@ -5377,7 +5377,7 @@
           "properties": {
             "name": "Obermutten"
           },
-          "id": "nbvxe"
+          "id": "nlI9e"
         },
         {
           "type": "Feature",
@@ -5391,7 +5391,7 @@
           "properties": {
             "name": "Alvaneu Dorf"
           },
-          "id": "WV4zN"
+          "id": "bxiDp"
         },
         {
           "type": "Feature",
@@ -5405,7 +5405,7 @@
           "properties": {
             "name": "Musella La Punt"
           },
-          "id": "67VG0"
+          "id": "ftBPJ"
         },
         {
           "type": "Feature",
@@ -5419,7 +5419,7 @@
           "properties": {
             "name": "Hochwang Goldgruben"
           },
-          "id": "OTsxv"
+          "id": "jPK4z"
         },
         {
           "type": "Feature",
@@ -5433,7 +5433,7 @@
           "properties": {
             "name": "Alpe di Néggia"
           },
-          "id": "SNVtb"
+          "id": "EoiNl"
         },
         {
           "type": "Feature",
@@ -5447,7 +5447,7 @@
           "properties": {
             "name": "Bedea – Novaggio"
           },
-          "id": "9bKpY"
+          "id": "0l6rI"
         },
         {
           "type": "Feature",
@@ -5461,7 +5461,7 @@
           "properties": {
             "name": "Cioss Prato"
           },
-          "id": "BeZfx"
+          "id": "gD4ss"
         },
         {
           "type": "Feature",
@@ -5475,7 +5475,7 @@
           "properties": {
             "name": "Bedrina Dalpe"
           },
-          "id": "YUxX0"
+          "id": "zLBSv"
         }
       ],
       "properties": {

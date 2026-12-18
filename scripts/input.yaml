@@ -1860,35 +1860,35 @@ stations:
       LIBELLE_ENFANT: 6-16
       URL: null
   "Giswil - Mörlialp":
-    LOGO_URL: ""
+    LOGO_URL: "https://storage.e.jimdo.com/cdn-cgi/image/quality=85%2Cfit=scale-down%2Cformat=auto%2Ctrim=0;0;0;0%2Cwidth=480%2Cheight=266/image/554734786/fee0a0eb-2aba-4bae-9037-8b55fb6af569.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.moerlialp.ch/"
+    WEBCAM_URL: "https://moerlialp-webcam.com/"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "https://static.stnet.ch/wispo/images/23/picture-3967/3967-o.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1350
+      ALT_MAX: 1842
+      PISTE_BLEUE: 21
+      PISTE_ROUGE: 50
+      PISTE_NOIRE: 21
+      REMONTEES: 6
+      PISTES: 9
+      KM_PISTES: 14
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 45
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 35
+      TARIF_ENFANT: 13
       MAGICPASS: true
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ADULTE: 20+
+      LIBELLE_SENIOR:
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://www.moerlialp.ch/preise/skifahren/
   "Glacier 3000":
     LOGO_URL: "https://www.glacier3000.ch/logo_dark.svg"
     LOGO_BACKGROUND: null
@@ -2489,30 +2489,60 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Hubelweid":
+  "Homberg":
+    LOGO_URL: "https://skilift-homberg.ch/wp-content/uploads/2023/01/logo-png.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://skilift-homberg.ch/"
+    WEBCAM_URL: "https://webcam.synology.me/cam/pics/CurrentPicture.jpg"
+    PLAN_I_URL: ""
+    PLAN_URL: "https://skilift-homberg.ch/wp-content/uploads/2023/02/Pistenplan-1024x755.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 940
+      ALT_MAX: 1093
+      PISTE_BLEUE: 0.8
+      PISTE_ROUGE: 1.4
+      PISTE_NOIRE: 0.8
+      REMONTEES: 1
+      PISTES: 3
+      KM_PISTES: 3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 25
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 20
+      MAGICPASS: true
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://skilift-homberg.ch/preise/
+  "Heiligenschwendi":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
+    SITE_URL: "https://asigrist20.wixsite.com/website"
     WEBCAM_URL: ""
     PLAN_I_URL: ""
     PLAN_URL: ""
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
+      ALT_MIN: 1102
+      ALT_MAX: 1152
+      PISTE_BLEUE: 100
       PISTE_ROUGE: null
       PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 0.3
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 20
       TARIF_SENIOR: null
       TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ENFANT: 15
       MAGICPASS: false
       LIBELLE_ADULTE: null
       LIBELLE_SENIOR: null
@@ -3900,65 +3930,65 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Meiringen - Hasliberg":
-    LOGO_URL: ""
+    LOGO_URL: "https://fr.meiringen-hasliberg.ch/daten/logo/bmh_logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://fr.meiringen-hasliberg.ch/winter/skifahren"
+    WEBCAM_URL: "https://fr.meiringen-hasliberg.ch/Infos/webcam"
+    PLAN_I_URL: "https://www.siscontrol.ch/m007/sismap/meiringen/2?x=3&y=575&layerSelector=close"
+    PLAN_URL: "https://cdn.bfldr.com/WIENNW6Q/as/r528gv57n3g35gqs43qpf2x/Meiringen-Hasliberg_trailmap_2025?auto=webp&width=2048"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1050
+      ALT_MAX: 2433
+      PISTE_BLEUE: 28
+      PISTE_ROUGE: 51
+      PISTE_NOIRE: 13
+      REMONTEES: 13
+      PISTES: 23
+      KM_PISTES: 60
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 65
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 49
+      TARIF_ENFANT: 33
       MAGICPASS: true
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-20
+      LIBELLE_ENFANT: 6-16
+      URL: https://fr.meiringen-hasliberg.ch/Infos/tarife
   "Melchsee - Frutt":
-    LOGO_URL: ""
+    LOGO_URL: "https://frutt.ch/uploads/_layout/Frutt-Footer.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://frutt.ch/winter"
+    WEBCAM_URL: "https://frutt.ch/wetter"
+    PLAN_I_URL: "https://infosnow.ch/~apgmontagne/?id=117&tab=map-wi&lang=de"
+    PLAN_URL: "https://vcdn.bergfex.at/images/resized/74/54713556a58e1f74_d9196d1203e304c1.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
+      ALT_MIN: 1080
+      ALT_MAX: 2255
+      PISTE_BLEUE: 55
+      PISTE_ROUGE: 18
+      PISTE_NOIRE: 27
+      REMONTEES: 15
       PISTES: null
-      KM_PISTES: null
+      KM_PISTES: 36
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 69
+      TARIF_SENIOR: 52
+      TARIF_JEUNE: 49
+      TARIF_ENFANT: 28
       MAGICPASS: true
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ADULTE: 20-63
+      LIBELLE_SENIOR: 64+
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-16
+      URL: https://frutt.ticketcorner.ch/fr/melchsee-frutt/domaine-skiable-51/forfait
   "Moléson - Gruyères":
     LOGO_URL: "https://www.moleson.ch/wp-content/themes/ergopix/images/logo-w.svg"
     LOGO_BACKGROUND: "black"
@@ -5490,35 +5520,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Sörenberg":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.soerenberg.ch/fileadmin/_processed_/b/2/csm_Logo-Soerenberg_533a0ed9c2.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.soerenberg.ch/fr/voir-decouvrir/hiver/ski-a-soerenberg"
+    WEBCAM_URL: "https://www.soerenberg.ch/fr/fr/webcams"
+    PLAN_I_URL: "https://www.siscontrol.ch/s088/sismap/soerenberg/2?showSlopeLabels=true"
+    PLAN_URL: "https://cdn.bfldr.com/WIENNW6Q/as/9fx7qjqj6fg92n6rgrtxw3h7/Srenberg?auto=webp&width=2048"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1166
+      ALT_MAX: 2350
+      PISTE_BLEUE: 57
+      PISTE_ROUGE: 24
+      PISTE_NOIRE: 19
+      REMONTEES: 14
+      PISTES: 31
+      KM_PISTES: 42
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
+      TARIF_ADULTE: 64
+      TARIF_SENIOR: 51
+      TARIF_JEUNE: 32
       TARIF_ENFANT: null
       MAGICPASS: true
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
+      LIBELLE_ADULTE: 20-64
+      LIBELLE_SENIOR: 65+
+      LIBELLE_JEUNE: 8-19
       LIBELLE_ENFANT: null
-      URL: null
+      URL: https://shop.soerenberg.ch/fr/winter
   "Splügen":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6534,36 +6564,6 @@ stations:
       TARIF_JEUNE: null
       TARIF_ENFANT: null
       MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  "Winteregg":
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: "https://www.skiliftkarussell.de/ski/"
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: true
       LIBELLE_ADULTE: null
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
