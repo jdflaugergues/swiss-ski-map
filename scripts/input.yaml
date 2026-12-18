@@ -420,33 +420,33 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Beckenried - Klewenalp":
-    LOGO_URL: ""
+    LOGO_URL: "klewenalp.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
     SITE_URL: ""
     WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_I_URL: "https://infosnow.ch/~apgmontagne/?id=64&tab=map-wi&fit=2"
+    PLAN_URL: "https://cdn.bfldr.com/WIENNW6Q/as/t3jg9bjt85fn24fnkbws954g/Klewenalp_-_Beckenried_-_Emmetten?auto=webp&width=2048"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1273
+      ALT_MAX: 1938
+      PISTE_BLEUE: 59
+      PISTE_ROUGE: 24
+      PISTE_NOIRE: 18
+      REMONTEES: 14
+      PISTES: 17
+      KM_PISTES: 40
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 61
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
+      TARIF_JEUNE: 37
       TARIF_ENFANT: null
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
+      LIBELLE_JEUNE: 10-19
       LIBELLE_ENFANT: null
       URL: null
   "Bellwald":
@@ -1170,35 +1170,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Dallenwil - Wirzweli":
-    LOGO_URL: ""
+    LOGO_URL: "https://wirzweli.ch/uploads/pdf/_225x225_crop_center-center_85_none/27432/images.webp"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
+    SITE_URL: "https://www.skilift-wirzweli.ch/willkommen"
     WEBCAM_URL: ""
     PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
+    PLAN_URL: "https://cdn.bfldr.com/WIENNW6Q/as/knrzfq63jvfmkcc93mbctb29/Dallenwil-Wirzweli?auto=webp&width=2048"
+    PLAN_PDF: "https://wirzweli.ch/uploads/pdf/LDW_Wintergebietskarte-2027.pdf"
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
+      ALT_MIN: 1233
+      ALT_MAX: 1579
+      PISTE_BLEUE: 70
+      PISTE_ROUGE: 30
       PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      REMONTEES: 5
+      PISTES: 5
+      KM_PISTES: 5
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 31
       TARIF_SENIOR: null
       TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ENFANT: 20
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 17+
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ENFANT: 6-16
+      URL: https://www.skilift-wirzweli.ch/skiliftbetrieb
   "Davos Klosters":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1590,35 +1590,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Engelberg - Titlis":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.engelberg.ch/typo3conf/ext/fm_customer/Resources/Public/Images/Engelberg-Titlis_Logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.engelberg.ch/en/winter/ski-snowboard/"
+    WEBCAM_URL: "https://www.engelberg.ch/en/webcams/"
+    PLAN_I_URL: "https://www.siscontrol.ch/e014/sismap/engelberg/2?layerSelector=open&x=1575&z=0.2"
+    PLAN_URL: "https://vcdn.bergfex.at/images/resized/36/16bedf539657af36_4cf8bdab94fc7388@2x.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1003
+      ALT_MAX: 3020
+      PISTE_BLEUE: 25
+      PISTE_ROUGE: 60
+      PISTE_NOIRE: 15
+      REMONTEES: 37
+      PISTES: 22
+      KM_PISTES: 70
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 78
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 58.5
+      TARIF_ENFANT: 31
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://shop.titlis.ch/en/home
   "Engstligenalp":
     LOGO_URL: "https://www.adelboden-lenk.ch/static/img/logo.svg"
     LOGO_BACKGROUND: null
@@ -1829,6 +1829,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  "Gadmen":
+    LOGO_URL: "https://gadmen-dolomiten.ch/wp-content/uploads/2016/12/gadmen-dolomiten-black-retina.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://gadmen-dolomiten.ch/skilift-gadmen/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://vcdn.bergfex.at/images/resized/32/f6e5e7f60c951932_6e8701d6e5186eac.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1203
+      ALT_MAX: 1291
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 0.5
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 18
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 16
+      TARIF_ENFANT: 8
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Gantrisch Gurnigel":
     LOGO_URL: "https://skiliftegantrischgurnigel.ch/dmxDaten/seo/logo/logo-sklifte-gantrisch-gurnigel.svg"
     LOGO_BACKGROUND: null
@@ -1889,6 +1919,36 @@ stations:
       LIBELLE_JEUNE: 16-19
       LIBELLE_ENFANT: 6-15
       URL: https://www.moerlialp.ch/preise/skifahren/
+  "Gitschenen":
+    LOGO_URL: "https://skiliftgitschenen.ch/wp-content/uploads/Logo_white_trans_165x100.png"
+    LOGO_BACKGROUND: "#515151"
+    INFO_URL: ""
+    SITE_URL: "https://skiliftgitschenen.ch/"
+    WEBCAM_URL: "https://www.skiliftgitschenen.ch/webcam/snap_c1.jpg"
+    PLAN_I_URL: ""
+    PLAN_URL: "https://skiliftgitschenen.ch/wp-content/uploads/Skilift-Seilbahn2_bea_1900x1068.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1360
+      ALT_MAX: 1700
+      PISTE_BLEUE: 50
+      PISTE_ROUGE: 50
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 5
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 32
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 21
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Glacier 3000":
     LOGO_URL: "https://www.glacier3000.ch/logo_dark.svg"
     LOGO_BACKGROUND: null
