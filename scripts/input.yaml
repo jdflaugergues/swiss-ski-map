@@ -509,6 +509,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Bennau:
+    LOGO_URL: "bennau.jpg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://skiliftbennau.ch/"
+    WEBCAM_URL: "https://skiliftbennau.ch/webcam/webcam.jpg?t=1797810522977"
+    PLAN_I_URL: ""
+    PLAN_URL: "bennau.jpg"
+    PLAN_PDF: "https://www.verkehrsverein-euthal.ch/libraries.files/winterpanoramakarte_region_einsiedeln.pdf"
+    DOMAINE:
+      ALT_MIN: 882
+      ALT_MAX: 1052
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 2
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 30
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 22
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Bergün - Filisur":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -659,24 +689,24 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bosco Gurin":
-    LOGO_URL: ""
+  Bodenberg:
+    LOGO_URL: "https://taeli.ch/themes/custom/taeli/logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://taeli.ch/winter/skilift"
+    WEBCAM_URL: "https://taeli.ch/webcams"
     PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
+    PLAN_URL: "bodenberg.jpg"
+    PLAN_PDF: "https://taeli.ch/sites/default/files/2026-01/prospekt-niederurner-taeli-2026.pdf"
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
+      ALT_MIN: 986
+      ALT_MAX: 1123
+      PISTE_BLEUE: 100
       PISTE_ROUGE: null
       PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 2
     TARIF:
       DEVISE: "CHF"
       TARIF_ADULTE: null
@@ -689,7 +719,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Braunwald":
+  "Bosco Gurin":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -840,35 +870,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Brunni - Alpthal":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.brunnialpthal.ch/images/brunnialpthal-logo-ideus-dunkelblau-600.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.brunnialpthal.ch/"
+    WEBCAM_URL: "https://www.brunnialpthal.ch/Wetter.aspx"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "https://www.brunnialpthal.ch/images/karten/pistenplan-brunni-2022.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
+      ALT_MIN: 1100
+      ALT_MAX: 1526
+      PISTE_BLEUE: 50
+      PISTE_ROUGE: 50
       PISTE_NOIRE: null
-      REMONTEES: null
+      REMONTEES: 6
       PISTES: null
-      KM_PISTES: null
+      KM_PISTES: 10
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 41
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 28
+      TARIF_ENFANT: 16
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 16+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 6-15
+      LIBELLE_ENFANT: 0-5
+      URL: https://www.brunnialpthal.ch/Preise.aspx
   "Brüsti-Attinghausen":
     LOGO_URL: "https://images.squarespace-cdn.com/content/v1/6548dd9a202bcd1c4ff3c1e4/fbd607d6-41a2-41d8-8877-9380356c94ae/Element+111%403x-8.png?format=1500w"
     LOGO_BACKGROUND: "#283248"
@@ -1680,35 +1710,36 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Elm - Ampachli":
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
+    LOGO_URL: "https://sportbahnenelm.ch/assets/images/0/logo-sportbahnenElm-k8sjvth5pf06y68.svg"
+    LOGO_BACKGROUND: "#3386C1"
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://sportbahnenelm.ch/de/"
+    WEBCAM_URL: "https://sportbahnenelm.ch/de/sportbahnen-elm/webcams.html"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "https://sportbahnenelm.ch/files/sportbahnenelm.ch/media/PDFs/Winter/2026_27/SPE_Pistenplan_mit_Legenden_2026-27.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1020
+      ALT_MAX: 2105
+      PISTE_BLEUE: 46
+      PISTE_ROUGE: 32
+      PISTE_NOIRE: 22
+      REMONTEES: 6
+      PISTES: 14
+      KM_PISTES: 40
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 59
+      TARIF_SENIOR: 53
+      TARIF_JEUNE: 44
+      TARIF_ENFANT: 30
       MAGICPASS: false
       LIBELLE_ADULTE: null
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
-      URL: null
+      URL: https://shop.e-guma.ch/sportbahnenelm/de/tickets
+    LANG: [DE]
   "Elsigen - Metsch (Frutigen)":
     LOGO_URL: "https://www.adelboden-lenk.ch/static/img/logo.svg"
     LOGO_BACKGROUND: null
@@ -1889,6 +1920,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Euthal:
+    LOGO_URL: "https://www.verkehrsverein-euthal.ch/addins/_templates/dynamic_2/media/logo.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.verkehrsverein-euthal.ch/euthal-im-winter/ski-amp-snowboard-9994"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "euthal.jpg"
+    PLAN_PDF: "https://www.verkehrsverein-euthal.ch/libraries.files/winterpanoramakarte_region_einsiedeln.pdf"
+    DOMAINE:
+      ALT_MIN: 897
+      ALT_MAX: 1034
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: null
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Evolène":
     LOGO_URL: "https://www.valdherens.ch/UserFiles/thumbs/300x/images-mb-val-herens/logo-header.webp"
     LOGO_BACKGROUND: null
@@ -1979,36 +2040,67 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Flumserberg - Heidiland":
-    LOGO_URL: ""
+  "Flumserberg":
+    LOGO_URL: "https://www.flumserberg.ch/static/img/logo/logo-black.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
+    SITE_URL: "https://www.flumserberg.ch/de"
+    WEBCAM_URL: "https://www.flumserberg.ch/webcam"
+    PLAN_I_URL: "https://infosnow.ch/~apgmontagne/?id=37&tab=map-wi&zoom=230,700,600,1"
+    PLAN_URL: "flumserberg.jpg"
+    PLAN_PDF: "https://www.flumserberg.ch/download_2818?locale=de"
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 667
+      ALT_MAX: 2218
+      PISTE_BLEUE: 21
+      PISTE_ROUGE: 61
+      PISTE_NOIRE: 18
+      REMONTEES: 17
+      PISTES: 57
+      KM_PISTES: 65
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 72
+      TARIF_SENIOR: 57.50
+      TARIF_JEUNE: 57.50
+      TARIF_ENFANT: 36
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
+      LIBELLE_SENIOR: 65+
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://www.flumserberg.ch/en/information/Tickets-rates
+    LANG: [EN, DE]
+  Friherrenberg:
+    LOGO_URL: "https://www.skilift-einsiedeln.ch/addins/_templates/dynamic_2//media/logo.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-einsiedeln.ch/home"
+    WEBCAM_URL: "https://skilift-einsiedeln.ch/modules/webcam/livecam.jpg"
+    PLAN_I_URL: ""
+    PLAN_URL: "friherrenberg.jpg"
+    PLAN_PDF: "https://www.verkehrsverein-euthal.ch/libraries.files/winterpanoramakarte_region_einsiedeln.pdf"
+    DOMAINE:
+      ALT_MIN: 924
+      ALT_MAX: 1110
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 2
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 27
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 24
+      TARIF_ENFANT: 20
+      MAGICPASS: false
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 0-16
+      URL: https://www.skilift-einsiedeln.ch/preise
   "Gadmen":
     LOGO_URL: "https://gadmen-dolomiten.ch/wp-content/uploads/2016/12/gadmen-dolomiten-black-retina.png"
     LOGO_BACKGROUND: null
@@ -2700,35 +2792,36 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Hoch-Ybrig":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.hoch-ybrig.ch/typo3conf/ext/holdesign_theme/Resources/Public/images/logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
+    SITE_URL: "https://www.hoch-ybrig.ch/en/winter/"
+    WEBCAM_URL: "https://www.hoch-ybrig.ch/en/winter/area/webcams/"
+    PLAN_I_URL: "https://www.infosnow.ch/~apgmontagne/?lang=fr&id=75&tab=map-su"
+    PLAN_URL: "hoch.jpg"
+    PLAN_PDF: "https://www.hoch-ybrig.ch/fileadmin/Dateien/Winter/Panoramakarte/Winterpanoramakarte_.pdf"
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1035
+      ALT_MAX: 1831
+      PISTE_BLEUE: 15
+      PISTE_ROUGE: 30
+      PISTE_NOIRE: 5
+      REMONTEES: 12
+      PISTES: 22
+      KM_PISTES: 50
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 62
+      TARIF_SENIOR: 56
+      TARIF_JEUNE: 56
+      TARIF_ENFANT: 35
       MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ADULTE: 16-59
+      LIBELLE_SENIOR: 60+
+      LIBELLE_JEUNE: 16-24
+      LIBELLE_ENFANT: 6-15
+      URL: https://hoch-ybrig.ticketcorner.ch/en/hoch-ybrig/ski-resort-49/ski-ticket?pta=16#js-anchor-ticket-list
+    LANG: [EN, DE]
   "Hochwacht":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4199,6 +4292,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Loh Hätzingen:
+    LOGO_URL: "https://static.wixstatic.com/media/b4275b_ced8db6a86a94a0fae24927a5bf03dee~mv2.png/v1/fill/w_266,h_181,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Skilift%20H%C3%A4tzingen%20Logo1.png"
+    LOGO_BACKGROUND: "#297FCD"
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-haetzingen.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://static.wixstatic.com/media/b4275b_ffb02e4270904b23b458e8d006f8cd4b~mv2.jpg/v1/fill/w_1905,h_402,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/b4275b_ffb02e4270904b23b458e8d006f8cd4b~mv2.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 617
+      ALT_MAX: 688
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 14
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 8
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Lötschental - Lauchernalp":
     LOGO_URL: "https://bruhnpartner.com/wp-content/uploads/2024/10/logo-loetschental.png"
     LOGO_BACKGROUND: null
@@ -4349,6 +4472,36 @@ stations:
       LIBELLE_JEUNE: 16-19
       LIBELLE_ENFANT: 6-16
       URL: https://frutt.ticketcorner.ch/fr/melchsee-frutt/domaine-skiable-51/forfait
+  Menzingen:
+    LOGO_URL: "https://www.skiklubmenzingen.ch/wp-content/uploads/2013/02/cropped-slalom-1.jpg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-menzingen.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://www.skilift-menzingen.ch/wp-content/uploads/2026/01/1000386753-768x1024.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 800
+      ALT_MAX: 846
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 0.3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 8
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 5
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-menzingen.ch/about/
   "Moléson - Gruyères":
     LOGO_URL: "https://www.moleson.ch/wp-content/themes/ergopix/images/logo-w.svg"
     LOGO_BACKGROUND: "black"
@@ -4439,6 +4592,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Mugi:
+    LOGO_URL: "https://www.skilift-mugi.ch/joo5/images/01_logos/Logo%20Skilift%20Mugi.gif"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-mugi.ch/joo5/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://www.skilift-mugi.ch/joo5/images/03_Skilft/Uebersicht%20Mugi.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 497
+      ALT_MAX: 537
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 0.4
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 10
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 7
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-mugi.ch/joo5/index.php/preise
   "Mürren-Schilthorn":
     LOGO_URL: "https://www.jungfrau.ch/_site-assets/icons/logo.svg"
     LOGO_BACKGROUND: null
@@ -4500,35 +4683,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Mythenregion":
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
+    LOGO_URL: "mythenregion.svg"
+    LOGO_BACKGROUND: "#EE432E"
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.mythenregion.ch/winter/ski-board/ski-board/"
+    WEBCAM_URL: "https://www.mythenregion.ch/winter/info/webcams/"
+    PLAN_I_URL: "https://www.siscontrol.ch/s082/sismap/mythenregion/2"
+    PLAN_URL: "mythenregion.jpg"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 586
+      ALT_MAX: 1571
+      PISTE_BLEUE: 44
+      PISTE_ROUGE: 42
+      PISTE_NOIRE: 2
+      REMONTEES: 15
+      PISTES: 38
+      KM_PISTES: 50
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 49
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 35
+      TARIF_ENFANT: 24
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-20
+      LIBELLE_ENFANT: 6-16
+      URL: https://www.mythenregion.ch/winter/tickets/mythenregion
   "Nara":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -4619,6 +4802,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Neusell:
+    LOGO_URL: "https://www.neusell.ch/cms/upload/layout/neusell_logo_neg.svg"
+    LOGO_BACKGROUND: "#12397F"
+    INFO_URL: ""
+    SITE_URL: "https://www.neusell.ch/"
+    WEBCAM_URL: "https://www.neusell.ch/anreise/"
+    PLAN_I_URL: ""
+    PLAN_URL: "https://www.neusell.ch/cms/upload/bilder/inhalt/skigebiet/skigebiet-neusell-25.jpg?v=1"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 954
+      ALT_MAX: 1322
+      PISTE_BLEUE: 29
+      PISTE_ROUGE: 57
+      PISTE_NOIRE: 14
+      REMONTEES: 3
+      PISTES: 4
+      KM_PISTES: 7
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 29
+      TARIF_SENIOR: 26
+      TARIF_JEUNE: 26
+      TARIF_ENFANT: 23
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.neusell.ch/angebot/
   "Niederhorn Beatenberg":
     LOGO_URL: "niederhorn.svg"
     LOGO_BACKGROUND: null
@@ -4649,6 +4862,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Nollen:
+    LOGO_URL: "https://static.wixstatic.com/media/d59262_c138482a4c6044f68fe45f45f601265f~mv2.jpg/v1/fill/w_130,h_85,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo_Branding_Skilift_Nollen_schwarz.jpg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.nollenaegeri.ch/"
+    WEBCAM_URL: "https://www.hugener.com/cam/webcamnollen_TIMING.jpg?t=1797809770581"
+    PLAN_I_URL: ""
+    PLAN_URL: "nollen.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 760
+      ALT_MAX: 1045
+      PISTE_BLEUE: 50
+      PISTE_ROUGE: 50
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 2
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 25
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 16
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 0-16
+      LIBELLE_ENFANT: null
+      URL: null
   "Oberegg":
     LOGO_URL: "oberegg.jpg"
     LOGO_BACKGROUND: null
@@ -4673,6 +4916,36 @@ stations:
       TARIF_SENIOR: null
       TARIF_JEUNE: 19
       TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
+  Oberiberg:
+    LOGO_URL: "https://skiliftoberiberg.ch/wp-content/uploads/2017/02/logoroggen-1024x479.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://skiliftoberiberg.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "oberiberg.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1081
+      ALT_MAX: 1332
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 4
+      KM_PISTES: 4
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 32
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 25
       MAGICPASS: false
       LIBELLE_ADULTE: null
       LIBELLE_SENIOR: null
@@ -4889,36 +5162,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Pizol - Heidiland":
-    LOGO_URL: ""
+  "Pizol":
+    LOGO_URL: "https://pizol.com/wp-content/uploads/2025/12/Pizol_Logo_without_places_Website.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://pizol.com/en/winter/ski-snowboard/"
+    WEBCAM_URL: "https://pizol.com/en/current/webcam/"
+    PLAN_I_URL: "https://www.infosnow.ch/~apgmontagne/?lang=en&id=47&tab=map-wi"
+    PLAN_URL: "pizol.png"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
+      ALT_MIN: 513
+      ALT_MAX: 2250
+      PISTE_BLEUE: 37
+      PISTE_ROUGE: 20
+      PISTE_NOIRE: 13.5
+      REMONTEES: 12
       PISTES: null
-      KM_PISTES: null
+      KM_PISTES: 53
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 74
+      TARIF_SENIOR: 63
+      TARIF_JEUNE: 56
+      TARIF_ENFANT: 37
       MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ADULTE: 20+
+      LIBELLE_SENIOR: 65+
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://tickets.pizol.com/de/Winter/store#/de/Winter/buy?skugroup_id=6801
   "Portes du Soleil":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -4949,6 +5222,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Raten:
+    LOGO_URL: "https://www.skilift-raten.ch/view/skilift-raten.ch/images/module/Design/logoNew.jpg?width=240&height=148.58524788392&transform=resize&background=ffffffff&imageTimestamp=1696601595&is_published=false&sec_srv=d284a838"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-raten.ch/"
+    WEBCAM_URL: "https://www.luegau.ch/ratencam/"
+    PLAN_I_URL: ""
+    PLAN_URL: "https://www.skilift-raten.ch/view/data/3954/Pistenplan%202023.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1077
+      ALT_MAX: 1119
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 2
+      KM_PISTES: 0.8
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 15
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 9
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 0-16
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-raten.ch/Preise.htm
   "Rüschegg - Eywald":
     LOGO_URL: "https://static.wixstatic.com/media/a945db_ea0c1c97410b48dbb688ae2e6a7af120.gif"
     LOGO_BACKGROUND: null
@@ -5520,29 +5823,59 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Sattel - Hochstuckli":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.sattel-hochstuckli.ch/cms/upload/layout/logo-sh.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.sattel-hochstuckli.ch/de/erlebnisse/skifahren.html"
+    WEBCAM_URL: "https://sattel.roundshot.com/"
     PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
+    PLAN_URL: "sattel.jpg"
+    PLAN_PDF: "https://www.sattel-hochstuckli.ch/cms/upload/dokumente/Winter2627/20261118_SH_winterprospekt-2026-27_web.pdf"
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
+      ALT_MIN: 775
+      ALT_MAX: 1231
+      PISTE_BLEUE: 50
+      PISTE_ROUGE: 50
       PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 1
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 35
       TARIF_SENIOR: null
       TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ENFANT: 19
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: 6-15
+      URL: null
+  Sattelegg:
+    LOGO_URL: "https://www.sattelegg.ch/fileadmin/templates/images/logo-white.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.sattelegg.ch/skilift/"
+    WEBCAM_URL: "https://camserver.ch/current/s20g.jpg"
+    PLAN_I_URL: ""
+    PLAN_URL: "satteleg.jpg"
+    PLAN_PDF: "https://www.verkehrsverein-euthal.ch/libraries.files/winterpanoramakarte_region_einsiedeln.pdf"
+    DOMAINE:
+      ALT_MIN: 1179
+      ALT_MAX: 1219
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 21
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 19
       MAGICPASS: false
       LIBELLE_ADULTE: null
       LIBELLE_SENIOR: null
@@ -5579,6 +5912,66 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Schilt:
+    LOGO_URL: "schilt.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skiliftschilt.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://www.skiliftschilt.ch/typo3temp/pics/6d3bda556d.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1110
+      ALT_MAX: 1611
+      PISTE_BLEUE: 50
+      PISTE_ROUGE: 45
+      PISTE_NOIRE: 5
+      REMONTEES: 2
+      PISTES: 10
+      KM_PISTES: 6
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 33
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 23
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.skiliftschilt.ch/willkommen/betriebszeitenpreise.html
+  Schnabelsberg :
+    LOGO_URL: "https://www.schnabi.ch/view/schnabi.ch/images/module/Design/logoNew.png?width=480&height=96.172765446911&transform=resize&background=ffffffff&imageTimestamp=1667806794&is_published=false&sec_srv=d284a838"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.schnabi.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "bennau.jpg"
+    PLAN_PDF: "https://www.verkehrsverein-euthal.ch/libraries.files/winterpanoramakarte_region_einsiedeln.pdf"
+    DOMAINE:
+      ALT_MIN: 950
+      ALT_MAX: 1020
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 0.3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 17
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.schnabi.ch/Preise.htm
   "Schönengrund":
     LOGO_URL: "https://www.schneerde.ch/_assets/9d9b5d6e4b7ae5628719b159f248fe77/Images/logo_schneerde.png"
     LOGO_BACKGROUND: null
@@ -6210,35 +6603,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Stoos":
-    LOGO_URL: ""
+    LOGO_URL: "https://www.stoos.ch/themes/stoos/assets/logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.stoos.ch/de/"
+    WEBCAM_URL: "https://www.stoos.ch/de/pages/webcams"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "https://cdn.bfldr.com/WIENNW6Q/as/xn5cb3kpvpnmj2h5msk5cg8/Stoos?auto=webp&width=2048"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1300
+      ALT_MAX: 1935
+      PISTE_BLEUE: 33
+      PISTE_ROUGE: 44
+      PISTE_NOIRE: 22
+      REMONTEES: 8
+      PISTES: 9
+      KM_PISTES: 35
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ADULTE: 60
+      TARIF_SENIOR: 54
+      TARIF_JEUNE: 45
+      TARIF_ENFANT: 30
       MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ADULTE: 20-63
+      LIBELLE_SENIOR: 64+
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://www.stoos.ch/en/pages/winter-sports-ticket-daymulti-day-ticket
   "Téléski de Nods":
     LOGO_URL: "https://www.teleskinods.ch/wp-content/uploads/2018/02/cropped-HG1.jpg"
     LOGO_BACKGROUND: null
@@ -6389,6 +6782,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Tristeli - St. Margrethenberg:
+    LOGO_URL: "https://www.skilift-tristeli.ch/.cm4all/mediadb/klein.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-tristeli.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "tristeli.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1190
+      ALT_MAX: 1457
+      PISTE_BLEUE: 52
+      PISTE_ROUGE: 48
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 2
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 28
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 20
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 6-15
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-tristeli.ch/Tarife/
   "Tschappina Heinzenberg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -6929,6 +7352,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Wägital:
+    LOGO_URL: "https://skilift-waegital.ch/wp-content/uploads/2023/12/cropped-logo_3000x1580px-2048x1078.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://skilift-waegital.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "https://skilift-waegital.ch/wp-content/uploads/2023/12/Allerlei_02.jpg"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 732
+      ALT_MAX: 1113
+      PISTE_BLEUE: 67
+      PISTE_ROUGE: 33
+      PISTE_NOIRE: null
+      REMONTEES: null
+      PISTES: 2
+      KM_PISTES: 3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 25
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 17
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: 17+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 0-16
+      LIBELLE_ENFANT: null
+      URL: https://skilift-waegital.ch/preise/
   "Waldegg":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -7230,36 +7683,6 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  St. Margrethenberg:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
   Mastrils:
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -7290,234 +7713,24 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  Schilt:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Mugi:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Glarus:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Hätzingen:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Biberegg:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Raten:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Nollen:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
   Rigi-Scheidegg:
-    LOGO_URL: ""
+    LOGO_URL: "https://www.rigi-scheidegg.ch/wp-content/uploads/cropped-cropped-Logo-Scheidegg.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.rigi.ch/erleben/aktivitaeten/skifahren"
+    WEBCAM_URL: "https://www.rigi.ch/fr/informer/webcams"
     PLAN_I_URL: ""
     PLAN_URL: ""
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
+      ALT_MIN: 1012
+      ALT_MAX: 1656
+      PISTE_BLEUE: 100
       PISTE_ROUGE: null
       PISTE_NOIRE: null
-      REMONTEES: null
+      REMONTEES: 5
       PISTES: null
-      KM_PISTES: null
+      KM_PISTES: 5
     TARIF:
       DEVISE: "CHF"
       TARIF_ADULTE: null
@@ -7560,67 +7773,8 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  Downhill Ski Area near Menzingen:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Downhill Ski Area near Niederurnen:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Wägital:
+
+  Template:
     LOGO_URL: ""
     LOGO_BACKGROUND: null
     INFO_URL: ""

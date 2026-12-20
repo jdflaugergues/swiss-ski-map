@@ -10,3 +10,4 @@
 ## Ski map url 
 - https://skimap.org/regions/view/170
 - https://openskimap.org/
+- https://infosnow.ch/portal/

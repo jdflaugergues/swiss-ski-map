@@ -213,18 +213,27 @@ function isMagicPassEnabled(value) {
     .toLowerCase() === 'oui'
 }
 
-function localizeUrl(url, lang) {
+function localizeUrl(url, lang, langs) {
   if (!url) return ''
 
   const localizedUrl = new URL(url)
+  const supportedLangs = langs?.map(l => l.toLowerCase()) ?? ['fr', 'en', 'de']
+
+  const targetLang = supportedLangs.includes('en')
+    ? 'en'
+    : supportedLangs.includes(lang.toLowerCase())
+      ? lang.toLowerCase()
+      : supportedLangs[0]
+
+  if (!targetLang) return localizedUrl.toString()
 
   localizedUrl.pathname = localizedUrl.pathname.replace(
     /\/(fr|en|de)(?=\/|$)/,
-    `/${lang}`
+    `/${targetLang}`
   )
 
   if (localizedUrl.searchParams.has('lang')) {
-    localizedUrl.searchParams.set('lang', lang)
+    localizedUrl.searchParams.set('lang', targetLang)
   }
 
   return localizedUrl.toString()
@@ -268,6 +277,7 @@ function buildDescriptions(lang) {
     const PLAN_I_URL = station?.PLAN_I_URL || ''
     const PLAN_URL = station?.PLAN_URL || ''
     const PLAN_PDF = station?.PLAN_PDF || ''
+    const LANG = station?.LANG || null
 
     if (!NAME) {
       return
@@ -315,12 +325,12 @@ function buildDescriptions(lang) {
     const tarifTitle = isAnyTarif ? `**💳 ${t.tarifs.toUpperCase()}**` : ''
     const tarifsInfoLine = isAnyTarif ? `**ℹ️ ${t.tarifsInfo}**\n` : ''
     const tarifsOfficielsLine = isAnyTarif && hasValue(TARIF_URL)
-      ? `**🔗 [[${localizeUrl(TARIF_URL, lang)}|${t.tarifsOfficiels}]]**\n`
+      ? `**🔗 [[${localizeUrl(TARIF_URL, lang, LANG)}|${t.tarifsOfficiels}]]**\n`
       : ''
     const tarifsFooter = isAnyTarif ? `\n${tarifsInfoLine}${tarifsOfficielsLine}` : ''
-    const sitUrl = SITE_URL ? `**🌐 [[${localizeUrl(SITE_URL, lang)}|${t.site}]]**\n` : ''
+    const sitUrl = SITE_URL ? `**🌐 [[${localizeUrl(SITE_URL, lang, LANG)}|${t.site}]]**\n` : ''
     const webcamUrl = WEBCAM_URL ? `**🎥 [[${WEBCAM_URL}|${t.webcams}]]**\n` : ''
-    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${localizeUrl(PLAN_I_URL, lang)}|${t.plan_interactif}]]**\n` : ''
+    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${localizeUrl(PLAN_I_URL, lang, LANG)}|${t.plan_interactif}]]**\n` : ''
     const planPdfUrl = PLAN_PDF ? `**🗺️ [[${PLAN_PDF}|${t.plan_pdf}]]**\n` : ''
     const planUrl = PLAN_URL
       ? `<div style="width:350px; height:auto; display:flex; align-items:center; justify-content:center;">

@@ -40,7 +40,7 @@ export function useSkiMapConfig(): SkiMapConfig {
 
     if (isProduction) {
       // En production, utiliser les URLs complètes HTTPS pour éviter les blocages
-      return `https://umap.openstreetmap.fr/fr/map/${currentMapName}_${currentMapId}`
+      return `https://umap.openstreetmap.fr/${locale.value}/map/${currentMapName}_${currentMapId}`
     } else {
       // En développement, utiliser les URLs courtes
       return `http://u.osmfr.org/m/${currentMapId}/`
