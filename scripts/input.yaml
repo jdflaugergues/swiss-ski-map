@@ -5046,8 +5046,8 @@ stations:
     SITE_URL: "https://www.skiliftrealp.ch/"
     WEBCAM_URL: ""
     PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: "realp.jpg"
+    PLAN_URL: "realp.jpg"
+    PLAN_PDF: ""
     DOMAINE:
       ALT_MIN: 1546
       ALT_MAX: 1642
@@ -5280,7 +5280,7 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Saas-Almagell":
-    LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
+    LOGO_URL: "saas-fee-logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/saas-almagell/station-de-ski"
     SITE_URL: "https://www.saas-fee.ch/fr/installations-ouvertes/saas-almagell"
@@ -5310,7 +5310,7 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Saas-Balen":
-    LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
+    LOGO_URL: "saas-fee-logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/saas-balen/station-de-ski"
     SITE_URL: "https://www.saas-fee.ch/fr/installations-ouvertes/saas-grund-saas-balen"
@@ -5340,7 +5340,7 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Saas-Fee":
-    LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
+    LOGO_URL: "saas-fee-logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.bergfex.fr/saas-fee/"
     SITE_URL: "https://www.saas-fee.ch/fr/installations-ouvertes/saas-fee"
@@ -5370,7 +5370,7 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Saas-Grund":
-    LOGO_URL: "https://cdn.saas-fee.ch/typo3conf/ext/saasfee_extension/Resources/Public/Images/Logos/saas-fee-logo.svg"
+    LOGO_URL: "saas-fee-logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/saas-grund/station-de-ski"
     SITE_URL: "https://www.saas-fee.ch/fr/installations-ouvertes/saas-grund-saas-balen"
@@ -5899,16 +5899,16 @@ stations:
       KM_PISTES: null
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: 6
+      TARIF_ADULTE: 67
       TARIF_SENIOR: null
-      TARIF_JEUNE: 46
-      TARIF_ENFANT: 26
+      TARIF_JEUNE: 47
+      TARIF_ENFANT: 27
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://www.adelboden-lenk.ch/fr/Shop/Ticketuebersicht/1-jour-silleren-chuenis_ticket_51387
   "Snowpark Goms":
     LOGO_URL: "https://www.snowpark-goms.ch/-_-/res/0c0fe66c-29f7-4094-840e-c2668b4969a5/images/files/0c0fe66c-29f7-4094-840e-c2668b4969a5/83288d52-3d35-42cd-a31c-6a9ce8ae394c/160-21/b32001d61f93e90aacfd35d766bcd979c48d285a"
     LOGO_BACKGROUND: null

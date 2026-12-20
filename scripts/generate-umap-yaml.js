@@ -213,6 +213,23 @@ function isMagicPassEnabled(value) {
     .toLowerCase() === 'oui'
 }
 
+function localizeUrl(url, lang) {
+  if (!url) return ''
+
+  const localizedUrl = new URL(url)
+
+  localizedUrl.pathname = localizedUrl.pathname.replace(
+    /\/(fr|en|de)(?=\/|$)/,
+    `/${lang}`
+  )
+
+  if (localizedUrl.searchParams.has('lang')) {
+    localizedUrl.searchParams.set('lang', lang)
+  }
+
+  return localizedUrl.toString()
+}
+
 function buildDescriptions(lang) {
   const t = translations[lang]
 
@@ -298,12 +315,12 @@ function buildDescriptions(lang) {
     const tarifTitle = isAnyTarif ? `**💳 ${t.tarifs.toUpperCase()}**` : ''
     const tarifsInfoLine = isAnyTarif ? `**ℹ️ ${t.tarifsInfo}**\n` : ''
     const tarifsOfficielsLine = isAnyTarif && hasValue(TARIF_URL)
-      ? `**🔗 [[${TARIF_URL}|${t.tarifsOfficiels}]]**\n`
+      ? `**🔗 [[${localizeUrl(TARIF_URL, lang)}|${t.tarifsOfficiels}]]**\n`
       : ''
     const tarifsFooter = isAnyTarif ? `\n${tarifsInfoLine}${tarifsOfficielsLine}` : ''
-    const sitUrl = SITE_URL ? `**🌐 [[${SITE_URL}|${t.site}]]**\n` : ''
+    const sitUrl = SITE_URL ? `**🌐 [[${localizeUrl(SITE_URL, lang)}|${t.site}]]**\n` : ''
     const webcamUrl = WEBCAM_URL ? `**🎥 [[${WEBCAM_URL}|${t.webcams}]]**\n` : ''
-    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${PLAN_I_URL}|${t.plan_interactif}]]**\n` : ''
+    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${localizeUrl(PLAN_I_URL, lang)}|${t.plan_interactif}]]**\n` : ''
     const planPdfUrl = PLAN_PDF ? `**🗺️ [[${PLAN_PDF}|${t.plan_pdf}]]**\n` : ''
     const planUrl = PLAN_URL
       ? `<div style="width:350px; height:auto; display:flex; align-items:center; justify-content:center;">
