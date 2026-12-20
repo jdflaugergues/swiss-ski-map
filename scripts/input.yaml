@@ -539,6 +539,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Biel-Kinzig:
+    LOGO_URL: "https://www.biel-kinzigag.ch/wp-content/uploads/2024/09/logo-biel-kinzig-ag.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.biel-kinzigag.ch/winter/skigebiet/"
+    WEBCAM_URL: "https://backend.roundshot.com/cams/0e628280136262195486856067c69c5d/default"
+    PLAN_I_URL: "https://www.siscontrol.ch/a027/sismap/schaechentaler-hoehenweg/2?x=1750&y=750&z=1.5"
+    PLAN_URL: "https://www.biel-kinzigag.ch/wp-content/uploads/2025/09/2025_Pistenplan_2560_1711_web-1536x1027.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1623
+      ALT_MAX: 1940
+      PISTE_BLEUE: 36
+      PISTE_ROUGE: 64
+      PISTE_NOIRE: null
+      REMONTEES: 5
+      PISTES: 8
+      KM_PISTES: 7
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 40
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 26
+      TARIF_ENFANT: 0
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 6-15
+      LIBELLE_ENFANT: 0-5
+      URL: https://www.biel-kinzigag.ch/informationen/tarife/tarife-skigebiet/
   "Bivio":
     LOGO_URL: ""
     LOGO_BACKGROUND: null
@@ -1529,6 +1559,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Eggberge:
+    LOGO_URL: "https://www.eggberge.ch/fileadmin/_processed_/3/4/csm_Skilift-Eggberge-Logo-1sm_6199ab2522.jpg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.eggberge.ch/skilift"
+    WEBCAM_URL: ""
+    PLAN_I_URL: "https://www.siscontrol.ch/a027/sismap/schaechentaler-hoehenweg/2"
+    PLAN_URL: "https://www.eggberge.ch/fileadmin/_processed_/e/b/csm_2026-02_Pistenplan-Skilift-Eggberge_sm_2b2068585a.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1460
+      ALT_MAX: 1743
+      PISTE_BLEUE: 72
+      PISTE_ROUGE: 28
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 5.7
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 32
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 24
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 6-16
+      LIBELLE_ENFANT: null
+      URL: https://www.eggberge.ch/skilift/preisetickets
   "Eggiwil":
     LOGO_URL: "https://www.skilift-eggiwil.ch/wp-content/uploads/2012/12/cropped-cropped-header_neu.gif"
     LOGO_BACKGROUND: null
@@ -4979,6 +5039,36 @@ stations:
       LIBELLE_JEUNE: 7-16
       LIBELLE_ENFANT: 0-7
       URL: null
+  Realp:
+    LOGO_URL: "realp.jpg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skiliftrealp.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: ""
+    PLAN_PDF: "realp.jpg"
+    DOMAINE:
+      ALT_MIN: 1546
+      ALT_MAX: 1642
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 29
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 17
+      TARIF_ENFANT: null
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 6-15
+      LIBELLE_ENFANT: null
+      URL: https://www.skiliftrealp.ch/preise-tickets/
   "Riffenmatt":
     LOGO_URL: "https://www.gantrisch.ch/wp-content/uploads/2024/06/Logo_Naturpark-Gantrisch_Kombi_screen.svg"
     LOGO_BACKGROUND: null
@@ -7531,66 +7621,6 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   Wägital:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Eggberge:
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
-  Biel-Kinzig:
     LOGO_URL: ""
     LOGO_BACKGROUND: null
     INFO_URL: ""
