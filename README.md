@@ -10,4 +10,13 @@
 ## Ski map url 
 - https://skimap.org/regions/view/170
 - https://openskimap.org/
+
+## Plans interactifs : 
 - https://infosnow.ch/portal/
+- https://www.siscontrol.ch
+
+## Plans
+- https://www.pistenplan.net/de/skigebiet/feldis/pistenplan
+
+## 
+- https://liftradar.eu/fr/api?utm_source=chatgpt.com

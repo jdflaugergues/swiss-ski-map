@@ -22,6 +22,7 @@ const translations = {
       "Alpes Valaisannes": "Alpes Valaisannes",
       "Alpes Glaronaises": "Alpes Glaronaises",
       "Alpes Bernoises": "Alpes Bernoises",
+      "Alpes Réthiques": "Alpes Réthiques"
     },
     name: 'La carte interactive des stations de ski en Suisse',
     infos: 'INFOS',
@@ -34,6 +35,7 @@ const translations = {
     adulte: 'Adulte',
     senior: 'Senior',
     jeune: 'Jeune',
+    jeuneAdulte: 'Jeune adulte',
     enfant: 'Enfant',
     site: 'Site internet',
     webcams: 'Webcams',
@@ -56,7 +58,8 @@ const translations = {
       "Préalpes Appenzelloises": "Appenzell Prealps",
       "Alpes Valaisannes": "Valais Alps",
       "Alpes Glaronaises": "Glarus Alps",
-      "Alpes Bernoises": "Bernese Alps"
+      "Alpes Bernoises": "Bernese Alps",
+      "Alpes Réthiques": "Rhaetian Alps"
     },
     name: 'Interactive map of ski resorts in Switzerland',
     infos: 'INFO',
@@ -69,6 +72,7 @@ const translations = {
     adulte: 'Adult',
     senior: 'Senior',
     jeune: 'Youth',
+    jeuneAdulte: 'Young adult',
     enfant: 'Child',
     site: 'Website',
     webcams: 'Webcams',
@@ -91,7 +95,8 @@ const translations = {
       "Préalpes Appenzelloises": "Appenzeller Voralpen",
       "Alpes Valaisannes": "Walliser Alpen",
       "Alpes Glaronaises": "Glarner Alpen",
-      "Alpes Bernoises": "Berner Alpen"
+      "Alpes Bernoises": "Berner Alpen",
+      "Alpes Réthiques": "Rätische Alpen"
     },
     name: 'Interaktive Karte der Skigebiete in der Schweiz',
     infos: 'INFOS',
@@ -101,10 +106,11 @@ const translations = {
     km_pistes: 'Befahrbare Fläche',
     domaineSkiable: 'Befahrbare Fläche (in km)',
     tarifs: 'Tageskarte',
-    adulte: 'Erwachsen',
+    adulte: 'Erwachsene',
     senior: 'Senior',
-    jeune: 'Kind',
-    enfant: 'Kleinkind',
+    jeune: 'Jugendlich',
+    jeuneAdulte: 'Junge Erwachsene',
+    enfant: 'Kind',
     site: 'Website',
     webcams: 'Webcams',
     plan_interactif: 'Interaktive Pistenkarte',
@@ -116,6 +122,43 @@ const translations = {
     magicPass: 'Magic Pass',
     tarifsInfo: 'Die Preise können je nach Saison variieren.',
     tarifsOfficiels: 'Offizielle Preise ansehen',
+  },
+
+  it: {
+    mountains: {
+      "Alpes Lépontines": "Alpi Lepontine",
+      "Alpes Uranaises": "Alpi Urane",
+      "Jura": "Giura",
+      "Préalpes Appenzelloises": "Prealpi Appenzellesi",
+      "Alpes Valaisannes": "Alpi Vallesi",
+      "Alpes Glaronaises": "Alpi Glaronesi",
+      "Alpes Bernoises": "Alpi Bernesi",
+      "Alpes Réthiques": "Alpi Retiche"
+    },
+    name: 'La mappa interattiva delle stazioni sciistiche in Svizzera',
+    infos: 'INFO',
+    altitudes: 'Altitudini',
+    pistes: 'Piste',
+    remontees: 'Impianti di risalita',
+    km_pistes: 'Area sciabile',
+    domaineSkiable: 'Area sciabile (in km)',
+    tarifs: 'Skipass giornaliero',
+    adulte: 'Adulti',
+    senior: 'Senior',
+    jeune: 'Ragazzi',
+    jeuneAdulte: 'Giovani adulti',
+    enfant: 'Bambini',
+    site: 'Sito web',
+    webcams: 'Webcam',
+    plan_interactif: 'Mappa interattiva delle piste',
+    plan_pdf: 'Scarica la mappa delle piste in PDF',
+    verified: 'Generato il',
+    yes: 'sì',
+    gratuit: 'Gratuito',
+    editeur: 'Editore',
+    magicPass: 'Magic Pass',
+    tarifsInfo: 'I prezzi possono variare a seconda della stagione.',
+    tarifsOfficiels: 'Consulta i prezzi ufficiali',
   },
 }
 
@@ -213,23 +256,23 @@ function isMagicPassEnabled(value) {
     .toLowerCase() === 'oui'
 }
 
-function localizeUrl(url, lang, langs) {
+function localizeUrl(url, lang, langs, defaultLang) {
   if (!url) return ''
 
   const localizedUrl = new URL(url)
-  const supportedLangs = langs?.map(l => l.toLowerCase()) ?? ['fr', 'en', 'de']
+  const supportedLangs = langs?.map(l => l.toLowerCase()) ?? ['en', 'fr', 'it', 'de']
 
-  const targetLang = supportedLangs.includes('en')
-    ? 'en'
-    : supportedLangs.includes(lang.toLowerCase())
-      ? lang.toLowerCase()
-      : supportedLangs[0]
+  const targetLang = supportedLangs.includes(lang.toLowerCase())
+    ? lang.toLowerCase()
+    : supportedLangs[0]
 
   if (!targetLang) return localizedUrl.toString()
 
+  const langPrefix = defaultLang?.toLowerCase() === targetLang ? '' : `/${targetLang}`
+
   localizedUrl.pathname = localizedUrl.pathname.replace(
-    /\/(fr|en|de)(?=\/|$)/,
-    `/${targetLang}`
+    /\/(fr|en|de|it)(?=\/|$)/,
+    langPrefix
   )
 
   if (localizedUrl.searchParams.has('lang')) {
@@ -264,11 +307,13 @@ function buildDescriptions(lang) {
     const DEVISE = tarif?.DEVISE || ''
     const TARIF_ADULTE = tarif?.TARIF_ADULTE
     const TARIF_SENIOR = tarif?.TARIF_SENIOR
+    const TARIF_JEUNE_ADULTE = tarif?.TARIF_JEUNE_ADULTE
     const TARIF_JEUNE = tarif?.TARIF_JEUNE
     const TARIF_ENFANT = tarif?.TARIF_ENFANT
     const LIBELLE_ADULTE = tarif?.LIBELLE_ADULTE
     const LIBELLE_SENIOR = tarif?.LIBELLE_SENIOR
     const LIBELLE_JEUNE = tarif?.LIBELLE_JEUNE
+    const LIBELLE_JEUNE_ADULTE = tarif?.LIBELLE_JEUNE_ADULTE
     const LIBELLE_ENFANT = tarif?.LIBELLE_ENFANT
     const TARIF_URL = tarif?.URL || ''
     const MAGICPASS = tarif?.MAGICPASS
@@ -278,6 +323,7 @@ function buildDescriptions(lang) {
     const PLAN_URL = station?.PLAN_URL || ''
     const PLAN_PDF = station?.PLAN_PDF || ''
     const LANG = station?.LANG || null
+    const DEFAULT_LANG = station?.DEFAULT_LANG || null
 
     if (!NAME) {
       return
@@ -304,6 +350,7 @@ function buildDescriptions(lang) {
 
     const adulteLabel = formatTarifLabel(t.adulte, LIBELLE_ADULTE)
     const seniorLabel = formatTarifLabel(t.senior, LIBELLE_SENIOR)
+    const jeuneAdulteLabel = formatTarifLabel(t.jeuneAdulte, LIBELLE_JEUNE_ADULTE)
     const jeuneLabel = formatTarifLabel(t.jeune, LIBELLE_JEUNE)
     const enfantLabel = formatTarifLabel(t.enfant, LIBELLE_ENFANT)
 
@@ -312,6 +359,9 @@ function buildDescriptions(lang) {
       : ''
     const tarifSenior = hasValue(TARIF_SENIOR)
       ? `**${seniorLabel} : ${formatPrice(TARIF_SENIOR, DEVISE, t)}**\n`
+      : ''
+    const tarifJeuneAdulte = hasValue(TARIF_JEUNE_ADULTE)
+      ? `**${jeuneAdulteLabel} : ${formatPrice(TARIF_JEUNE_ADULTE, DEVISE, t)}**\n`
       : ''
     const tarifJeune = hasValue(TARIF_JEUNE)
       ? `**${jeuneLabel} : ${formatPrice(TARIF_JEUNE, DEVISE, t)}**\n`
@@ -325,12 +375,12 @@ function buildDescriptions(lang) {
     const tarifTitle = isAnyTarif ? `**💳 ${t.tarifs.toUpperCase()}**` : ''
     const tarifsInfoLine = isAnyTarif ? `**ℹ️ ${t.tarifsInfo}**\n` : ''
     const tarifsOfficielsLine = isAnyTarif && hasValue(TARIF_URL)
-      ? `**🔗 [[${localizeUrl(TARIF_URL, lang, LANG)}|${t.tarifsOfficiels}]]**\n`
+      ? `**🔗 [[${localizeUrl(TARIF_URL, lang, LANG, DEFAULT_LANG)}|${t.tarifsOfficiels}]]**\n`
       : ''
     const tarifsFooter = isAnyTarif ? `\n${tarifsInfoLine}${tarifsOfficielsLine}` : ''
-    const sitUrl = SITE_URL ? `**🌐 [[${localizeUrl(SITE_URL, lang, LANG)}|${t.site}]]**\n` : ''
+    const sitUrl = SITE_URL ? `**🌐 [[${localizeUrl(SITE_URL, lang, LANG, DEFAULT_LANG)}|${t.site}]]**\n` : ''
     const webcamUrl = WEBCAM_URL ? `**🎥 [[${WEBCAM_URL}|${t.webcams}]]**\n` : ''
-    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${localizeUrl(PLAN_I_URL, lang, LANG)}|${t.plan_interactif}]]**\n` : ''
+    const planInteractifUrl = PLAN_I_URL ? `**🗺️ [[${localizeUrl(PLAN_I_URL, lang, LANG, DEFAULT_LANG)}|${t.plan_interactif}]]**\n` : ''
     const planPdfUrl = PLAN_PDF ? `**🗺️ [[${PLAN_PDF}|${t.plan_pdf}]]**\n` : ''
     const planUrl = PLAN_URL
       ? `<div style="width:350px; height:auto; display:flex; align-items:center; justify-content:center;">
@@ -343,7 +393,7 @@ function buildDescriptions(lang) {
     const content = `
 ${logo}${altitudes}${pistes}${remontees}${nbPistes}${kmPistes}
 ${tarifTitle}
-${tarifAdulte}${tarifSenior}${tarifJeune}${tarifEnfant}${tarifsFooter}${magicPassLine}
+${tarifAdulte}${tarifSenior}${tarifJeuneAdulte}${tarifJeune}${tarifEnfant}${tarifsFooter}${magicPassLine}
 ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
 **📅 ${t.verified} ${generationDate}**
 `.trim()
@@ -359,7 +409,7 @@ ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
   return mapDesc
 }
 
-;['fr', 'en', 'de'].forEach((lang) => {
+;['fr', 'en', 'de', 'it'].forEach((lang) => {
   const mapDesc = buildDescriptions(lang)
   const newUmap = JSON.parse(JSON.stringify(umap))
 
@@ -397,6 +447,6 @@ ${sitUrl}${webcamUrl}${planInteractifUrl}${planPdfUrl}${planUrl}${instaLink}
 
   const outputPath = path.join(__dirname, `output_${lang}.umap`)
   fs.writeFileSync(outputPath, JSON.stringify(newUmap, null, 2), 'utf8')
-  console.log('Umap généré :', outputPath)
+  console.log(`\x1b[32m✓ Umap généré : ${outputPath}\x1b[0m`)
 })
 
