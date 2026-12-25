@@ -485,35 +485,35 @@ stations:
       URL: https://seilpark-atzmaennig.ch/de/winter/preise/?utm_source=chatgpt.com
     LANG: [DE]
   "Avers":
-    LOGO_URL: ""
+    LOGO_URL: "avers.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://skiferien-graubuenden.ch/"
+    WEBCAM_URL: "https://skiferien-graubuenden.ch/webcam/"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "avers.webp"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
+      ALT_MIN: 1988
+      ALT_MAX: 2539
+      PISTE_BLEUE: 25
       PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      PISTE_NOIRE: 75
+      REMONTEES: 3
+      PISTES: 8
+      KM_PISTES: 8
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 35
       TARIF_SENIOR: null
       TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ENFANT: 25
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 16+
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ENFANT: 6-15
+      URL: https://skiferien-graubuenden.ch/preise/
   "Balmberg":
     LOGO_URL: "https://static.wixstatic.com/media/f323df_b56ebc01ce5a474ab7bd869ff38004bc~mv2.jpg/v1/fill/w_314,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo.jpg"
     LOGO_BACKGROUND: null
@@ -7165,7 +7165,7 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Savognin":
-    LOGO_URL: "savognin.png"
+    LOGO_URL: "savognin.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
     SITE_URL: "https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen"
