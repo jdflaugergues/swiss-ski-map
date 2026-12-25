@@ -483,10 +483,10 @@
           },
           "properties": {
             "name": "Savognin",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generated on 25.12.2026**",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/savognin.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1200m - 2713m**\n**Slopes: 🔵44% | 🔴52% | ⚫4%**\n**Ski lifts: 12**\n**Slopes: 23**\n**Skiable terrain: 80 km**\n\n**💳 PRICES DAY**\n**Adult (20+) : 71.50 CHF**\n**Youth (16-19) : 65.50 CHF**\n**Child (6-15) : 39.50 CHF**\n\n**ℹ️ Prices may vary depending on the season.**\n**🔗 [[https://www.valsurses.ch/de/ferien-buchen/webshop-erlebnisse#/skipaesse|View official prices]]**\n\n**🌐 [[https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen|Website]]**\n**🎥 [[https://www.valsurses.ch/de/webcams|Webcams]]**\n**🗺️ [[https://winter.intermaps.com/savognin_bivio_albula?show=all|Interactive piste map]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/savognin.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/savognin.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generated on 25.12.2026**",
             "magicPass": false,
-            "kmPistes": "",
-            "price": ""
+            "kmPistes": 80,
+            "price": 71.5
           },
           "id": "trLGi"
         },

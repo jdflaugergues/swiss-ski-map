@@ -786,36 +786,37 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bergün - Filisur":
-    LOGO_URL: ""
+  Bergün - Filisur:
+    LOGO_URL: "bergun.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.berguen-filisur.graubuenden.ch/de/aktivitaeten/winter/skifahren/skigebiete-darlux-tectzinols"
+    WEBCAM_URL: "https://www.berguen-filisur.graubuenden.ch/de/webcams"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "bergun.webp"
     PLAN_PDF: ""
+    LANG: [DE]
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1388
+      ALT_MAX: 2567
+      PISTE_BLEUE: 20
+      PISTE_ROUGE: 75
+      PISTE_NOIRE: 5
+      REMONTEES: 5
+      PISTES: 6
+      KM_PISTES: 25
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 47
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 40
+      TARIF_ENFANT: 27
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 18+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-17
+      LIBELLE_ENFANT: 0-15
+      URL: https://shop.e-guma.ch/berguen-filisur/de/tickets/c/skikarten-darlux-4104211
   Biel-Kinzig:
     LOGO_URL: "https://www.biel-kinzigag.ch/wp-content/uploads/2024/09/logo-biel-kinzig-ag.svg"
     LOGO_BACKGROUND: null
