@@ -5238,6 +5238,36 @@ stations:
       LIBELLE_JEUNE: 16-18
       LIBELLE_ENFANT: 7-15
       URL: https://www.bergbahnen.li/winter/tickets-und-preise/alle-tarife#tages-und-mehrtageskarten
+  Maloja:
+    LOGO_URL: "bregaglia.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: ""
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "maloja.webp"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1809
+      ALT_MAX: 2159
+      PISTE_BLEUE: 17
+      PISTE_ROUGE: 50
+      PISTE_NOIRE: 33
+      REMONTEES: 2
+      PISTES: 3
+      KM_PISTES: 3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 35
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 27
+      TARIF_ENFANT: 20
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: null
   "Marbach - Marbachegg":
     LOGO_URL: "https://www.marbachegg.ch/images/logo-marbachegg-rgb.svg"
     LOGO_BACKGROUND: null
