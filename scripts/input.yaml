@@ -848,35 +848,35 @@ stations:
       LIBELLE_ENFANT: 0-5
       URL: https://www.biel-kinzigag.ch/informationen/tarife/tarife-skigebiet/
   "Bivio":
-    LOGO_URL: ""
+    LOGO_URL: "bivio.webp"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.schneesportbivio.ch/"
+    WEBCAM_URL: "https://www.schneesportbivio.ch/infos/wetter-webcams/"
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "bivio.webp"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1769
+      ALT_MAX: 2560
+      PISTE_BLEUE: 21
+      PISTE_ROUGE: 64
+      PISTE_NOIRE: 14
+      REMONTEES: 4
+      PISTES: 14
+      KM_PISTES: 30
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 52
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 42
+      TARIF_ENFANT: 32
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 18+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 12-17
+      LIBELLE_ENFANT: 6-11
+      URL: https://www.schneesportbivio.ch/skigebiet-bivio/skiurlaub-in-bivio/#c873
   "Blatten":
     LOGO_URL: "blatten.png"
     LOGO_BACKGROUND: null
