@@ -7164,35 +7164,36 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Savognin":
-    LOGO_URL: ""
+    LOGO_URL: "savognin.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.valsurses.ch/de/bergbahnen/savognin-bergbahnen"
+    WEBCAM_URL: "https://www.valsurses.ch/de/webcams"
+    PLAN_I_URL: "https://winter.intermaps.com/savognin_bivio_albula?show=all"
+    PLAN_URL: "savognin.webp"
     PLAN_PDF: ""
+    LANG: [DE]
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1200
+      ALT_MAX: 2713
+      PISTE_BLEUE: 44
+      PISTE_ROUGE: 52
+      PISTE_NOIRE: 4
+      REMONTEES: 12
+      PISTES: 23
+      KM_PISTES: 80
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 71.5
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 65.5
+      TARIF_ENFANT: 39.5
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 20+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 16-19
+      LIBELLE_ENFANT: 6-15
+      URL: https://www.valsurses.ch/de/ferien-buchen/webshop-erlebnisse#/skipaesse
   Schilt:
     LOGO_URL: "schilt.png"
     LOGO_BACKGROUND: null

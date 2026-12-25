@@ -19,4 +19,4 @@
 - https://www.pistenplan.net/de/skigebiet/feldis/pistenplan
 
 ## 
-- https://liftradar.eu/fr/api?utm_source=chatgpt.com
+- https://liftradar.eu/fr/api
