@@ -465,10 +465,10 @@
           },
           "properties": {
             "name": "Bivio",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 25.12.2026**",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/bivio.webp\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1769m - 2560m**\n**Pistes: 🔵21% | 🔴64% | ⚫14%**\n**Remontées mécaniques: 4**\n**Pistes: 14**\n**Domaine skiable: 30 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (18+) : 52.- CHF**\n**Jeune (12-17) : 42.- CHF**\n**Enfant (6-11) : 32.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://www.schneesportbivio.ch/skigebiet-bivio/skiurlaub-in-bivio/#c873|Voir les tarifs officiels]]**\n\n**🌐 [[https://www.schneesportbivio.ch/|Site internet]]**\n**🎥 [[https://www.schneesportbivio.ch/infos/wetter-webcams/|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/bivio.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/bivio.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 25.12.2026**",
             "magicPass": false,
-            "kmPistes": "",
-            "price": ""
+            "kmPistes": 30,
+            "price": 52
           },
           "id": "PVRZI"
         },
@@ -501,10 +501,10 @@
           },
           "properties": {
             "name": "Avers",
-            "description": "<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 25.12.2026**",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/avers.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1988m - 2539m**\n**Pistes: 🔵25% | 🔴0% | ⚫75%**\n**Remontées mécaniques: 3**\n**Pistes: 8**\n**Domaine skiable: 8 km**\n\n**💳 FORFAIT JOURNÉE**\n**Adulte (16+) : 35.- CHF**\n**Enfant (6-15) : 25.- CHF**\n\n**ℹ️ Les tarifs peuvent varier selon la saison.**\n**🔗 [[https://skiferien-graubuenden.ch/preise/|Voir les tarifs officiels]]**\n\n**🌐 [[https://skiferien-graubuenden.ch/|Site internet]]**\n**🎥 [[https://skiferien-graubuenden.ch/webcam/|Webcams]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/avers.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/avers.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Généré le 25.12.2026**",
             "magicPass": false,
-            "kmPistes": "",
-            "price": ""
+            "kmPistes": 8,
+            "price": 35
           },
           "id": "V7HSw"
         },

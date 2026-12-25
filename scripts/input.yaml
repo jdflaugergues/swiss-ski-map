@@ -484,7 +484,7 @@ stations:
       LIBELLE_ENFANT: 6-15
       URL: https://seilpark-atzmaennig.ch/de/winter/preise/?utm_source=chatgpt.com
     LANG: [DE]
-  "Avers":
+  Avers:
     LOGO_URL: "avers.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -514,7 +514,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: 6-15
       URL: https://skiferien-graubuenden.ch/preise/
-  "Balmberg":
+  Balmberg:
     LOGO_URL: "https://static.wixstatic.com/media/f323df_b56ebc01ce5a474ab7bd869ff38004bc~mv2.jpg/v1/fill/w_314,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo.jpg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.bergfex.fr/balmberg/"
@@ -574,7 +574,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: 6-16
       URL: https://www.ortsgemeinde-buchs.ch/fileadmin/Dokumente/Malbun/Skilifttarif_2026_27.pdf
-  "Klewenalp - Stockhütte":
+  Klewenalp - Stockhütte:
     LOGO_URL: "klewenalp.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -604,7 +604,7 @@ stations:
       LIBELLE_JEUNE: 10-19
       LIBELLE_ENFANT: 0-9
       URL: https://www.klewenalp.ch/informationen/preise
-  "Bannalp":
+  Bannalp:
     LOGO_URL: "https://skiliftverein-bannalp.ch/wp-content/uploads/2024/05/slvb-logo11.jpg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -726,7 +726,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bellwald":
+  Bellwald:
     LOGO_URL: "https://www.bellwald.ch/dist/svg/ui/logo-bellwald-tourismus.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/bellwald/plans-des-pistes"
@@ -847,7 +847,7 @@ stations:
       LIBELLE_JEUNE: 6-15
       LIBELLE_ENFANT: 0-5
       URL: https://www.biel-kinzigag.ch/informationen/tarife/tarife-skigebiet/
-  "Bivio":
+  Bivio:
     LOGO_URL: "bivio.webp"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -877,7 +877,7 @@ stations:
       LIBELLE_JEUNE: 12-17
       LIBELLE_ENFANT: 6-11
       URL: https://www.schneesportbivio.ch/skigebiet-bivio/skiurlaub-in-bivio/#c873
-  "Blatten":
+  Blatten:
     LOGO_URL: "blatten.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -907,7 +907,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Blatten - Belalp":
+  Blatten - Belalp:
     LOGO_URL: "https://www.belalp.ch/dist/svg/ui/logo-belalp.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/belalp/station-de-ski"
@@ -967,7 +967,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bosco Gurin":
+  Bosco Gurin:
     LOGO_URL: "bosco.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -997,7 +997,7 @@ stations:
       LIBELLE_JEUNE: 12-17
       LIBELLE_ENFANT: 6-11
       URL: https://bosco-gurin.ticketcorner.ch/fr/bosco-gurin/domaine-skiable-96/forfait
-  "Brienz - Axalp":
+  Brienz - Axalp:
     LOGO_URL: "https://u.jimcdn.com/cms/o/sedaf06f26071b0fc/userlayout/img/axalp-logo.png?t=1640769781"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -1058,7 +1058,7 @@ stations:
       LIBELLE_ENFANT: 6-16
       URL: https://shop.surselva.info/en/tickets/brigels
     LANG: [EN, DE]
-  "Brot-Plamboz":
+  Brot-Plamboz:
     LOGO_URL: "https://lh3.googleusercontent.com/sitesv/APaQ0SQAkqHTk4NAKx4c1FfgzgENFRnbaf2tx1Sb-P2dJkj3RJPeOxs8QPmfR--T4sdqDX7QmuUkvHyw_FE9DjcP2ofne3K2LBhPoJIuon_-pJFK_ONARzn6JAn7a5Du-8hUDdk3Q7ek1hSTns5dsyQbtj14KXCAINVXszQ-4LI_YrdcmTdvyJ6S=w16383"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.bergfex.fr/brot-plamboz/"
@@ -1088,7 +1088,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Brülisau":
+  Brülisau:
     LOGO_URL: "https://skiliftbruelisau.ch/wp-content/uploads/2020/12/cropped-logo-sbl.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -1118,7 +1118,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Brunni - Alpthal":
+  Brunni - Alpthal:
     LOGO_URL: "https://www.brunnialpthal.ch/images/brunnialpthal-logo-ideus-dunkelblau-600.png"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -1148,7 +1148,7 @@ stations:
       LIBELLE_JEUNE: 6-15
       LIBELLE_ENFANT: 0-5
       URL: https://www.brunnialpthal.ch/Preise.aspx
-  "Brüsti-Attinghausen":
+  Brüsti-Attinghausen:
     LOGO_URL: "https://images.squarespace-cdn.com/content/v1/6548dd9a202bcd1c4ff3c1e4/fbd607d6-41a2-41d8-8877-9380356c94ae/Element+111%403x-8.png?format=1500w"
     LOGO_BACKGROUND: "#283248"
     INFO_URL: ""
@@ -1178,7 +1178,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bruson":
+  Bruson:
     LOGO_URL: "https://img.myswitzerland.com/ext/https://static.stnet.ch/wispo/images/181/picture-3299/3299-o.jpg?q=80&c=fill&g=center"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/bruson/station-de-ski"
@@ -1208,7 +1208,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bugnenets-Savagnières":
+  Bugnenets-Savagnières:
     LOGO_URL: "https://www.chasseral-snow.ch/uploads/images/design_2019/logo_inv.png"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.bergfex.fr/bugnenets-savagnieres/"
@@ -1238,7 +1238,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Bumbach Schangnau":
+  Bumbach Schangnau:
     LOGO_URL: "https://bumbach.ch/wp-content/uploads/2023/09/skilifte-bumbach_logo_weiss-1024x634.png"
     LOGO_BACKGROUND: "#AD9360"
     INFO_URL: ""
@@ -1298,7 +1298,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: https://www.campoblenio.ch/tariffe/
-  "Cari":
+  Cari:
     LOGO_URL: "https://cari.swiss/wp-content/uploads/2022/09/Logo-Cari-colori.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
@@ -1329,7 +1329,38 @@ stations:
       LIBELLE_ENFANT: 0-5
       URL: https://cari.swiss/en/fares/
     LANG: [EN, DE, IT]
-  "Champéry":
+  Casaccia:
+    LOGO_URL: "bregaglia.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.bregaglia.ch/en/sciovia-a-casaccia"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "casaccia.webp"
+    PLAN_PDF: ""
+    LANG: [DE, EN, IT]
+    DOMAINE:
+      ALT_MIN: 1475
+      ALT_MAX: 1599
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 20
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 16
+      TARIF_ENFANT: 12
+      MAGICPASS: false
+      LIBELLE_ADULTE: 18+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 5-12
+      URL: https://vitabregaglia.ch/attivita-e-servizi/sciovia-sur-cresta-casaccia-2?utm_source=chatgpt.com
+  Champéry:
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/champery/station-de-ski"
@@ -1359,7 +1390,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Champex - Lac":
+  Champex - Lac:
     LOGO_URL: "https://www.saint-bernard.ch/files/logo-pays-saint-bernard-1.svg"
     LOGO_BACKGROUND: null
     INFO_URL: "https://www.skiinfo.fr/valais/champex-lac/station-de-ski"
