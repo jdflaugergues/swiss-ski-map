@@ -210,6 +210,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Alvaneu:
+    LOGO_URL: "alvaneu.png"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-alvaneu.ch/"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "alvaneu.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1141
+      ALT_MAX: 1199
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 3
+      KM_PISTES: 0.8
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 18
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 15
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-alvaneu.ch/preise
   "Amden":
     LOGO_URL: "https://www.amden-weesen.ch/_Resources/Persistent/75734fedf0ccbf6aba97f08e62c35a5396d19f94/AWT_Logo_rgb.png"
     LOGO_BACKGROUND: null
@@ -4996,7 +5026,7 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: https://www.tlml.ch/forfait-tarif-hiver/
-  Lenz:
+  Lantsch-Lenz:
     LOGO_URL: "lenz.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
