@@ -4996,6 +4996,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: https://www.tlml.ch/forfait-tarif-hiver/
+  Lenz:
+    LOGO_URL: "lenz.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.skilift-lenz.ch/"
+    WEBCAM_URL: "https://lantsch-lenz.roundshot.com/#/"
+    PLAN_I_URL: ""
+    PLAN_URL: "lenz.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1290
+      ALT_MAX: 1382
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 0.8
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 27
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 18
+      MAGICPASS: false
+      LIBELLE_ADULTE: null
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: null
+      URL: https://www.skilift-lenz.ch/skilift
   "Linden":
     LOGO_URL: "https://www.skilift-linden.ch/themes/stageone_1.1/img/skilift-linden-schindelberg-logo-invertiert.svg"
     LOGO_BACKGROUND: "#21324e"
@@ -5926,6 +5956,36 @@ stations:
       LIBELLE_JEUNE: 6-16
       LIBELLE_ENFANT: 0-5
       URL: https://www.skilift-oberholz.ch/angebot
+  Obermutten:
+    LOGO_URL: "feldis.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://viamala.ch/informieren/destination/thusis-mutten/skigebiet-obermutten.html"
+    WEBCAM_URL: "https://viamala.ch/informieren/aktuelles/webcams.html"
+    PLAN_I_URL: ""
+    PLAN_URL: "obermutten.png"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1731
+      ALT_MAX: 1867
+      PISTE_BLEUE: null
+      PISTE_ROUGE: 100
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 2
+      KM_PISTES: 3
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 23
+      TARIF_SENIOR: null
+      TARIF_JEUNE: null
+      TARIF_ENFANT: 15
+      MAGICPASS: false
+      LIBELLE_ADULTE: 16+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: null
+      LIBELLE_ENFANT: 7-15
+      URL: https://viamala.ch/informieren/destination/thusis-mutten/skigebiet-obermutten.html
   "Obersaxen - Val Lumnezia":
     LOGO_URL: "https://www.obersaxen-mundaun.ch/_next/image?url=%2Flogo%2Fobersaxen.png&w=256&q=80&dpl=dpl_Ch1gzA1u2QuvhuUcu1uZcbWFpgJx"
     LOGO_BACKGROUND: null
