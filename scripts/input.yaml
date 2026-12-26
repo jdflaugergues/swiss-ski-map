@@ -1601,24 +1601,25 @@ stations:
       LIBELLE_JEUNE: 6-14
       LIBELLE_ENFANT: 0-5
       URL: https://ciossprato.jimdofree.com/inverno/prezzi-stagione-2026-2027/
-  "Corvatsch - Sils - Silvaplana":
-    LOGO_URL: ""
+  Corvatsch:
+    LOGO_URL: "diavolezza.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.corvatsch-diavolezza.ch"
+    WEBCAM_URL: "https://www.corvatsch-diavolezza.ch/en/news-1/live-webcams"
+    PLAN_I_URL: "https://www.infosnow.ch/~apgmontagne/?lang=de&pid=42&tab=map-wi-co"
+    PLAN_URL: "corvatsch.webp"
     PLAN_PDF: ""
+    LANG: [EN]
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1797
+      ALT_MAX: 3303
+      PISTE_BLEUE: 12
+      PISTE_ROUGE: 77
+      PISTE_NOIRE: 12
+      REMONTEES: 14
+      PISTES: 27
+      KM_PISTES: 120
     TARIF:
       DEVISE: "CHF"
       TARIF_ADULTE: null
@@ -1631,6 +1632,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Corviglia:
+    LOGO_URL: "engadin.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.engadin.ch"
+    WEBCAM_URL: "https://webtv.feratel.com/webtv/?design=v3&cam=4001"
+    PLAN_I_URL: "https://infosnow.ch/~apgmontagne/?id=41&lang=de&tab=map-wi"
+    PLAN_URL: "corviglia.webp"
+    PLAN_PDF: ""
+    DOMAINE:
+      ALT_MIN: 1720
+      ALT_MAX: 3057
+      PISTE_BLEUE: 26
+      PISTE_ROUGE: 48
+      PISTE_NOIRE: 21
+      REMONTEES: 23
+      PISTES: 34
+      KM_PISTES: 163
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 118
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 78
+      TARIF_ENFANT: 39.5
+      MAGICPASS: false
+      LIBELLE_ADULTE: 18+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 6-12
+      URL: https://shop.corvatsch-diavolezza.ch/en/ski-tickets/day-and-multy-day-ski-tickets
   "Crans-Montana":
     LOGO_URL: "https://img.oastatic.com/img2/24910535/max/variant.jpg"
     LOGO_BACKGROUND: null
@@ -1933,36 +1964,37 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Diavolezza - Pontresina":
-    LOGO_URL: ""
+  Diavolezza - Lagalb:
+    LOGO_URL: "diavolezza.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.corvatsch-diavolezza.ch"
+    WEBCAM_URL: "https://www.corvatsch-diavolezza.ch/en/news-1/live-webcams"
+    PLAN_I_URL: "https://www.infosnow.ch/~apgmontagne/?lang=de&id=38&tab=map-wi"
+    PLAN_URL: "diavolezza.webp"
     PLAN_PDF: ""
+    LANG: [EN]
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 2093
+      ALT_MAX: 2978
+      PISTE_BLEUE: 4
+      PISTE_ROUGE: 74
+      PISTE_NOIRE: 22
+      REMONTEES: 7
+      PISTES: 10
+      KM_PISTES: 36.4
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 92.5
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 61.5
+      TARIF_ENFANT: 31
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 18+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 6-12
+      URL: https://shop.corvatsch-diavolezza.ch/en/ski-tickets/day-and-multy-day-ski-tickets
   "Diemtigtal - Grimmialp":
     LOGO_URL: "https://www.grimmialp.ch/wp-content/uploads/2024/02/grimmialp_logo_farbig-1024x468.png"
     LOGO_BACKGROUND: null
@@ -2294,36 +2326,37 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: "https://elsigen-metsch.ch/tarifewi/"
-  "Engadin St. Moritz":
-    LOGO_URL: ""
+  "Engadin":
+    LOGO_URL: "engadin.svg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
+    SITE_URL: "https://www.engadin.ch/"
+    WEBCAM_URL: "https://www.engadin.ch/en/reports/webcams"
     PLAN_I_URL: ""
     PLAN_URL: ""
     PLAN_PDF: ""
+    LANG: [EN]
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1716
+      ALT_MAX: 3303
+      PISTE_BLEUE: 19
+      PISTE_ROUGE: 59
+      PISTE_NOIRE: 21
+      REMONTEES: 59
+      PISTES: 88
+      KM_PISTES: 350
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 128
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 84.5
+      TARIF_ENFANT: 42
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 18+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 6-12
+      URL: https://shop.corvatsch-diavolezza.ch/en/ski-tickets/day-and-multy-day-ski-tickets
   "Engelberg - Titlis":
     LOGO_URL: "https://www.engelberg.ch/typo3conf/ext/fm_customer/Resources/Public/Images/Engelberg-Titlis_Logo.svg"
     LOGO_BACKGROUND: null
@@ -7799,36 +7832,6 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "St. Moritz - Corviglia":
-    LOGO_URL: ""
-    LOGO_BACKGROUND: null
-    INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
-    PLAN_PDF: ""
-    DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
-    TARIF:
-      DEVISE: "CHF"
-      TARIF_ADULTE: null
-      TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
-      MAGICPASS: false
-      LIBELLE_ADULTE: null
-      LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
   "St-Luc Chandolin":
     LOGO_URL: "https://static.valdanniviers.ch/anniviers-dark-fr.svg?1772534428"
     LOGO_BACKGROUND: null
@@ -8944,35 +8947,35 @@ stations:
       LIBELLE_ENFANT: null
       URL: null
   "Zuoz":
-    LOGO_URL: ""
+    LOGO_URL: "zuoz.webp"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
-    WEBCAM_URL: ""
-    PLAN_I_URL: ""
-    PLAN_URL: ""
+    SITE_URL: "https://www.zuozski.ch/"
+    WEBCAM_URL: "https://zuozgemeinde.roundshot.com/#/"
+    PLAN_I_URL: "https://www.infosnow.ch/~apgmontagne/?lang=de&id=40&tab=map-wi"
+    PLAN_URL: "zuoz.webp"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
-      PISTE_ROUGE: null
-      PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      ALT_MIN: 1716
+      ALT_MAX: 2645
+      PISTE_BLEUE: 69
+      PISTE_ROUGE: 15
+      PISTE_NOIRE: 15
+      REMONTEES: 6
+      PISTES: 12
+      KM_PISTES: 15
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 83
       TARIF_SENIOR: null
-      TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_JEUNE: 55
+      TARIF_ENFANT: 28
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 18+
       LIBELLE_SENIOR: null
-      LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 6-12
+      URL: https://shop.corvatsch-diavolezza.ch/en/ski-tickets/day-and-multy-day-ski-tickets
   Template:
     LOGO_URL: ""
     LOGO_BACKGROUND: null

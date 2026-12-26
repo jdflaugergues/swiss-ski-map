@@ -786,7 +786,11 @@
             ]
           },
           "properties": {
-            "name": "Maloja"
+            "name": "Maloja",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/bregaglia.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudini: 1809m - 2159m**\n**Piste: 🔵17% | 🔴50% | ⚫33%**\n**Impianti di risalita: 2**\n**Piste: 3**\n**Area sciabile: 3 km**\n\n**💳 SKIPASS GIORNALIERO**\n**Adulti : 35.- CHF**\n**Ragazzi : 27.- CHF**\n**Bambini : 20.- CHF**\n\n**ℹ️ I prezzi possono variare a seconda della stagione.**\n\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/maloja.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/maloja.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generato il 25/12/2026**",
+            "kmPistes": 3,
+            "price": 35,
+            "magicPass": false
           },
           "id": "eu1iR"
         },
@@ -800,7 +804,11 @@
             ]
           },
           "properties": {
-            "name": "Casaccia"
+            "name": "Casaccia",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/bregaglia.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudini: 1475m - 1599m**\n**Piste: 🔵100% | 🔴0% | ⚫0%**\n**Impianti di risalita: 1**\n**Piste: 1**\n**Area sciabile: 1 km**\n\n**💳 SKIPASS GIORNALIERO**\n**Adulti (18+) : 20.- CHF**\n**Ragazzi (13-17) : 16.- CHF**\n**Bambini (5-12) : 12.- CHF**\n\n**ℹ️ I prezzi possono variare a seconda della stagione.**\n**🔗 [[https://vitabregaglia.ch/attivita-e-servizi/sciovia-sur-cresta-casaccia-2?utm_source=chatgpt.com|Consulta i prezzi ufficiali]]**\n\n**🌐 [[https://www.bregaglia.ch/it/sciovia-a-casaccia|Sito web]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/casaccia.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/casaccia.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generato il 25/12/2026**",
+            "kmPistes": 1,
+            "price": 20,
+            "magicPass": false
           },
           "id": "zZ6mB"
         }

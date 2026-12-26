@@ -786,7 +786,11 @@
             ]
           },
           "properties": {
-            "name": "Maloja"
+            "name": "Maloja",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/bregaglia.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1809m - 2159m**\n**Slopes: 🔵17% | 🔴50% | ⚫33%**\n**Ski lifts: 2**\n**Slopes: 3**\n**Skiable terrain: 3 km**\n\n**💳 PRICES DAY**\n**Adult : 35.- CHF**\n**Youth : 27.- CHF**\n**Child : 20.- CHF**\n\n**ℹ️ Prices may vary depending on the season.**\n\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/maloja.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/maloja.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generated on 25.12.2026**",
+            "kmPistes": 3,
+            "price": 35,
+            "magicPass": false
           },
           "id": "eu1iR"
         },
@@ -800,7 +804,11 @@
             ]
           },
           "properties": {
-            "name": "Casaccia"
+            "name": "Casaccia",
+            "description": "<div style=\"text-align:center;\"><img src=\"https://swissskimap.com/logo/bregaglia.png\" style=\"max-height:100px; max-width:300px; height:auto; width:auto;\"></div>\n\n**Altitudes: 1475m - 1599m**\n**Slopes: 🔵100% | 🔴0% | ⚫0%**\n**Ski lifts: 1**\n**Slopes: 1**\n**Skiable terrain: 1 km**\n\n**💳 PRICES DAY**\n**Adult (18+) : 20.- CHF**\n**Youth (13-17) : 16.- CHF**\n**Child (5-12) : 12.- CHF**\n\n**ℹ️ Prices may vary depending on the season.**\n**🔗 [[https://vitabregaglia.ch/attivita-e-servizi/sciovia-sur-cresta-casaccia-2?utm_source=chatgpt.com|View official prices]]**\n\n**🌐 [[https://www.bregaglia.ch/en/sciovia-a-casaccia|Website]]**\n<div style=\"width:350px; height:auto; display:flex; align-items:center; justify-content:center;\">\n  <a href=\"https://swissskimap.com/map/casaccia.webp\" target=\"_blank\" rel=\"noopener\">\n    <img src=\"https://swissskimap.com/map/casaccia.webp\" style=\"max-width:350px; max-height:500px; width:auto; height:auto; object-fit:contain;\">\n  </a>\n</div>\n<div style=\"display:flex;\">\n  <a target=\"_blank\" href=\"https://www.instagram.com/jondfl/\" style=\"display: flex;align-items: center;\">\n    <img style=\"max-height:25px; max-width:25px; height:auto; width:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png\">\n    <div style=\"margin-left: 0.5rem;\"><b>jondfl</b></div>\n  </a>\n</div>\n**📅 Generated on 25.12.2026**",
+            "kmPistes": 1,
+            "price": 20,
+            "magicPass": false
           },
           "id": "zZ6mB"
         }
