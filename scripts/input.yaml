@@ -5721,6 +5721,37 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
+  Müsella - La Punt:
+    LOGO_URL: "engadin.svg"
+    LOGO_BACKGROUND: null
+    INFO_URL: ""
+    SITE_URL: "https://www.engadin.ch/en/guide/mountains-railways/small-ski-resorts/muesella-childrens-ski-lift-la-punt-chamues-ch"
+    WEBCAM_URL: ""
+    PLAN_I_URL: "https://winter.intermaps.com/engadin_stmoritz/swiss?zoomCalculationMode=fit"
+    PLAN_URL: "musella..webp"
+    PLAN_PDF: ""
+    LANG: [EN]
+    DOMAINE:
+      ALT_MIN: 1698
+      ALT_MAX: 1787
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 2
+      PISTES: 1
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 37
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 30.5
+      TARIF_ENFANT: 23
+      MAGICPASS: false
+      LIBELLE_ADULTE: 18+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 13-17
+      LIBELLE_ENFANT: 0-12
+      URL: https://www.engadin.ch/en/guide/mountains-railways/small-ski-resorts/muesella-childrens-ski-lift-la-punt-chamues-ch
   "Mythenregion":
     LOGO_URL: "mythenregion.svg"
     LOGO_BACKGROUND: "#EE432E"
@@ -6382,6 +6413,37 @@ stations:
       LIBELLE_JEUNE: 16-19
       LIBELLE_ENFANT: 6-15
       URL: https://tickets.pizol.com/de/Winter/store#/de/Winter/buy?skugroup_id=6801
+  Pontresina:
+    LOGO_URL: "pontresina.svg"
+    LOGO_BACKGROUND: "#1a1917"
+    INFO_URL: ""
+    SITE_URL: "https://www.pontresina.ch/en/guide/aktivitaeten/skiing-and-snowboarding"
+    WEBCAM_URL: ""
+    PLAN_I_URL: ""
+    PLAN_URL: "pontresina.webp"
+    PLAN_PDF: ""
+    LANG: [EN]
+    DOMAINE:
+      ALT_MIN: 1830
+      ALT_MAX: 1920
+      PISTE_BLEUE: 100
+      PISTE_ROUGE: null
+      PISTE_NOIRE: null
+      REMONTEES: 1
+      PISTES: 1
+      KM_PISTES: 1
+    TARIF:
+      DEVISE: "CHF"
+      TARIF_ADULTE: 36.5
+      TARIF_SENIOR: null
+      TARIF_JEUNE: 25
+      TARIF_ENFANT: 0
+      MAGICPASS: false
+      LIBELLE_ADULTE: 18+
+      LIBELLE_SENIOR: null
+      LIBELLE_JEUNE: 15-17
+      LIBELLE_ENFANT: 6-14
+      URL: https://www.engadin.ch/en/guide/mountains-railways/small-ski-resorts/family-ski-resort-languard-pontresina?utm_source=chatgpt.com
   "Portes du Soleil":
     LOGO_URL: "https://www.skipass-pds-ch.ch/wp-content/uploads/2023/07/pds-ch-logo.svg"
     LOGO_BACKGROUND: null
@@ -7076,36 +7138,36 @@ stations:
       LIBELLE_JEUNE: null
       LIBELLE_ENFANT: null
       URL: null
-  "Samedan":
-    LOGO_URL: ""
+  Survih:
+    LOGO_URL: "survih.jpg"
     LOGO_BACKGROUND: null
     INFO_URL: ""
-    SITE_URL: ""
+    SITE_URL: "https://skilift-survih.ch/"
     WEBCAM_URL: ""
     PLAN_I_URL: ""
-    PLAN_URL: ""
+    PLAN_URL: "survih.webp"
     PLAN_PDF: ""
     DOMAINE:
-      ALT_MIN: null
-      ALT_MAX: null
-      PISTE_BLEUE: null
+      ALT_MIN: 1760
+      ALT_MAX: 1912
+      PISTE_BLEUE: 100
       PISTE_ROUGE: null
       PISTE_NOIRE: null
-      REMONTEES: null
-      PISTES: null
-      KM_PISTES: null
+      REMONTEES: 3
+      PISTES: 2
+      KM_PISTES: 1.5
     TARIF:
       DEVISE: "CHF"
-      TARIF_ADULTE: null
+      TARIF_ADULTE: 39
       TARIF_SENIOR: null
       TARIF_JEUNE: null
-      TARIF_ENFANT: null
+      TARIF_ENFANT: 24
       MAGICPASS: false
-      LIBELLE_ADULTE: null
+      LIBELLE_ADULTE: 16+
       LIBELLE_SENIOR: null
       LIBELLE_JEUNE: null
-      LIBELLE_ENFANT: null
-      URL: null
+      LIBELLE_ENFANT: 0-15
+      URL: https://skilift-survih.ch/preise/
   "Samnaun":
     LOGO_URL: "samnaun.svg"
     LOGO_BACKGROUND: null
